@@ -1,11 +1,11 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-28T23:59:53Z",
-  "last_successful_fetch": "2026-11-28T23:59:53Z",
+  "generated_at": "2026-11-29T01:38:11Z",
+  "last_successful_fetch": "2026-11-29T01:38:11Z",
   "status": "healthy",
   "sources_ok": 20,
   "sources_total": 20,
-  "new_items_this_run": 101,
+  "new_items_this_run": 88,
   "sources": [
     {
       "name": "UK agency account wins",
@@ -25,7 +25,7 @@
     {
       "name": "UK creative campaigns",
       "state": "ok",
-      "items": 2
+      "items": 1
     },
     {
       "name": "EMEA creative campaigns",
@@ -70,42 +70,42 @@
     {
       "name": "Hitlist watch 1/8",
       "state": "ok",
-      "items": 29
+      "items": 5
     },
     {
       "name": "Hitlist watch 2/8",
       "state": "ok",
-      "items": 10
+      "items": 18
     },
     {
       "name": "Hitlist watch 3/8",
       "state": "ok",
-      "items": 18
+      "items": 17
     },
     {
       "name": "Hitlist watch 4/8",
       "state": "ok",
-      "items": 6
+      "items": 2
     },
     {
       "name": "Hitlist watch 5/8",
       "state": "ok",
-      "items": 2
+      "items": 17
     },
     {
       "name": "Hitlist watch 6/8",
       "state": "ok",
-      "items": 1
+      "items": 7
     },
     {
       "name": "Hitlist watch 7/8",
       "state": "ok",
-      "items": 32
+      "items": 13
     },
     {
       "name": "Hitlist watch 8/8",
       "state": "ok",
-      "items": 9
+      "items": 11
     }
   ],
   "items": [
@@ -850,43 +850,6 @@
         "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOOFU4dFZrOHhoUjJyWmlkZERlQ2VuYkNZUXJFYzRFWmtrMldybC0tbHFhalJwbllULTdjZFMtaG1VSFNZVXQwbWU2UVVCTU5oY2dOZlRGQ0l6LVFpZXpROEZnSmpIb0xqdkRzMXFQenZwZ29sbXhpLWlGT2QyUTBIZmVuSFRZMW5tNTFmU3RYeHBsYUduUDFZb2FHTmZrdEcxZnFidWVSdi0tYmQ0c3g1NVZjWjVwMkhfMDhGaXFJQQ?oc=5",
         "publisher_url": "https://marcommnews.com",
         "feed": "US creative campaigns"
-      },
-      "contacts": [],
-      "origin": "automated",
-      "review_status": "Headline collected — requires review",
-      "target_match": false,
-      "talent_signal": false,
-      "target_note": "No agency hitlist match confirmed",
-      "contact_note": "Contacts are not inferred from news headlines. Verify names, titles and public profiles separately before outreach."
-    },
-    {
-      "type": "Campaign",
-      "priority": "Low",
-      "sector": "Creative & production",
-      "signal_score": 32,
-      "signal_reasons": [
-        "A published campaign is a conversation starter, not evidence of an upcoming production brief."
-      ],
-      "priority_reason": "A published campaign is a conversation starter, not evidence of an upcoming production brief.",
-      "next_action": "Confirm creative and production credits, then ask about follow-on assets, adaptations, or upcoming work rather than the already-delivered campaign.",
-      "angle": "The campaign may already be finished. Explore next phases or related film/social work without implying an open brief.",
-      "ask": "I noticed the campaign. Do you usually handle follow-on film and social assets internally or work with additional production partners?",
-      "region": "To verify",
-      "region_evidence": "Search-market context only",
-      "search_market": "UK",
-      "caution": "Headline-level lead. Confirm agency/client identity and original source before reaching out. Neither an open production brief nor budget is confirmed by a news headline alone.",
-      "id": "rss-4f6022fbdb4f3548",
-      "date": "2026-11-07",
-      "title": "Boardmasters Launches New Brand Campaign, ‘Good Things Come In Waves’, Ahead of 2027 Lineup Announcement",
-      "summary": "Source-linked headline from Cornwall's Rewind Radio. Check the report to confirm full details, campaign credits and territory.",
-      "agency": "Agency to confirm",
-      "brand": "Brand to confirm",
-      "production": "Not established by headline",
-      "source": {
-        "label": "Cornwall's Rewind Radio",
-        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPYkhtNE1WT1BEOWtkcFo3QS1yQ2UxalVCQjA5aU5SVHBmMXR4UVFwc1dlMlF5d0hibXJlS2pYTWM4MW5BNnlwempZQXU0bnJqZjF6ZGd1d1JMSjlVY1IxeTJQS3RLRUgxbzctaUhzR2dDNUU0a0FTNUNaLWxFVmlJWGN3WHBCb0ZianI4OGxZcTI5blNlWHRDck9LVEdROFNvcjR2NHdLNUVoeElOa3NNTk0wMVQ2TW5EZXFGLWVNV0FsdUJ6YWJoejRicW1FVVVGOU9YdkRHUkM?oc=5",
-        "publisher_url": "https://www.rewindradio.co.uk",
-        "feed": "UK creative campaigns"
       },
       "contacts": [],
       "origin": "automated",
@@ -1758,7 +1721,7 @@
         "label": "LBB - Little Black Book",
         "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVFpjMUU4c2REM2FiUjJQbHRsc2U0NUlqOFZVb0J3WklDdWkySS1PcnFfMi1EdFptMjFDN3JqOW9WOG53VW1DNGg0eXJ4d3ZPcGJ3amxWTE9QY1YycEFiNC1nSUY5U1l5aGFqcnlETHAwei1Edzkwb2doT09TSEx3S0JRaTZUNG1SSHlfamtJMV9wLUxZR1ZJbnRzUWdmaE9PQjJv?oc=5",
         "publisher_url": "https://lbbonline.com",
-        "feed": "Hitlist watch 3/8"
+        "feed": "Hitlist watch 2/8"
       },
       "contacts": [],
       "origin": "automated",
