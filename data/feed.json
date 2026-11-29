@@ -1,21 +1,22 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-29T16:05:33Z",
-  "last_successful_fetch": "2026-11-29T16:05:33Z",
-  "status": "healthy",
-  "sources_ok": 20,
+  "generated_at": "2026-11-29T17:08:33Z",
+  "last_successful_fetch": "2026-11-29T17:08:33Z",
+  "status": "partial",
+  "sources_ok": 18,
   "sources_total": 20,
-  "new_items_this_run": 98,
+  "new_items_this_run": 169,
   "sources": [
     {
       "name": "UK agency account wins",
       "state": "ok",
-      "items": 11
+      "items": 9
     },
     {
       "name": "EMEA agency account wins",
-      "state": "ok",
-      "items": 4
+      "state": "error",
+      "items": 0,
+      "reason": "HTTP Error 429: Too Many Requests"
     },
     {
       "name": "US agency account wins",
@@ -34,8 +35,9 @@
     },
     {
       "name": "US creative campaigns",
-      "state": "ok",
-      "items": 2
+      "state": "error",
+      "items": 0,
+      "reason": "HTTP Error 429: Too Many Requests"
     },
     {
       "name": "UK talent agencies",
@@ -70,42 +72,42 @@
     {
       "name": "Hitlist watch 1/8",
       "state": "ok",
-      "items": 15
+      "items": 47
     },
     {
       "name": "Hitlist watch 2/8",
       "state": "ok",
-      "items": 13
+      "items": 34
     },
     {
       "name": "Hitlist watch 3/8",
       "state": "ok",
-      "items": 29
+      "items": 12
     },
     {
       "name": "Hitlist watch 4/8",
       "state": "ok",
-      "items": 11
+      "items": 24
     },
     {
       "name": "Hitlist watch 5/8",
       "state": "ok",
-      "items": 8
+      "items": 16
     },
     {
       "name": "Hitlist watch 6/8",
       "state": "ok",
-      "items": 6
+      "items": 30
     },
     {
       "name": "Hitlist watch 7/8",
       "state": "ok",
-      "items": 19
+      "items": 9
     },
     {
       "name": "Hitlist watch 8/8",
       "state": "ok",
-      "items": 1
+      "items": 10
     }
   ],
   "items": [
@@ -161,7 +163,7 @@
       "ask": "I saw the account appointment and wondered how the team usually brings production partners into new client work?",
       "region": "To verify",
       "region_evidence": "Search-market context only",
-      "search_market": "EMEA",
+      "search_market": "UK",
       "caution": "Headline-level lead. Confirm agency/client identity and original source before reaching out. Neither an open production brief nor budget is confirmed by a news headline alone.",
       "id": "rss-e7082491c8e1baf9",
       "date": "2026-11-26",
@@ -174,7 +176,7 @@
         "label": "LBB - Little Black Book",
         "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNLVNPZ0RPRGZ1WU9udVhGczNtR0hGUGxadFMtS3VmX3JaVWpfbTdBZHRWLVg0OVhLamNWZGh5S28zb0pvakVMRExad2szRWg1MGlJUjN5SFNaLUkxa1NTRGh1a29iUVdyajM1Ti1WdzZRUDBpN25kMGtCeGRWQmFmd25qaFg1eWFJMy1pcFd4S0M?oc=5",
         "publisher_url": "https://lbbonline.com",
-        "feed": "EMEA agency account wins"
+        "feed": "UK agency account wins"
       },
       "contacts": [],
       "origin": "automated",
@@ -198,7 +200,7 @@
       "ask": "I saw the account appointment and wondered how the team usually brings production partners into new client work?",
       "region": "To verify",
       "region_evidence": "Search-market context only",
-      "search_market": "EMEA",
+      "search_market": "UK",
       "caution": "Headline-level lead. Confirm agency/client identity and original source before reaching out. Neither an open production brief nor budget is confirmed by a news headline alone.",
       "id": "rss-4bae181ab7fad80b",
       "date": "2026-11-26",
@@ -211,7 +213,7 @@
         "label": "LBB - Little Black Book",
         "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSkZ0OWx6cmx6Qm1NWTR5bDEwUXFJUE1UeDZtU1Z0VTNvcGE5YVdRcnE2SG8waGZ1VV9HeDlhVnNqc0FmaVpKdmIwWE93TFd0b3lsdElkdUdrczM5MkNtQV9NSHZ6bVcyV3lxaTNPT2JZMWV4TXBpRDBkc19Td0VXNWlKT2VpN2JqcDhSTlhxNU1UQWMyNDZXNFh6WQ?oc=5",
         "publisher_url": "https://lbbonline.com",
-        "feed": "EMEA agency account wins"
+        "feed": "UK agency account wins"
       },
       "contacts": [],
       "origin": "automated",
@@ -511,7 +513,7 @@
         "label": "LBB - Little Black Book",
         "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4xYXpwTEFPcW1sSUpYaVJnd29UNHd5cGI1bk01dnFXc3hwLUJmakduOHdKaEFTM0NWVGNoZFJqMGs2WEs0SDRPU2lxSlkyWUJVZTZqaW5zT0N5d3pUbDhLczZ2WDkwNFdhVTU1NA?oc=5",
         "publisher_url": "https://lbbonline.com",
-        "feed": "Hitlist watch 8/8"
+        "feed": "Hitlist watch 2/8"
       },
       "contacts": [],
       "origin": "automated",
@@ -874,7 +876,7 @@
       "ask": "Congratulations on the news. How does your team typically work with outside production partners?",
       "region": "To verify",
       "region_evidence": "Search-market context only",
-      "search_market": "EMEA",
+      "search_market": "UK/EMEA/US",
       "caution": "Headline-level lead. Confirm agency/client identity and original source before reaching out. Neither an open production brief nor budget is confirmed by a news headline alone.",
       "id": "rss-7c974b29e0db2f8f",
       "date": "2026-11-25",
@@ -887,7 +889,7 @@
         "label": "LBB - Little Black Book",
         "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVk5RZEtJbC04Y0VwZFI2VmVuMHh6WjNZWDVqTlY5Um1ud0VJOV96ZVR2Z2lqd0NaZVNyaDFCZG5OaFUxanRLMEtvYVBQR0J6RWtZNkZDVHZCZzBYTVVzZVQ5OWhWUWpLaXJ0bWZjbFVaeVRzWDlFbXVtY3YyZHc5bXRPMHEtc0tl?oc=5",
         "publisher_url": "https://lbbonline.com",
-        "feed": "EMEA agency account wins"
+        "feed": "Hitlist watch 2/8"
       },
       "contacts": [],
       "origin": "automated",
@@ -1024,7 +1026,7 @@
       "ask": "Congratulations on the news. How does your team typically work with outside production partners?",
       "region": "To verify",
       "region_evidence": "Search-market context only",
-      "search_market": "EMEA",
+      "search_market": "UK",
       "caution": "Headline-level lead. Confirm agency/client identity and original source before reaching out. Neither an open production brief nor budget is confirmed by a news headline alone.",
       "id": "rss-d8be930c215c4a12",
       "date": "2026-11-22",
@@ -1037,7 +1039,7 @@
         "label": "Bdaily",
         "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObzNETE9FT0NVdGZuVjhVNWo3cFhtR3BjeTNqdncyenRBM0N6Ty1ETm1NYjFLVzRweEIyTmdWNm9xdkdpU0J4UFV0ZDIzeXBtOTBzNUk4RFNzTktmTjE2N3Fyei1GLWF4aWxZNW1La3RELUVVblJIc3dic2VTWHJhMkdrdkNfc3dvblJ1T0l4X1FxQQ?oc=5",
         "publisher_url": "https://bdaily.co.uk",
-        "feed": "EMEA agency account wins"
+        "feed": "UK agency account wins"
       },
       "contacts": [],
       "origin": "automated",
@@ -1568,7 +1570,7 @@
         "label": "The Guardian",
         "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcDJ5ajhlZjVMTXN5OHRHRXJsRUdFNTFDNThEYm9teUNJOTBLR0lHbFVQYTdWRk1LQ2l5cWNkUk4xUUVUb1ZlYUN5Zk5KNlNraUpVT3c0N3hDb3cxQ09HVXpORTNxZF9TTXRtMXNRWXBCNkhoWV80ekJVVXpzenFGYVlVWnBRTWNxMzJ4emdPdDllQQ?oc=5",
         "publisher_url": "https://www.theguardian.com",
-        "feed": "Hitlist watch 3/8"
+        "feed": "Hitlist watch 8/8"
       },
       "contacts": [],
       "origin": "automated",
@@ -1607,7 +1609,7 @@
         "label": "LBB - Little Black Book",
         "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVlNscGgwU3drN3RHenhzalNYUk9oM1RxWU9vUTIwMGFwcUFaY296Z0dzQ0JWV0paWFNLTWNmWnFpc0FaWDJ1QjFKOEtXbVJkU3RIM19SdUZobmg1QVVycm52Mjd2YkRuQWtDUTRyRjg2MHRTTzZPMU42X2djeGFXZ1dmTHFHTEdhRXBHT0VIRUVFUXVLY3Ffa2ozSGFDUmZoWGxvYXNVQW5URlpCbzFNMnFYRHpVMk9Gd1MtblM1cFo?oc=5",
         "publisher_url": "https://lbbonline.com",
-        "feed": "Hitlist watch 1/8"
+        "feed": "Hitlist watch 8/8"
       },
       "contacts": [],
       "origin": "automated",
@@ -2367,7 +2369,7 @@
         "label": "LBB - Little Black Book",
         "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNEFQSjI0S3dIcUVIVkN2dEstZ1EzQjdTWXltUm80UmdDSWpsbU1fbXIzVjRwTXJ5T2dOem9ub1pGV1NlbE4yQlFpX3pCb2QxOWZ6R3ZCZ01qNWJ0V3dUem5sek11N3JHRmtLWG9yekhiQWlnVGJlTVgxWmstTlFIbzQzQTdMblZxbEtNVjdwaVRXRmR1WWc?oc=5",
         "publisher_url": "https://lbbonline.com",
-        "feed": "Hitlist watch 1/8"
+        "feed": "Hitlist watch 6/8"
       },
       "contacts": [],
       "origin": "automated",
