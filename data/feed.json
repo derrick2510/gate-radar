@@ -1,16 +1,16 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-30T13:45:08Z",
-  "last_successful_fetch": "2026-11-30T13:45:08Z",
-  "status": "partial",
-  "sources_ok": 18,
+  "generated_at": "2026-11-30T15:28:28Z",
+  "last_successful_fetch": "2026-11-30T15:28:28Z",
+  "status": "healthy",
+  "sources_ok": 20,
   "sources_total": 20,
-  "new_items_this_run": 145,
+  "new_items_this_run": 66,
   "sources": [
     {
       "name": "UK agency account wins",
       "state": "ok",
-      "items": 9
+      "items": 7
     },
     {
       "name": "EMEA agency account wins",
@@ -29,9 +29,8 @@
     },
     {
       "name": "EMEA creative campaigns",
-      "state": "error",
-      "items": 0,
-      "reason": "HTTP Error 429: Too Many Requests"
+      "state": "ok",
+      "items": 1
     },
     {
       "name": "US creative campaigns",
@@ -50,9 +49,8 @@
     },
     {
       "name": "US talent agencies",
-      "state": "error",
-      "items": 0,
-      "reason": "HTTP Error 429: Too Many Requests"
+      "state": "ok",
+      "items": 0
     },
     {
       "name": "UK production procurement",
@@ -72,42 +70,42 @@
     {
       "name": "Hitlist watch 1/8",
       "state": "ok",
-      "items": 1
+      "items": 8
     },
     {
       "name": "Hitlist watch 2/8",
       "state": "ok",
-      "items": 31
+      "items": 7
     },
     {
       "name": "Hitlist watch 3/8",
       "state": "ok",
-      "items": 32
+      "items": 10
     },
     {
       "name": "Hitlist watch 4/8",
       "state": "ok",
-      "items": 25
+      "items": 10
     },
     {
       "name": "Hitlist watch 5/8",
       "state": "ok",
-      "items": 23
+      "items": 8
     },
     {
       "name": "Hitlist watch 6/8",
       "state": "ok",
-      "items": 10
+      "items": 6
     },
     {
       "name": "Hitlist watch 7/8",
       "state": "ok",
-      "items": 22
+      "items": 18
     },
     {
       "name": "Hitlist watch 8/8",
       "state": "ok",
-      "items": 8
+      "items": 0
     }
   ],
   "items": [
@@ -237,7 +235,7 @@
       "ask": "I saw the account appointment and wondered how the team usually brings production partners into new client work?",
       "region": "To verify",
       "region_evidence": "Search-market context only",
-      "search_market": "UK",
+      "search_market": "EMEA",
       "caution": "Headline-level lead. Confirm agency/client identity and original source before reaching out. Neither an open production brief nor budget is confirmed by a news headline alone.",
       "id": "rss-3c45fe4c0ee7de6d",
       "date": "2026-11-24",
@@ -250,7 +248,7 @@
         "label": "Campaign UK",
         "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNcHg2V2h6aXhPUXhRcDR1WF82WU5wOGQ3NDRvSzRwdEVRQUlGQWpfWXFGUzJvQ1JSeDBLdlU0Q0p5N0RIQUpOZUEtUWtxVFhmUnY4aW03WThGT2l4Y2xPQ3BvY2U5aXdzczE3WkZxVjdkZ0RHZWkzdWNkZVBlUGcyNzIxeFdoekRuQTM0RWlPanBualJraHV0SlR2VV9MRHRGVjVvRXRNaEZPWFpJQ3JnbUdRRzdmWk0?oc=5",
         "publisher_url": "https://www.campaignlive.co.uk",
-        "feed": "UK creative campaigns"
+        "feed": "EMEA creative campaigns"
       },
       "contacts": [],
       "origin": "automated",
@@ -2368,7 +2366,7 @@
         "label": "yespress.io",
         "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE5COHdsNU1VbFNzZ2JWOEZtUkxKUjRrSUU5SUZBaWNlSjRNdU9rZHhrZ3daZW1GTWpyZUc5RFpUNA?oc=5",
         "publisher_url": "https://yespress.io",
-        "feed": "Hitlist watch 8/8"
+        "feed": "Hitlist watch 6/8"
       },
       "contacts": [],
       "origin": "automated",
