@@ -1,31 +1,31 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-30T07:59:46Z",
-  "last_successful_fetch": "2026-11-30T07:59:46Z",
+  "generated_at": "2026-11-30T09:46:14Z",
+  "last_successful_fetch": "2026-11-30T09:46:14Z",
   "status": "partial",
-  "sources_ok": 18,
+  "sources_ok": 19,
   "sources_total": 20,
-  "new_items_this_run": 115,
+  "new_items_this_run": 95,
   "sources": [
     {
       "name": "UK agency account wins",
       "state": "ok",
-      "items": 10
+      "items": 9
     },
     {
       "name": "EMEA agency account wins",
       "state": "ok",
-      "items": 4
+      "items": 5
     },
     {
       "name": "US agency account wins",
       "state": "ok",
-      "items": 1
+      "items": 0
     },
     {
       "name": "UK creative campaigns",
       "state": "ok",
-      "items": 3
+      "items": 2
     },
     {
       "name": "EMEA creative campaigns",
@@ -54,8 +54,9 @@
     },
     {
       "name": "UK production procurement",
-      "state": "ok",
-      "items": 0
+      "state": "error",
+      "items": 0,
+      "reason": "HTTP Error 429: Too Many Requests"
     },
     {
       "name": "EMEA production procurement",
@@ -69,45 +70,43 @@
     },
     {
       "name": "Hitlist watch 1/8",
-      "state": "error",
-      "items": 0,
-      "reason": "HTTP Error 429: Too Many Requests"
+      "state": "ok",
+      "items": 2
     },
     {
       "name": "Hitlist watch 2/8",
       "state": "ok",
-      "items": 19
+      "items": 26
     },
     {
       "name": "Hitlist watch 3/8",
       "state": "ok",
-      "items": 1
+      "items": 15
     },
     {
       "name": "Hitlist watch 4/8",
       "state": "ok",
-      "items": 32
+      "items": 7
     },
     {
       "name": "Hitlist watch 5/8",
       "state": "ok",
-      "items": 33
+      "items": 29
     },
     {
       "name": "Hitlist watch 6/8",
-      "state": "error",
-      "items": 0,
-      "reason": "HTTP Error 429: Too Many Requests"
+      "state": "ok",
+      "items": 5
     },
     {
       "name": "Hitlist watch 7/8",
       "state": "ok",
-      "items": 20
+      "items": 8
     },
     {
       "name": "Hitlist watch 8/8",
       "state": "ok",
-      "items": 15
+      "items": 6
     }
   ],
   "items": [
@@ -598,6 +597,43 @@
       "target_match": true,
       "talent_signal": false,
       "target_note": "Hitlist name match; verify this is the intended agency before outreach.",
+      "contact_note": "Contacts are not inferred from news headlines. Verify names, titles and public profiles separately before outreach."
+    },
+    {
+      "type": "Campaign",
+      "priority": "Low",
+      "sector": "Creative & production",
+      "signal_score": 32,
+      "signal_reasons": [
+        "A published campaign is a conversation starter, not evidence of an upcoming production brief."
+      ],
+      "priority_reason": "A published campaign is a conversation starter, not evidence of an upcoming production brief.",
+      "next_action": "Confirm creative and production credits, then ask about follow-on assets, adaptations, or upcoming work rather than the already-delivered campaign.",
+      "angle": "The campaign may already be finished. Explore next phases or related film/social work without implying an open brief.",
+      "ask": "I noticed the campaign. Do you usually handle follow-on film and social assets internally or work with additional production partners?",
+      "region": "To verify",
+      "region_evidence": "Search-market context only",
+      "search_market": "EMEA",
+      "caution": "Headline-level lead. Confirm agency/client identity and original source before reaching out. Neither an open production brief nor budget is confirmed by a news headline alone.",
+      "id": "rss-54c2c756d4cdbebf",
+      "date": "2026-11-30",
+      "title": "TBWA\\HAKUHODO Wins Gold as Campaign’s 2026 Creative Agency of the Year — LBB",
+      "summary": "Source-linked headline from LBB - Little Black Book. Check the report to confirm full details, campaign credits and territory.",
+      "agency": "Agency to confirm",
+      "brand": "Brand to confirm",
+      "production": "Not established by headline",
+      "source": {
+        "label": "LBB - Little Black Book",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRlViNllrTlFnb1RUbzQ3R3BvOGFBSG1PQmhaVEZyZ21LYXhpdG9aOHQ4WUxKQmpHTW5qTFhadVN0V2tUcHFmaHphVmNRR2pIZ1o4MlpDMndINkRWMF9hd1RQdFlkWWoyRWIyVUF0ZUZIS0R6WmZyQzlXSEFkZDRfX1pmQ2I1NFNtTk9GWXg0d3JZb01CSlpVZHZhWnZjUQ?oc=5",
+        "publisher_url": "https://lbbonline.com",
+        "feed": "EMEA agency account wins"
+      },
+      "contacts": [],
+      "origin": "automated",
+      "review_status": "Headline collected — requires review",
+      "target_match": false,
+      "talent_signal": false,
+      "target_note": "No agency hitlist match confirmed",
       "contact_note": "Contacts are not inferred from news headlines. Verify names, titles and public profiles separately before outreach."
     },
     {
@@ -1798,7 +1834,7 @@
         "label": "LBB - Little Black Book",
         "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5BdXNDTjdFOUpVOXZSemZTbjRaZUMyeFZ0LURFU2NUcXlCdkhGYzh5dVlNT1JQR0FveDFlQnJmODgwVDhHUFpHQWN1VXVfcnVSWDdRUi03NHJYdF9ZaGRQa1kzb3Y1NTdlekE?oc=5",
         "publisher_url": "https://lbbonline.com",
-        "feed": "Hitlist watch 5/8"
+        "feed": "Hitlist watch 3/8"
       },
       "contacts": [],
       "origin": "automated",
@@ -2331,7 +2367,7 @@
         "label": "yespress.io",
         "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE5COHdsNU1VbFNzZ2JWOEZtUkxKUjRrSUU5SUZBaWNlSjRNdU9rZHhrZ3daZW1GTWpyZUc5RFpUNA?oc=5",
         "publisher_url": "https://yespress.io",
-        "feed": "Hitlist watch 3/8"
+        "feed": "Hitlist watch 8/8"
       },
       "contacts": [],
       "origin": "automated",
