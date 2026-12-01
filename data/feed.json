@@ -1,11 +1,11 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-01T08:52:15Z",
-  "last_successful_fetch": "2026-12-01T08:52:15Z",
+  "generated_at": "2026-12-01T11:33:13Z",
+  "last_successful_fetch": "2026-12-01T11:33:13Z",
   "status": "healthy",
   "sources_ok": 20,
   "sources_total": 20,
-  "new_items_this_run": 97,
+  "new_items_this_run": 69,
   "sources": [
     {
       "name": "UK agency account wins",
@@ -25,7 +25,7 @@
     {
       "name": "UK creative campaigns",
       "state": "ok",
-      "items": 2
+      "items": 1
     },
     {
       "name": "EMEA creative campaigns",
@@ -70,45 +70,83 @@
     {
       "name": "Hitlist watch 1/8",
       "state": "ok",
-      "items": 5
+      "items": 15
     },
     {
       "name": "Hitlist watch 2/8",
       "state": "ok",
-      "items": 13
+      "items": 8
     },
     {
       "name": "Hitlist watch 3/8",
       "state": "ok",
-      "items": 16
+      "items": 13
     },
     {
       "name": "Hitlist watch 4/8",
       "state": "ok",
-      "items": 12
+      "items": 11
     },
     {
       "name": "Hitlist watch 5/8",
       "state": "ok",
-      "items": 29
+      "items": 4
     },
     {
       "name": "Hitlist watch 6/8",
       "state": "ok",
-      "items": 4
+      "items": 8
     },
     {
       "name": "Hitlist watch 7/8",
       "state": "ok",
-      "items": 17
+      "items": 7
     },
     {
       "name": "Hitlist watch 8/8",
       "state": "ok",
-      "items": 6
+      "items": 4
     }
   ],
   "items": [
+    {
+      "type": "Account win",
+      "priority": "High",
+      "sector": "Creative & production",
+      "signal_score": 85,
+      "signal_reasons": [
+        "A named hitlist agency appears alongside a client-account appointment or win. This is an early relationship-opening signal, not an awarded production brief.",
+        "Agency name matches the private target list; identity still needs verification."
+      ],
+      "priority_reason": "A named hitlist agency appears alongside a client-account appointment or win. This is an early relationship-opening signal, not an awarded production brief.",
+      "next_action": "Verify the agency and client appointment, identify the account lead or head of production, then ask about upcoming campaign planning and external suppliers.",
+      "angle": "A new client relationship can lead to future production. Confirm whether work is in planning and whether production suppliers are already selected.",
+      "ask": "I saw the recent client appointment and was curious how you approach external film and social production as that relationship develops?",
+      "region": "To verify",
+      "region_evidence": "Search-market context only",
+      "search_market": "UK/EMEA/US",
+      "caution": "Headline-level lead. Confirm agency/client identity and original source before reaching out. Neither an open production brief nor budget is confirmed by a news headline alone.",
+      "id": "rss-e10b9c8fda391beb",
+      "date": "2026-12-01",
+      "title": "Ramazzotti Appoints Lucky Generals as Agency of Record — LBB",
+      "summary": "Source-linked headline from LBB - Little Black Book. Check the report to confirm full details, campaign credits and territory.",
+      "agency": "LUCKY GENERALS",
+      "brand": "Brand to confirm",
+      "production": "Not established by headline",
+      "source": {
+        "label": "LBB - Little Black Book",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWDBWTnFBWXFRR2lwbEl3MGtYNy1jUXh0OGgzMmxQdXBLdkNvVTZKTTdxTHJnOXJPRy1sUXpTRjI5LXYwWWxsSG1mZVdOVjBSam9YWnVIUDBPWWx5NWIwZjBxTFcxUjNVOVlTMDg3XzlxMmdSZzV6NVJVSWcwcDVkTG1sckt3Qk0z?oc=5",
+        "publisher_url": "https://lbbonline.com",
+        "feed": "Hitlist watch 3/8"
+      },
+      "contacts": [],
+      "origin": "automated",
+      "review_status": "Headline collected — requires review",
+      "target_match": true,
+      "talent_signal": false,
+      "target_note": "Hitlist name match; verify this is the intended agency before outreach.",
+      "contact_note": "Contacts are not inferred from news headlines. Verify names, titles and public profiles separately before outreach."
+    },
     {
       "type": "Account win",
       "priority": "High",
@@ -2442,7 +2480,7 @@
         "label": "yespress.io",
         "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE5COHdsNU1VbFNzZ2JWOEZtUkxKUjRrSUU5SUZBaWNlSjRNdU9rZHhrZ3daZW1GTWpyZUc5RFpUNA?oc=5",
         "publisher_url": "https://yespress.io",
-        "feed": "Hitlist watch 8/8"
+        "feed": "Hitlist watch 7/8"
       },
       "contacts": [],
       "origin": "automated",
