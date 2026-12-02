@@ -1,11 +1,11 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-02T08:53:42Z",
-  "last_successful_fetch": "2026-12-02T08:53:42Z",
+  "generated_at": "2026-12-02T11:35:03Z",
+  "last_successful_fetch": "2026-12-02T11:35:03Z",
   "status": "healthy",
   "sources_ok": 20,
   "sources_total": 20,
-  "new_items_this_run": 138,
+  "new_items_this_run": 121,
   "sources": [
     {
       "name": "UK agency account wins",
@@ -30,7 +30,7 @@
     {
       "name": "EMEA creative campaigns",
       "state": "ok",
-      "items": 0
+      "items": 1
     },
     {
       "name": "US creative campaigns",
@@ -70,42 +70,42 @@
     {
       "name": "Hitlist watch 1/8",
       "state": "ok",
-      "items": 16
+      "items": 0
     },
     {
       "name": "Hitlist watch 2/8",
       "state": "ok",
-      "items": 0
+      "items": 46
     },
     {
       "name": "Hitlist watch 3/8",
       "state": "ok",
-      "items": 47
+      "items": 9
     },
     {
       "name": "Hitlist watch 4/8",
       "state": "ok",
-      "items": 9
+      "items": 12
     },
     {
       "name": "Hitlist watch 5/8",
       "state": "ok",
-      "items": 12
+      "items": 21
     },
     {
       "name": "Hitlist watch 6/8",
       "state": "ok",
-      "items": 20
+      "items": 9
     },
     {
       "name": "Hitlist watch 7/8",
       "state": "ok",
-      "items": 9
+      "items": 22
     },
     {
       "name": "Hitlist watch 8/8",
       "state": "ok",
-      "items": 30
+      "items": 7
     }
   ],
   "items": [
@@ -162,7 +162,7 @@
       "ask": "I saw the recent client appointment and was curious how you approach external film and social production as that relationship develops?",
       "region": "To verify",
       "region_evidence": "Search-market context only",
-      "search_market": "UK",
+      "search_market": "EMEA",
       "caution": "Headline-level lead. Confirm agency/client identity and original source before reaching out. Neither an open production brief nor budget is confirmed by a news headline alone.",
       "id": "rss-dbc472d5ecb94e6f",
       "date": "2026-11-30",
@@ -175,7 +175,7 @@
         "label": "Campaign UK",
         "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMHVoaTQ3V1cwQ3Y2YnhSdTFrOEFvNi1tTzd2eUd5akRuUjlQOGJZMXpOSVZ3NkdYRG1FeGx3NUNGZlhpNFllSlo4eko4SXQtbEJlaUVRVEgwUjRrbXdwc1g5bnJDMEY0SDVvSWpVYnpFcmpac1cxUG9PM2h6RGJvUDcwTk9aUE94M1hVVjlZRnhuQTczQkF2TVB4Q3QtYWhMLWdGNmRkSjAwMzU1eElkei1IZG42bkFndnhqc2dIZFZaMVBFUm9VTGR3?oc=5",
         "publisher_url": "https://www.campaignlive.co.uk",
-        "feed": "UK creative campaigns"
+        "feed": "EMEA creative campaigns"
       },
       "contacts": [],
       "origin": "automated",
@@ -536,7 +536,7 @@
       "ask": "I noticed the campaign. Do you usually handle follow-on film and social assets internally or work with additional production partners?",
       "region": "To verify",
       "region_evidence": "Search-market context only",
-      "search_market": "US",
+      "search_market": "UK",
       "caution": "Headline-level lead. Confirm agency/client identity and original source before reaching out. Neither an open production brief nor budget is confirmed by a news headline alone.",
       "id": "rss-30b89be9fda684ca",
       "date": "2026-12-01",
@@ -549,7 +549,7 @@
         "label": "LBB - Little Black Book",
         "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9uRzJ4eE1tb1FqWFBseGhUdXJlMy1BbnFNX1RZcWJFZWRwZUVQR2xIMTJmTVNPdWNuUnNfRGYwenp3UzdlTHV0QWhVbVZKbVFBMkF3NHBSMUhPWFRB?oc=5",
         "publisher_url": "https://lbbonline.com",
-        "feed": "US creative campaigns"
+        "feed": "UK creative campaigns"
       },
       "contacts": [],
       "origin": "automated",
@@ -1075,7 +1075,7 @@
         "label": "LBB - Little Black Book",
         "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVk5RZEtJbC04Y0VwZFI2VmVuMHh6WjNZWDVqTlY5Um1ud0VJOV96ZVR2Z2lqd0NaZVNyaDFCZG5OaFUxanRLMEtvYVBQR0J6RWtZNkZDVHZCZzBYTVVzZVQ5OWhWUWpLaXJ0bWZjbFVaeVRzWDlFbXVtY3YyZHc5bXRPMHEtc0tl?oc=5",
         "publisher_url": "https://lbbonline.com",
-        "feed": "Hitlist watch 3/8"
+        "feed": "Hitlist watch 2/8"
       },
       "contacts": [],
       "origin": "automated",
