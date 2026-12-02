@@ -1,11 +1,11 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-02T02:39:59Z",
-  "last_successful_fetch": "2026-12-02T02:39:59Z",
+  "generated_at": "2026-12-02T05:30:51Z",
+  "last_successful_fetch": "2026-12-02T05:30:51Z",
   "status": "healthy",
   "sources_ok": 20,
   "sources_total": 20,
-  "new_items_this_run": 123,
+  "new_items_this_run": 133,
   "sources": [
     {
       "name": "UK agency account wins",
@@ -25,22 +25,22 @@
     {
       "name": "UK creative campaigns",
       "state": "ok",
-      "items": 2
+      "items": 1
     },
     {
       "name": "EMEA creative campaigns",
       "state": "ok",
-      "items": 1
+      "items": 0
     },
     {
       "name": "US creative campaigns",
       "state": "ok",
-      "items": 2
+      "items": 1
     },
     {
       "name": "UK talent agencies",
       "state": "ok",
-      "items": 2
+      "items": 1
     },
     {
       "name": "EMEA talent agencies",
@@ -70,42 +70,42 @@
     {
       "name": "Hitlist watch 1/8",
       "state": "ok",
-      "items": 8
+      "items": 6
     },
     {
       "name": "Hitlist watch 2/8",
       "state": "ok",
-      "items": 6
+      "items": 5
     },
     {
       "name": "Hitlist watch 3/8",
       "state": "ok",
-      "items": 16
+      "items": 0
     },
     {
       "name": "Hitlist watch 4/8",
       "state": "ok",
-      "items": 0
+      "items": 47
     },
     {
       "name": "Hitlist watch 5/8",
       "state": "ok",
-      "items": 31
+      "items": 33
     },
     {
       "name": "Hitlist watch 6/8",
       "state": "ok",
-      "items": 32
+      "items": 12
     },
     {
       "name": "Hitlist watch 7/8",
       "state": "ok",
-      "items": 12
+      "items": 24
     },
     {
       "name": "Hitlist watch 8/8",
       "state": "ok",
-      "items": 24
+      "items": 14
     }
   ],
   "items": [
@@ -625,7 +625,7 @@
         "label": "LBB - Little Black Book",
         "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4xYXpwTEFPcW1sSUpYaVJnd29UNHd5cGI1bk01dnFXc3hwLUJmakduOHdKaEFTM0NWVGNoZFJqMGs2WEs0SDRPU2lxSlkyWUJVZTZqaW5zT0N5d3pUbDhLczZ2WDkwNFdhVTU1NA?oc=5",
         "publisher_url": "https://lbbonline.com",
-        "feed": "Hitlist watch 6/8"
+        "feed": "Hitlist watch 5/8"
       },
       "contacts": [],
       "origin": "automated",
@@ -1075,7 +1075,7 @@
         "label": "LBB - Little Black Book",
         "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVk5RZEtJbC04Y0VwZFI2VmVuMHh6WjNZWDVqTlY5Um1ud0VJOV96ZVR2Z2lqd0NaZVNyaDFCZG5OaFUxanRLMEtvYVBQR0J6RWtZNkZDVHZCZzBYTVVzZVQ5OWhWUWpLaXJ0bWZjbFVaeVRzWDlFbXVtY3YyZHc5bXRPMHEtc0tl?oc=5",
         "publisher_url": "https://lbbonline.com",
-        "feed": "Hitlist watch 6/8"
+        "feed": "Hitlist watch 5/8"
       },
       "contacts": [],
       "origin": "automated",
