@@ -1,16 +1,16 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-03T12:38:08Z",
-  "last_successful_fetch": "2026-12-03T12:38:08Z",
-  "status": "partial",
-  "sources_ok": 19,
+  "generated_at": "2026-12-03T15:50:22Z",
+  "last_successful_fetch": "2026-12-03T15:50:22Z",
+  "status": "healthy",
+  "sources_ok": 20,
   "sources_total": 20,
-  "new_items_this_run": 89,
+  "new_items_this_run": 90,
   "sources": [
     {
       "name": "UK agency account wins",
       "state": "ok",
-      "items": 6
+      "items": 7
     },
     {
       "name": "EMEA agency account wins",
@@ -30,7 +30,7 @@
     {
       "name": "EMEA creative campaigns",
       "state": "ok",
-      "items": 1
+      "items": 0
     },
     {
       "name": "US creative campaigns",
@@ -70,46 +70,83 @@
     {
       "name": "Hitlist watch 1/8",
       "state": "ok",
-      "items": 15
+      "items": 7
     },
     {
       "name": "Hitlist watch 2/8",
       "state": "ok",
-      "items": 7
+      "items": 11
     },
     {
       "name": "Hitlist watch 3/8",
       "state": "ok",
-      "items": 29
+      "items": 4
     },
     {
       "name": "Hitlist watch 4/8",
       "state": "ok",
-      "items": 9
+      "items": 8
     },
     {
       "name": "Hitlist watch 5/8",
       "state": "ok",
-      "items": 17
+      "items": 16
     },
     {
       "name": "Hitlist watch 6/8",
-      "state": "error",
-      "items": 0,
-      "reason": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "name": "Hitlist watch 7/8",
       "state": "ok",
       "items": 16
     },
     {
-      "name": "Hitlist watch 8/8",
+      "name": "Hitlist watch 7/8",
       "state": "ok",
       "items": 0
+    },
+    {
+      "name": "Hitlist watch 8/8",
+      "state": "ok",
+      "items": 30
     }
   ],
   "items": [
+    {
+      "type": "Account win",
+      "priority": "High",
+      "sector": "Creative & production",
+      "signal_score": 85,
+      "signal_reasons": [
+        "A named hitlist agency appears alongside a client-account appointment or win. This is an early relationship-opening signal, not an awarded production brief.",
+        "Agency name matches the private target list; identity still needs verification."
+      ],
+      "priority_reason": "A named hitlist agency appears alongside a client-account appointment or win. This is an early relationship-opening signal, not an awarded production brief.",
+      "next_action": "Verify the agency and client appointment, identify the account lead or head of production, then ask about upcoming campaign planning and external suppliers.",
+      "angle": "A new client relationship can lead to future production. Confirm whether work is in planning and whether production suppliers are already selected.",
+      "ask": "I saw the recent client appointment and was curious how you approach external film and social production as that relationship develops?",
+      "region": "To verify",
+      "region_evidence": "Search-market context only",
+      "search_market": "UK/EMEA/US",
+      "caution": "Headline-level lead. Confirm agency/client identity and original source before reaching out. Neither an open production brief nor budget is confirmed by a news headline alone.",
+      "id": "rss-2224a37d96a4d5a4",
+      "date": "2026-12-03",
+      "title": "Stannah Appoints VCCP as Global Agency of Record Ahead of 160th Anniversary — LBB",
+      "summary": "Source-linked headline from LBB - Little Black Book. Check the report to confirm full details, campaign credits and territory.",
+      "agency": "VCCP",
+      "brand": "Brand to confirm",
+      "production": "Not established by headline",
+      "source": {
+        "label": "LBB - Little Black Book",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMkhqTjlKUmVjXzY1dUtqd0lidERSMmtOQUxrV3ExUzlTeUk3c0kwcTJpNzJQYmdYdHNaU0FCV0hMUGVidzVOU0ptT09IRG9ITk1FTkJjNTh0Q0NVR0JaTG1pYjRrdHFsR2FleVl0dEFFMm1iNHdvRDRHR2tSVDBRQXBFMTF2VGZvbWhEc2RUVEl4OFhlbGtKU3FpUHlRQWFSRUdKUw?oc=5",
+        "publisher_url": "https://lbbonline.com",
+        "feed": "Hitlist watch 8/8"
+      },
+      "contacts": [],
+      "origin": "automated",
+      "review_status": "Headline collected — requires review",
+      "target_match": true,
+      "talent_signal": false,
+      "target_note": "Hitlist name match; verify this is the intended agency before outreach.",
+      "contact_note": "Contacts are not inferred from news headlines. Verify names, titles and public profiles separately before outreach."
+    },
     {
       "type": "Account win",
       "priority": "High",
@@ -138,7 +175,7 @@
         "label": "LBB - Little Black Book",
         "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWDBWTnFBWXFRR2lwbEl3MGtYNy1jUXh0OGgzMmxQdXBLdkNvVTZKTTdxTHJnOXJPRy1sUXpTRjI5LXYwWWxsSG1mZVdOVjBSam9YWnVIUDBPWWx5NWIwZjBxTFcxUjNVOVlTMDg3XzlxMmdSZzV6NVJVSWcwcDVkTG1sckt3Qk0z?oc=5",
         "publisher_url": "https://lbbonline.com",
-        "feed": "Hitlist watch 2/8"
+        "feed": "Hitlist watch 1/8"
       },
       "contacts": [],
       "origin": "automated",
