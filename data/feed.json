@@ -1,21 +1,21 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-04T08:43:22Z",
-  "last_successful_fetch": "2026-12-04T08:43:22Z",
+  "generated_at": "2026-12-04T10:26:53Z",
+  "last_successful_fetch": "2026-12-04T10:26:53Z",
   "status": "healthy",
   "sources_ok": 20,
   "sources_total": 20,
-  "new_items_this_run": 111,
+  "new_items_this_run": 95,
   "sources": [
     {
       "name": "UK agency account wins",
       "state": "ok",
-      "items": 8
+      "items": 7
     },
     {
       "name": "EMEA agency account wins",
       "state": "ok",
-      "items": 7
+      "items": 8
     },
     {
       "name": "US agency account wins",
@@ -25,7 +25,7 @@
     {
       "name": "UK creative campaigns",
       "state": "ok",
-      "items": 4
+      "items": 2
     },
     {
       "name": "EMEA creative campaigns",
@@ -70,42 +70,42 @@
     {
       "name": "Hitlist watch 1/8",
       "state": "ok",
-      "items": 26
+      "items": 35
     },
     {
       "name": "Hitlist watch 2/8",
       "state": "ok",
-      "items": 7
+      "items": 0
     },
     {
       "name": "Hitlist watch 3/8",
       "state": "ok",
-      "items": 7
+      "items": 9
     },
     {
       "name": "Hitlist watch 4/8",
       "state": "ok",
-      "items": 28
+      "items": 10
     },
     {
       "name": "Hitlist watch 5/8",
       "state": "ok",
-      "items": 8
+      "items": 7
     },
     {
       "name": "Hitlist watch 6/8",
       "state": "ok",
-      "items": 17
+      "items": 16
     },
     {
       "name": "Hitlist watch 7/8",
       "state": "ok",
-      "items": 15
+      "items": 4
     },
     {
       "name": "Hitlist watch 8/8",
       "state": "ok",
-      "items": 5
+      "items": 17
     }
   ],
   "items": [
@@ -162,7 +162,7 @@
       "ask": "I saw the recent client appointment and was curious how you approach external film and social production as that relationship develops?",
       "region": "To verify",
       "region_evidence": "Search-market context only",
-      "search_market": "UK/EMEA/US",
+      "search_market": "US",
       "caution": "Headline-level lead. Confirm agency/client identity and original source before reaching out. Neither an open production brief nor budget is confirmed by a news headline alone.",
       "id": "rss-e10b9c8fda391beb",
       "date": "2026-12-01",
@@ -175,7 +175,7 @@
         "label": "LBB - Little Black Book",
         "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWDBWTnFBWXFRR2lwbEl3MGtYNy1jUXh0OGgzMmxQdXBLdkNvVTZKTTdxTHJnOXJPRy1sUXpTRjI5LXYwWWxsSG1mZVdOVjBSam9YWnVIUDBPWWx5NWIwZjBxTFcxUjNVOVlTMDg3XzlxMmdSZzV6NVJVSWcwcDVkTG1sckt3Qk0z?oc=5",
         "publisher_url": "https://lbbonline.com",
-        "feed": "Hitlist watch 3/8"
+        "feed": "US agency account wins"
       },
       "contacts": [],
       "origin": "automated",
@@ -326,6 +326,43 @@
         "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNei16aWN2MzNTYzZIamRXVEQxeFZiSTEyWk5TV1BNYzFkcnhwXzJaQklTd0U0R3d2al85NHlHWk5STE5JMUZRbWdxalRFajkwN240dnpRME1PS1VzcFJpRGVXbDAtRDh4bXZ2NjFycDZtNXdhTl9lVkJQSW1CQ0F3R244azVFZ3o0?oc=5",
         "publisher_url": "https://wisevoter.com",
         "feed": "US agency account wins"
+      },
+      "contacts": [],
+      "origin": "automated",
+      "review_status": "Headline collected — requires review",
+      "target_match": false,
+      "talent_signal": false,
+      "target_note": "No agency hitlist match confirmed",
+      "contact_note": "Contacts are not inferred from news headlines. Verify names, titles and public profiles separately before outreach."
+    },
+    {
+      "type": "Account win",
+      "priority": "Medium",
+      "sector": "Creative & production",
+      "signal_score": 65,
+      "signal_reasons": [
+        "Agency/client appointment reported, but this is not a verified hitlist win or production requirement."
+      ],
+      "priority_reason": "Agency/client appointment reported, but this is not a verified hitlist win or production requirement.",
+      "next_action": "Check whether the account fits GATE’s sectors, confirm decision-makers and whether external production is relevant.",
+      "angle": "An agency/client appointment may lead to creative production, but no production brief is established.",
+      "ask": "I saw the account appointment and wondered how the team usually brings production partners into new client work?",
+      "region": "To verify",
+      "region_evidence": "Search-market context only",
+      "search_market": "EMEA",
+      "caution": "Headline-level lead. Confirm agency/client identity and original source before reaching out. Neither an open production brief nor budget is confirmed by a news headline alone.",
+      "id": "rss-d3eeb539e87995bf",
+      "date": "2026-12-04",
+      "title": "BMW appoints McCann as global creative agency after competitive pitch",
+      "summary": "Source-linked headline from Indian Television Dot Com. Check the report to confirm full details, campaign credits and territory.",
+      "agency": "Agency to confirm",
+      "brand": "Brand to confirm",
+      "production": "Not established by headline",
+      "source": {
+        "label": "Indian Television Dot Com",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQU2E4WGRIeWc2TWJxSDh0NDBWWlA1VWU0ZUJmbHVKbUU4QmloSENrc3dqMEJQdERyWTEyemlFUmUzdlBCYWlDSVpiQ1ktVUtqZEpQUzhxWHVpcTdCT1lpUHNKYXhsN05IOGt1bHJkbWk1Z1VZZEcxOW5HU1FOQkZyMnFTU2I0MGo0a0pmR3gwWHJIQWFMa3FEZ015eU9zZGJsbElXVkh3?oc=5",
+        "publisher_url": "https://indiantelevision.com",
+        "feed": "EMEA agency account wins"
       },
       "contacts": [],
       "origin": "automated",
@@ -1739,7 +1776,7 @@
       "ask": "How does your team typically plan film and content production?",
       "region": "UK",
       "region_evidence": "Headline evidence",
-      "search_market": "UK",
+      "search_market": "UK/EMEA/US",
       "caution": "Headline-level lead. Confirm agency/client identity and original source before reaching out. Neither an open production brief nor budget is confirmed by a news headline alone.",
       "id": "rss-f4c3b3c83e927ab5",
       "date": "2026-11-26",
@@ -1752,7 +1789,7 @@
         "label": "LBB - Little Black Book",
         "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVXJxV0g0Z0UzMUtveERXejl4Wlp6ZjNKQjkwaGtFZzc3VlVtdUJNTmZCZTFoQ1BhTE44eDJXUXNpWEduY2FXOWVhZDZYdVh2c0NhR0tOcnFoRE84YTFEcEZNMmVoVWQyTk1FZFdCdTVXMWN6N1pSWUQ4YmxNQ1FOWjhUTTVGeGNIR0Q1aEZFYjZJa0Z1NXFocy1OXzNGTk1CY1NJQUhQdWwxbW5aTlhmN3JEQnoyX2hL?oc=5",
         "publisher_url": "https://lbbonline.com",
-        "feed": "UK agency account wins"
+        "feed": "Hitlist watch 1/8"
       },
       "contacts": [],
       "origin": "automated",
@@ -2134,7 +2171,7 @@
         "label": "LBB - Little Black Book",
         "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVFpjMUU4c2REM2FiUjJQbHRsc2U0NUlqOFZVb0J3WklDdWkySS1PcnFfMi1EdFptMjFDN3JqOW9WOG53VW1DNGg0eXJ4d3ZPcGJ3amxWTE9QY1YycEFiNC1nSUY5U1l5aGFqcnlETHAwei1Edzkwb2doT09TSEx3S0JRaTZUNG1SSHlfamtJMV9wLUxZR1ZJbnRzUWdmaE9PQjJv?oc=5",
         "publisher_url": "https://lbbonline.com",
-        "feed": "Hitlist watch 7/8"
+        "feed": "Hitlist watch 5/8"
       },
       "contacts": [],
       "origin": "automated",
