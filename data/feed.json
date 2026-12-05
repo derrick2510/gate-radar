@@ -1,11 +1,11 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-05T05:24:07Z",
-  "last_successful_fetch": "2026-12-05T05:24:07Z",
+  "generated_at": "2026-12-05T07:38:33Z",
+  "last_successful_fetch": "2026-12-05T07:38:33Z",
   "status": "healthy",
   "sources_ok": 20,
   "sources_total": 20,
-  "new_items_this_run": 179,
+  "new_items_this_run": 136,
   "sources": [
     {
       "name": "UK agency account wins",
@@ -15,7 +15,7 @@
     {
       "name": "EMEA agency account wins",
       "state": "ok",
-      "items": 8
+      "items": 9
     },
     {
       "name": "US agency account wins",
@@ -25,12 +25,12 @@
     {
       "name": "UK creative campaigns",
       "state": "ok",
-      "items": 4
+      "items": 5
     },
     {
       "name": "EMEA creative campaigns",
       "state": "ok",
-      "items": 0
+      "items": 1
     },
     {
       "name": "US creative campaigns",
@@ -70,32 +70,32 @@
     {
       "name": "Hitlist watch 1/8",
       "state": "ok",
-      "items": 17
+      "items": 28
     },
     {
       "name": "Hitlist watch 2/8",
       "state": "ok",
-      "items": 0
+      "items": 15
     },
     {
       "name": "Hitlist watch 3/8",
       "state": "ok",
-      "items": 43
+      "items": 13
     },
     {
       "name": "Hitlist watch 4/8",
       "state": "ok",
-      "items": 30
+      "items": 28
     },
     {
       "name": "Hitlist watch 5/8",
       "state": "ok",
-      "items": 27
+      "items": 7
     },
     {
       "name": "Hitlist watch 6/8",
       "state": "ok",
-      "items": 26
+      "items": 17
     },
     {
       "name": "Hitlist watch 7/8",
@@ -105,7 +105,7 @@
     {
       "name": "Hitlist watch 8/8",
       "state": "ok",
-      "items": 30
+      "items": 17
     }
   ],
   "items": [
@@ -124,7 +124,7 @@
       "ask": "I saw the recent client appointment and was curious how you approach external film and social production as that relationship develops?",
       "region": "To verify",
       "region_evidence": "Search-market context only",
-      "search_market": "UK/EMEA/US",
+      "search_market": "UK",
       "caution": "Headline-level lead. Confirm agency/client identity and original source before reaching out. Neither an open production brief nor budget is confirmed by a news headline alone.",
       "id": "rss-2224a37d96a4d5a4",
       "date": "2026-12-03",
@@ -137,7 +137,7 @@
         "label": "LBB - Little Black Book",
         "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMkhqTjlKUmVjXzY1dUtqd0lidERSMmtOQUxrV3ExUzlTeUk3c0kwcTJpNzJQYmdYdHNaU0FCV0hMUGVidzVOU0ptT09IRG9ITk1FTkJjNTh0Q0NVR0JaTG1pYjRrdHFsR2FleVl0dEFFMm1iNHdvRDRHR2tSVDBRQXBFMTF2VGZvbWhEc2RUVEl4OFhlbGtKU3FpUHlRQWFSRUdKUw?oc=5",
         "publisher_url": "https://lbbonline.com",
-        "feed": "Hitlist watch 3/8"
+        "feed": "UK agency account wins"
       },
       "contacts": [],
       "origin": "automated",
@@ -175,7 +175,7 @@
         "label": "LBB - Little Black Book",
         "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWDBWTnFBWXFRR2lwbEl3MGtYNy1jUXh0OGgzMmxQdXBLdkNvVTZKTTdxTHJnOXJPRy1sUXpTRjI5LXYwWWxsSG1mZVdOVjBSam9YWnVIUDBPWWx5NWIwZjBxTFcxUjNVOVlTMDg3XzlxMmdSZzV6NVJVSWcwcDVkTG1sckt3Qk0z?oc=5",
         "publisher_url": "https://lbbonline.com",
-        "feed": "Hitlist watch 5/8"
+        "feed": "Hitlist watch 3/8"
       },
       "contacts": [],
       "origin": "automated",
@@ -1658,7 +1658,7 @@
       "ask": "How does your team typically plan film and content production?",
       "region": "To verify",
       "region_evidence": "Search-market context only",
-      "search_market": "UK",
+      "search_market": "EMEA",
       "caution": "Headline-level lead. Confirm agency/client identity and original source before reaching out. Neither an open production brief nor budget is confirmed by a news headline alone.",
       "id": "rss-d4e5ccd5e37c1d1e",
       "date": "2026-12-04",
@@ -1671,7 +1671,7 @@
         "label": "Campaign UK",
         "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMjgwekY4TXZFM1ZCVDZ3Ymc3OWNPSm5JSFRVVklETHNMTzNzeVpvb3lQek1QeW9sUTZ5WC1GNzUxbGFzbVVpVmYwXzBwZnlqNDFiVTNfZFl4c3BMNVVHTjctTnk2eEs2RXgtVVJGVVdPUndkUm80SFd4cTNzZ0lOSHF4ekt2SG1nWk9xakE2ZEZPSUd4V3J5QmVsb19RN1hJQl85WXNjSHF4dw?oc=5",
         "publisher_url": "https://www.campaignlive.co.uk",
-        "feed": "UK agency account wins"
+        "feed": "EMEA creative campaigns"
       },
       "contacts": [],
       "origin": "automated",
@@ -1734,7 +1734,7 @@
       "ask": "How does your team typically plan film and content production?",
       "region": "To verify",
       "region_evidence": "Search-market context only",
-      "search_market": "UK/EMEA/US",
+      "search_market": "US",
       "caution": "Headline-level lead. Confirm agency/client identity and original source before reaching out. Neither an open production brief nor budget is confirmed by a news headline alone.",
       "id": "rss-b273cdf645c659e1",
       "date": "2026-12-02",
@@ -1747,7 +1747,7 @@
         "label": "LBB - Little Black Book",
         "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZkU3bl9JYU1ydVFtNE1lenRfaUlMalY4U2FYanIxOVg3T3FodjdVQUdzNzY2aGpGN05INUh1bDhQOFVDWlR5cVNBcWNtY2FTUkItUFFMb084RWJfODZzeDZlN1ZxVFlZSzZ3YjQzc0c4cFdIY1M4V1hMQXQ3eW1KNnQ2OXFiYUpFTjU2SXM4YzlIZWlS?oc=5",
         "publisher_url": "https://lbbonline.com",
-        "feed": "Hitlist watch 4/8"
+        "feed": "US agency account wins"
       },
       "contacts": [],
       "origin": "automated",
@@ -2396,7 +2396,7 @@
         "label": "LBB - Little Black Book",
         "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5BdXNDTjdFOUpVOXZSemZTbjRaZUMyeFZ0LURFU2NUcXlCdkhGYzh5dVlNT1JQR0FveDFlQnJmODgwVDhHUFpHQWN1VXVfcnVSWDdRUi03NHJYdF9ZaGRQa1kzb3Y1NTdlekE?oc=5",
         "publisher_url": "https://lbbonline.com",
-        "feed": "Hitlist watch 4/8"
+        "feed": "Hitlist watch 2/8"
       },
       "contacts": [],
       "origin": "automated",
