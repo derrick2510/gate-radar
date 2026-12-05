@@ -1,11 +1,11 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-04T23:15:07Z",
-  "last_successful_fetch": "2026-12-04T23:15:07Z",
+  "generated_at": "2026-12-05T00:16:56Z",
+  "last_successful_fetch": "2026-12-05T00:16:56Z",
   "status": "healthy",
   "sources_ok": 20,
   "sources_total": 20,
-  "new_items_this_run": 166,
+  "new_items_this_run": 119,
   "sources": [
     {
       "name": "UK agency account wins",
@@ -70,42 +70,42 @@
     {
       "name": "Hitlist watch 1/8",
       "state": "ok",
-      "items": 17
+      "items": 15
     },
     {
       "name": "Hitlist watch 2/8",
       "state": "ok",
-      "items": 15
+      "items": 30
     },
     {
       "name": "Hitlist watch 3/8",
       "state": "ok",
-      "items": 16
+      "items": 8
     },
     {
       "name": "Hitlist watch 4/8",
       "state": "ok",
-      "items": 0
+      "items": 32
     },
     {
       "name": "Hitlist watch 5/8",
       "state": "ok",
-      "items": 45
+      "items": 0
     },
     {
       "name": "Hitlist watch 6/8",
       "state": "ok",
-      "items": 31
+      "items": 9
     },
     {
       "name": "Hitlist watch 7/8",
       "state": "ok",
-      "items": 27
+      "items": 10
     },
     {
       "name": "Hitlist watch 8/8",
       "state": "ok",
-      "items": 26
+      "items": 18
     }
   ],
   "items": [
@@ -124,7 +124,7 @@
       "ask": "I saw the recent client appointment and was curious how you approach external film and social production as that relationship develops?",
       "region": "To verify",
       "region_evidence": "Search-market context only",
-      "search_market": "UK/EMEA/US",
+      "search_market": "UK",
       "caution": "Headline-level lead. Confirm agency/client identity and original source before reaching out. Neither an open production brief nor budget is confirmed by a news headline alone.",
       "id": "rss-2224a37d96a4d5a4",
       "date": "2026-12-03",
@@ -137,7 +137,7 @@
         "label": "LBB - Little Black Book",
         "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMkhqTjlKUmVjXzY1dUtqd0lidERSMmtOQUxrV3ExUzlTeUk3c0kwcTJpNzJQYmdYdHNaU0FCV0hMUGVidzVOU0ptT09IRG9ITk1FTkJjNTh0Q0NVR0JaTG1pYjRrdHFsR2FleVl0dEFFMm1iNHdvRDRHR2tSVDBRQXBFMTF2VGZvbWhEc2RUVEl4OFhlbGtKU3FpUHlRQWFSRUdKUw?oc=5",
         "publisher_url": "https://lbbonline.com",
-        "feed": "Hitlist watch 5/8"
+        "feed": "UK agency account wins"
       },
       "contacts": [],
       "origin": "automated",
@@ -1696,7 +1696,7 @@
       "ask": "How does your team typically plan film and content production?",
       "region": "To verify",
       "region_evidence": "Search-market context only",
-      "search_market": "UK/EMEA/US",
+      "search_market": "US",
       "caution": "Headline-level lead. Confirm agency/client identity and original source before reaching out. Neither an open production brief nor budget is confirmed by a news headline alone.",
       "id": "rss-b273cdf645c659e1",
       "date": "2026-12-02",
@@ -1709,7 +1709,7 @@
         "label": "LBB - Little Black Book",
         "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZkU3bl9JYU1ydVFtNE1lenRfaUlMalY4U2FYanIxOVg3T3FodjdVQUdzNzY2aGpGN05INUh1bDhQOFVDWlR5cVNBcWNtY2FTUkItUFFMb084RWJfODZzeDZlN1ZxVFlZSzZ3YjQzc0c4cFdIY1M4V1hMQXQ3eW1KNnQ2OXFiYUpFTjU2SXM4YzlIZWlS?oc=5",
         "publisher_url": "https://lbbonline.com",
-        "feed": "Hitlist watch 6/8"
+        "feed": "US agency account wins"
       },
       "contacts": [],
       "origin": "automated",
@@ -1738,16 +1738,16 @@
       "search_market": "US",
       "caution": "Headline-level lead. Confirm agency/client identity and original source before reaching out. Neither an open production brief nor budget is confirmed by a news headline alone.",
       "id": "rss-36956ac9319eddbe",
-      "date": "2026-12-02",
+      "date": "2026-12-01",
       "title": "New York talent agency acquires Phoenix firm behind college basketball series with Hall of Fame",
-      "summary": "Source-linked headline from ABC15 Arizona. Check the report to confirm full details, campaign credits and territory.",
+      "summary": "Source-linked headline from The Business Journals. Check the report to confirm full details, campaign credits and territory.",
       "agency": "Agency to confirm",
       "brand": "Brand to confirm",
       "production": "Not established by headline",
       "source": {
-        "label": "ABC15 Arizona",
-        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNSUZsbEJMY3RYZERBR2xvS20yT1VhNTNzamoyaXpvV2RfdEJ4X3JtcnphVVpfMGY1RklfWFh6amp3UWhSbXRPT3pTSzNTUWJhX2VGQzJwQUhKX0RpU01NRm9vaTY4TU1wSDNQMElDWEI4VlBnZmhJUmsxaFdLNW9yRzJHeEtjdDRZdmo4aHpESEpUck8yZHV5SUpyWUZYQzlIekhGdFppcTJVT25DeGRZVHhHOXRxNFduT2YzYXR0RjBXRi0xMHlYMHVOWQ?oc=5",
-        "publisher_url": "https://www.abc15.com",
+        "label": "The Business Journals",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMmx3UHEtSjZtcGFKYS1nVjF4eXRCdmw3YjFoZ2tDUjRxM1ZFQWRqTExQVlpCRmpNNG5mQW45LTY0UkhOTXJ4WWRUeGxMbS16ZFEyT2hPbmxmWkQzT2tiTlV4MHoxQldKSUVTNW9RZ1RqT0E0eW9ZSmlzS2E2WER4MnBQX2U3UGRyUkhqd0pfSERPWVNvc2ZMdkRJd1dTQjE2eGtmZGJvNFFfdw?oc=5",
+        "publisher_url": "https://www.bizjournals.com",
         "feed": "US talent agencies"
       },
       "contacts": [],
@@ -1938,7 +1938,7 @@
         "label": "LBB - Little Black Book",
         "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVXJxV0g0Z0UzMUtveERXejl4Wlp6ZjNKQjkwaGtFZzc3VlVtdUJNTmZCZTFoQ1BhTE44eDJXUXNpWEduY2FXOWVhZDZYdVh2c0NhR0tOcnFoRE84YTFEcEZNMmVoVWQyTk1FZFdCdTVXMWN6N1pSWUQ4YmxNQ1FOWjhUTTVGeGNIR0Q1aEZFYjZJa0Z1NXFocy1OXzNGTk1CY1NJQUhQdWwxbW5aTlhmN3JEQnoyX2hL?oc=5",
         "publisher_url": "https://lbbonline.com",
-        "feed": "Hitlist watch 5/8"
+        "feed": "Hitlist watch 4/8"
       },
       "contacts": [],
       "origin": "automated",
@@ -2320,7 +2320,7 @@
         "label": "LBB - Little Black Book",
         "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVFpjMUU4c2REM2FiUjJQbHRsc2U0NUlqOFZVb0J3WklDdWkySS1PcnFfMi1EdFptMjFDN3JqOW9WOG53VW1DNGg0eXJ4d3ZPcGJ3amxWTE9QY1YycEFiNC1nSUY5U1l5aGFqcnlETHAwei1Edzkwb2doT09TSEx3S0JRaTZUNG1SSHlfamtJMV9wLUxZR1ZJbnRzUWdmaE9PQjJv?oc=5",
         "publisher_url": "https://lbbonline.com",
-        "feed": "Hitlist watch 1/8"
+        "feed": "Hitlist watch 8/8"
       },
       "contacts": [],
       "origin": "automated",
@@ -2669,82 +2669,6 @@
       "target_match": false,
       "talent_signal": true,
       "target_note": "Talent agency signal; qualify roster, sector and relevance.",
-      "contact_note": "Contacts are not inferred from news headlines. Verify names, titles and public profiles separately before outreach."
-    },
-    {
-      "type": "Industry news",
-      "priority": "Low",
-      "sector": "Talent & representation",
-      "signal_score": 16,
-      "signal_reasons": [
-        "General creative-industry context. There is no concrete commissioning or account-win signal in the headline.",
-        "Talent/representation angle; identify a partnerships or content owner."
-      ],
-      "priority_reason": "General creative-industry context. There is no concrete commissioning or account-win signal in the headline.",
-      "next_action": "Monitor the account or research further; no immediate cold outreach recommended from this story alone.",
-      "angle": "Useful context to research, not enough to justify a production-specific approach by itself.",
-      "ask": "How does your team typically plan film and content production?",
-      "region": "To verify",
-      "region_evidence": "Search-market context only",
-      "search_market": "EMEA",
-      "caution": "Headline-level lead. Confirm agency/client identity and original source before reaching out. Neither an open production brief nor budget is confirmed by a news headline alone.",
-      "id": "rss-f6f2e3db788f3fa3",
-      "date": "2026-11-13",
-      "title": "Rwanda’s Dusabejambo signs with Hollywood talent agency CAA| The New Times",
-      "summary": "Source-linked headline from The New Times. Check the report to confirm full details, campaign credits and territory.",
-      "agency": "Agency to confirm",
-      "brand": "Brand to confirm",
-      "production": "Not established by headline",
-      "source": {
-        "label": "The New Times",
-        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNNFVJaXQ0Zm5uWTU0a3VXRmUxTG1GX3hqWWF3VHBPX1o3azVFMkxyYWV4OWYxSTlpT21mNEV6bUlKX1ZuVGpSbUY2ZHdMU2wyMDdGal90SzJXOG8xYmJHTEVyYXlGYzlMN0NRaVFpZVE0Wm80NzVQUFl6ajdOUVJ1Z3lrUkhzUEZjYmxTRVRrTUhrQ0tKa1ZpZjhxd0k4VTZOeXhjQ0xQRjdfS3hNZEsybXRUVzR4RmdHM1dHSVNKU0JSZ9IBwgFBVV95cUxNNFVJaXQ0Zm5uWTU0a3VXRmUxTG1GX3hqWWF3VHBPX1o3azVFMkxyYWV4OWYxSTlpT21mNEV6bUlKX1ZuVGpSbUY2ZHdMU2wyMDdGal90SzJXOG8xYmJHTEVyYXlGYzlMN0NRaVFpZVE0Wm80NzVQUFl6ajdOUVJ1Z3lrUkhzUEZjYmxTRVRrTUhrQ0tKa1ZpZjhxd0k4VTZOeXhjQ0xQRjdfS3hNZEsybXRUVzR4RmdHM1dHSVNKU0JSZw?oc=5",
-        "publisher_url": "https://www.newtimes.co.rw",
-        "feed": "EMEA talent agencies"
-      },
-      "contacts": [],
-      "origin": "automated",
-      "review_status": "Headline collected — requires review",
-      "target_match": false,
-      "talent_signal": true,
-      "target_note": "Talent agency signal; qualify roster, sector and relevance.",
-      "contact_note": "Contacts are not inferred from news headlines. Verify names, titles and public profiles separately before outreach."
-    },
-    {
-      "type": "Industry news",
-      "priority": "Low",
-      "sector": "Creative & production",
-      "signal_score": 16,
-      "signal_reasons": [
-        "General creative-industry context. There is no concrete commissioning or account-win signal in the headline.",
-        "Agency name matches the private target list; identity still needs verification."
-      ],
-      "priority_reason": "General creative-industry context. There is no concrete commissioning or account-win signal in the headline.",
-      "next_action": "Monitor the account or research further; no immediate cold outreach recommended from this story alone.",
-      "angle": "Useful context to research, not enough to justify a production-specific approach by itself.",
-      "ask": "How does your team typically plan film and content production?",
-      "region": "To verify",
-      "region_evidence": "Search-market context only",
-      "search_market": "EMEA",
-      "caution": "Headline-level lead. Confirm agency/client identity and original source before reaching out. Neither an open production brief nor budget is confirmed by a news headline alone.",
-      "id": "rss-15c4a5fbf3dd7286",
-      "date": "2026-11-13",
-      "title": "The Children’s Society “Save teenhood” by Good Agency",
-      "summary": "Source-linked headline from Campaign UK. Check the report to confirm full details, campaign credits and territory.",
-      "agency": "GOOD AGENCY",
-      "brand": "Brand to confirm",
-      "production": "Not established by headline",
-      "source": {
-        "label": "Campaign UK",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTGlRQzlCLWQ5bC0wTHQ0ZVRjTkRxd2hhY3BpbmtuUVM5cVJQQ1RPZ0lyd1VmZHNEN21JZ01CSmlpUnZSWEhwTmdxell1bWptWWxjUWNzR2E1RGFjdkVvZlF4UFBBdDJ2cXVnZ3FzYUdwcVl3bUVJUHlIeVg3TFYzc1NHWW1vWHhNZlpTd2h0Rll2RUFkTGlTOHZzbmlpNlhYeVhJdlR4THZhQ3hkQjZ5OFpDU1NQTkZI?oc=5",
-        "publisher_url": "https://www.campaignlive.co.uk",
-        "feed": "EMEA creative campaigns"
-      },
-      "contacts": [],
-      "origin": "automated",
-      "review_status": "Headline collected — requires review",
-      "target_match": true,
-      "talent_signal": false,
-      "target_note": "Hitlist name match; verify this is the intended agency before outreach.",
       "contact_note": "Contacts are not inferred from news headlines. Verify names, titles and public profiles separately before outreach."
     }
   ],
