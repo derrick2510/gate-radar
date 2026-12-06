@@ -1,11 +1,11 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-06T18:01:47Z",
-  "last_successful_fetch": "2026-12-06T18:01:47Z",
-  "status": "partial",
-  "sources_ok": 15,
+  "generated_at": "2026-12-06T19:17:21Z",
+  "last_successful_fetch": "2026-12-06T19:17:21Z",
+  "status": "healthy",
+  "sources_ok": 20,
   "sources_total": 20,
-  "new_items_this_run": 132,
+  "new_items_this_run": 124,
   "sources": [
     {
       "name": "UK agency account wins",
@@ -15,7 +15,7 @@
     {
       "name": "EMEA agency account wins",
       "state": "ok",
-      "items": 10
+      "items": 9
     },
     {
       "name": "US agency account wins",
@@ -25,13 +25,12 @@
     {
       "name": "UK creative campaigns",
       "state": "ok",
-      "items": 5
+      "items": 4
     },
     {
       "name": "EMEA creative campaigns",
-      "state": "error",
-      "items": 0,
-      "reason": "HTTP Error 429: Too Many Requests"
+      "state": "ok",
+      "items": 0
     },
     {
       "name": "US creative campaigns",
@@ -40,9 +39,8 @@
     },
     {
       "name": "UK talent agencies",
-      "state": "error",
-      "items": 0,
-      "reason": "HTTP Error 429: Too Many Requests"
+      "state": "ok",
+      "items": 1
     },
     {
       "name": "EMEA talent agencies",
@@ -61,56 +59,53 @@
     },
     {
       "name": "EMEA production procurement",
-      "state": "error",
-      "items": 0,
-      "reason": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "name": "US production procurement",
-      "state": "error",
-      "items": 0,
-      "reason": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "name": "Hitlist watch 1/8",
-      "state": "ok",
-      "items": 7
-    },
-    {
-      "name": "Hitlist watch 2/8",
-      "state": "ok",
-      "items": 17
-    },
-    {
-      "name": "Hitlist watch 3/8",
-      "state": "error",
-      "items": 0,
-      "reason": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "name": "Hitlist watch 4/8",
-      "state": "ok",
-      "items": 16
-    },
-    {
-      "name": "Hitlist watch 5/8",
       "state": "ok",
       "items": 0
     },
     {
+      "name": "US production procurement",
+      "state": "ok",
+      "items": 0
+    },
+    {
+      "name": "Hitlist watch 1/8",
+      "state": "ok",
+      "items": 25
+    },
+    {
+      "name": "Hitlist watch 2/8",
+      "state": "ok",
+      "items": 15
+    },
+    {
+      "name": "Hitlist watch 3/8",
+      "state": "ok",
+      "items": 29
+    },
+    {
+      "name": "Hitlist watch 4/8",
+      "state": "ok",
+      "items": 7
+    },
+    {
+      "name": "Hitlist watch 5/8",
+      "state": "ok",
+      "items": 34
+    },
+    {
       "name": "Hitlist watch 6/8",
       "state": "ok",
-      "items": 47
+      "items": 0
     },
     {
       "name": "Hitlist watch 7/8",
       "state": "ok",
-      "items": 30
+      "items": 9
     },
     {
       "name": "Hitlist watch 8/8",
       "state": "ok",
-      "items": 23
+      "items": 8
     }
   ],
   "items": [
@@ -129,7 +124,7 @@
       "ask": "I saw the recent client appointment and was curious how you approach external film and social production as that relationship develops?",
       "region": "To verify",
       "region_evidence": "Search-market context only",
-      "search_market": "UK/EMEA/US",
+      "search_market": "UK",
       "caution": "Headline-level lead. Confirm agency/client identity and original source before reaching out. Neither an open production brief nor budget is confirmed by a news headline alone.",
       "id": "rss-2224a37d96a4d5a4",
       "date": "2026-12-03",
@@ -142,7 +137,7 @@
         "label": "LBB - Little Black Book",
         "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMkhqTjlKUmVjXzY1dUtqd0lidERSMmtOQUxrV3ExUzlTeUk3c0kwcTJpNzJQYmdYdHNaU0FCV0hMUGVidzVOU0ptT09IRG9ITk1FTkJjNTh0Q0NVR0JaTG1pYjRrdHFsR2FleVl0dEFFMm1iNHdvRDRHR2tSVDBRQXBFMTF2VGZvbWhEc2RUVEl4OFhlbGtKU3FpUHlRQWFSRUdKUw?oc=5",
         "publisher_url": "https://lbbonline.com",
-        "feed": "Hitlist watch 6/8"
+        "feed": "UK agency account wins"
       },
       "contacts": [],
       "origin": "automated",
@@ -1713,7 +1708,7 @@
         "label": "Campaign UK",
         "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMjgwekY4TXZFM1ZCVDZ3Ymc3OWNPSm5JSFRVVklETHNMTzNzeVpvb3lQek1QeW9sUTZ5WC1GNzUxbGFzbVVpVmYwXzBwZnlqNDFiVTNfZFl4c3BMNVVHTjctTnk2eEs2RXgtVVJGVVdPUndkUm80SFd4cTNzZ0lOSHF4ekt2SG1nWk9xakE2ZEZPSUd4V3J5QmVsb19RN1hJQl85WXNjSHF4dw?oc=5",
         "publisher_url": "https://www.campaignlive.co.uk",
-        "feed": "UK creative campaigns"
+        "feed": "UK agency account wins"
       },
       "contacts": [],
       "origin": "automated",
@@ -2055,7 +2050,7 @@
         "label": "LBB - Little Black Book",
         "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVXJxV0g0Z0UzMUtveERXejl4Wlp6ZjNKQjkwaGtFZzc3VlVtdUJNTmZCZTFoQ1BhTE44eDJXUXNpWEduY2FXOWVhZDZYdVh2c0NhR0tOcnFoRE84YTFEcEZNMmVoVWQyTk1FZFdCdTVXMWN6N1pSWUQ4YmxNQ1FOWjhUTTVGeGNIR0Q1aEZFYjZJa0Z1NXFocy1OXzNGTk1CY1NJQUhQdWwxbW5aTlhmN3JEQnoyX2hL?oc=5",
         "publisher_url": "https://lbbonline.com",
-        "feed": "Hitlist watch 6/8"
+        "feed": "Hitlist watch 5/8"
       },
       "contacts": [],
       "origin": "automated",
