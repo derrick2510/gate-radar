@@ -1,11 +1,11 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-07T09:45:15Z",
-  "last_successful_fetch": "2026-12-07T09:45:15Z",
-  "status": "partial",
-  "sources_ok": 17,
+  "generated_at": "2026-12-07T11:26:34Z",
+  "last_successful_fetch": "2026-12-07T11:26:34Z",
+  "status": "healthy",
+  "sources_ok": 20,
   "sources_total": 20,
-  "new_items_this_run": 202,
+  "new_items_this_run": 134,
   "sources": [
     {
       "name": "UK agency account wins",
@@ -34,9 +34,8 @@
     },
     {
       "name": "US creative campaigns",
-      "state": "error",
-      "items": 0,
-      "reason": "HTTP Error 429: Too Many Requests"
+      "state": "ok",
+      "items": 1
     },
     {
       "name": "UK talent agencies",
@@ -50,9 +49,8 @@
     },
     {
       "name": "US talent agencies",
-      "state": "error",
-      "items": 0,
-      "reason": "HTTP Error 429: Too Many Requests"
+      "state": "ok",
+      "items": 2
     },
     {
       "name": "UK production procurement",
@@ -66,49 +64,48 @@
     },
     {
       "name": "US production procurement",
-      "state": "error",
-      "items": 0,
-      "reason": "HTTP Error 429: Too Many Requests"
+      "state": "ok",
+      "items": 0
     },
     {
       "name": "Hitlist watch 1/8",
       "state": "ok",
-      "items": 49
+      "items": 11
     },
     {
       "name": "Hitlist watch 2/8",
       "state": "ok",
-      "items": 31
+      "items": 30
     },
     {
       "name": "Hitlist watch 3/8",
       "state": "ok",
-      "items": 23
+      "items": 6
     },
     {
       "name": "Hitlist watch 4/8",
       "state": "ok",
-      "items": 25
+      "items": 17
     },
     {
       "name": "Hitlist watch 5/8",
       "state": "ok",
-      "items": 15
+      "items": 11
     },
     {
       "name": "Hitlist watch 6/8",
       "state": "ok",
-      "items": 29
+      "items": 16
     },
     {
       "name": "Hitlist watch 7/8",
       "state": "ok",
-      "items": 7
+      "items": 0
     },
     {
       "name": "Hitlist watch 8/8",
       "state": "ok",
-      "items": 35
+      "items": 49
     }
   ],
   "items": [
@@ -140,7 +137,7 @@
         "label": "LBB - Little Black Book",
         "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMkhqTjlKUmVjXzY1dUtqd0lidERSMmtOQUxrV3ExUzlTeUk3c0kwcTJpNzJQYmdYdHNaU0FCV0hMUGVidzVOU0ptT09IRG9ITk1FTkJjNTh0Q0NVR0JaTG1pYjRrdHFsR2FleVl0dEFFMm1iNHdvRDRHR2tSVDBRQXBFMTF2VGZvbWhEc2RUVEl4OFhlbGtKU3FpUHlRQWFSRUdKUw?oc=5",
         "publisher_url": "https://lbbonline.com",
-        "feed": "Hitlist watch 1/8"
+        "feed": "Hitlist watch 8/8"
       },
       "contacts": [],
       "origin": "automated",
@@ -178,7 +175,7 @@
         "label": "LBB - Little Black Book",
         "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWDBWTnFBWXFRR2lwbEl3MGtYNy1jUXh0OGgzMmxQdXBLdkNvVTZKTTdxTHJnOXJPRy1sUXpTRjI5LXYwWWxsSG1mZVdOVjBSam9YWnVIUDBPWWx5NWIwZjBxTFcxUjNVOVlTMDg3XzlxMmdSZzV6NVJVSWcwcDVkTG1sckt3Qk0z?oc=5",
         "publisher_url": "https://lbbonline.com",
-        "feed": "Hitlist watch 2/8"
+        "feed": "Hitlist watch 1/8"
       },
       "contacts": [],
       "origin": "automated",
@@ -762,7 +759,7 @@
       "ask": "I noticed the campaign. Do you usually handle follow-on film and social assets internally or work with additional production partners?",
       "region": "To verify",
       "region_evidence": "Search-market context only",
-      "search_market": "UK",
+      "search_market": "US",
       "caution": "Headline-level lead. Confirm agency/client identity and original source before reaching out. Neither an open production brief nor budget is confirmed by a news headline alone.",
       "id": "rss-30b89be9fda684ca",
       "date": "2026-12-01",
@@ -775,7 +772,7 @@
         "label": "LBB - Little Black Book",
         "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9uRzJ4eE1tb1FqWFBseGhUdXJlMy1BbnFNX1RZcWJFZWRwZUVQR2xIMTJmTVNPdWNuUnNfRGYwenp3UzdlTHV0QWhVbVZKbVFBMkF3NHBSMUhPWFRB?oc=5",
         "publisher_url": "https://lbbonline.com",
-        "feed": "UK creative campaigns"
+        "feed": "US creative campaigns"
       },
       "contacts": [],
       "origin": "automated",
@@ -1486,7 +1483,7 @@
         "label": "LBB - Little Black Book",
         "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVk5RZEtJbC04Y0VwZFI2VmVuMHh6WjNZWDVqTlY5Um1ud0VJOV96ZVR2Z2lqd0NaZVNyaDFCZG5OaFUxanRLMEtvYVBQR0J6RWtZNkZDVHZCZzBYTVVzZVQ5OWhWUWpLaXJ0bWZjbFVaeVRzWDlFbXVtY3YyZHc5bXRPMHEtc0tl?oc=5",
         "publisher_url": "https://lbbonline.com",
-        "feed": "Hitlist watch 2/8"
+        "feed": "Hitlist watch 8/8"
       },
       "contacts": [],
       "origin": "automated",
@@ -1764,6 +1761,44 @@
       "sector": "Creative & production",
       "signal_score": 16,
       "signal_reasons": [
+        "General creative-industry context. There is no concrete commissioning or account-win signal in the headline.",
+        "Agency name matches the private target list; identity still needs verification."
+      ],
+      "priority_reason": "General creative-industry context. There is no concrete commissioning or account-win signal in the headline.",
+      "next_action": "Monitor the account or research further; no immediate cold outreach recommended from this story alone.",
+      "angle": "Useful context to research, not enough to justify a production-specific approach by itself.",
+      "ask": "How does your team typically plan film and content production?",
+      "region": "To verify",
+      "region_evidence": "Search-market context only",
+      "search_market": "UK",
+      "caution": "Headline-level lead. Confirm agency/client identity and original source before reaching out. Neither an open production brief nor budget is confirmed by a news headline alone.",
+      "id": "rss-8bcbc63085dcc240",
+      "date": "2026-12-07",
+      "title": "Mother Promotes Sherwin Teo and Conrad Haddaway to Creative Directors — LBB",
+      "summary": "Source-linked headline from LBB - Little Black Book. Check the report to confirm full details, campaign credits and territory.",
+      "agency": "MOTHER",
+      "brand": "Brand to confirm",
+      "production": "Not established by headline",
+      "source": {
+        "label": "LBB - Little Black Book",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdjhmeGlFSVREa29VQjRNVEVlRE1wVTU2SDVqUkREVGN4VDZFemwzSXd3cWFiMUlwU0NCZnVtWXd2Tk5qWmRFRkVGcjBvVTktc3lGRjdxM3JBMFBVNnVnQnE3c0Y0emQ0a2QxUTFmVFZOdHFySkgxQ2RoWC1RS21WYldpUElseXR2UE1yN1h0Vi14cXFuZlR3ajVSc2s?oc=5",
+        "publisher_url": "https://lbbonline.com",
+        "feed": "UK agency account wins"
+      },
+      "contacts": [],
+      "origin": "automated",
+      "review_status": "Headline collected — requires review",
+      "target_match": true,
+      "talent_signal": false,
+      "target_note": "Hitlist name match; verify this is the intended agency before outreach.",
+      "contact_note": "Contacts are not inferred from news headlines. Verify names, titles and public profiles separately before outreach."
+    },
+    {
+      "type": "Industry news",
+      "priority": "Low",
+      "sector": "Creative & production",
+      "signal_score": 16,
+      "signal_reasons": [
         "General creative-industry context. There is no concrete commissioning or account-win signal in the headline."
       ],
       "priority_reason": "General creative-industry context. There is no concrete commissioning or account-win signal in the headline.",
@@ -1885,7 +1920,7 @@
       "ask": "How does your team typically plan film and content production?",
       "region": "To verify",
       "region_evidence": "Search-market context only",
-      "search_market": "UK/EMEA/US",
+      "search_market": "US",
       "caution": "Headline-level lead. Confirm agency/client identity and original source before reaching out. Neither an open production brief nor budget is confirmed by a news headline alone.",
       "id": "rss-b273cdf645c659e1",
       "date": "2026-12-02",
@@ -1898,7 +1933,7 @@
         "label": "LBB - Little Black Book",
         "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZkU3bl9JYU1ydVFtNE1lenRfaUlMalY4U2FYanIxOVg3T3FodjdVQUdzNzY2aGpGN05INUh1bDhQOFVDWlR5cVNBcWNtY2FTUkItUFFMb084RWJfODZzeDZlN1ZxVFlZSzZ3YjQzc0c4cFdIY1M4V1hMQXQ3eW1KNnQ2OXFiYUpFTjU2SXM4YzlIZWlS?oc=5",
         "publisher_url": "https://lbbonline.com",
-        "feed": "Hitlist watch 2/8"
+        "feed": "US agency account wins"
       },
       "contacts": [],
       "origin": "automated",
