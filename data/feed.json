@@ -1,11 +1,11 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-07T00:01:42Z",
-  "last_successful_fetch": "2026-12-07T00:01:42Z",
-  "status": "partial",
-  "sources_ok": 18,
+  "generated_at": "2026-12-07T01:44:31Z",
+  "last_successful_fetch": "2026-12-07T01:44:31Z",
+  "status": "healthy",
+  "sources_ok": 20,
   "sources_total": 20,
-  "new_items_this_run": 126,
+  "new_items_this_run": 116,
   "sources": [
     {
       "name": "UK agency account wins",
@@ -69,40 +69,38 @@
     },
     {
       "name": "Hitlist watch 1/8",
-      "state": "error",
-      "items": 0,
-      "reason": "HTTP Error 429: Too Many Requests"
+      "state": "ok",
+      "items": 29
     },
     {
       "name": "Hitlist watch 2/8",
       "state": "ok",
-      "items": 16
+      "items": 7
     },
     {
       "name": "Hitlist watch 3/8",
       "state": "ok",
-      "items": 0
+      "items": 34
     },
     {
       "name": "Hitlist watch 4/8",
       "state": "ok",
-      "items": 47
+      "items": 0
     },
     {
       "name": "Hitlist watch 5/8",
       "state": "ok",
-      "items": 30
+      "items": 9
     },
     {
       "name": "Hitlist watch 6/8",
-      "state": "error",
-      "items": 0,
-      "reason": "HTTP Error 429: Too Many Requests"
+      "state": "ok",
+      "items": 9
     },
     {
       "name": "Hitlist watch 7/8",
       "state": "ok",
-      "items": 25
+      "items": 17
     },
     {
       "name": "Hitlist watch 8/8",
@@ -126,7 +124,7 @@
       "ask": "I saw the recent client appointment and was curious how you approach external film and social production as that relationship develops?",
       "region": "To verify",
       "region_evidence": "Search-market context only",
-      "search_market": "UK/EMEA/US",
+      "search_market": "UK",
       "caution": "Headline-level lead. Confirm agency/client identity and original source before reaching out. Neither an open production brief nor budget is confirmed by a news headline alone.",
       "id": "rss-2224a37d96a4d5a4",
       "date": "2026-12-03",
@@ -139,7 +137,7 @@
         "label": "LBB - Little Black Book",
         "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMkhqTjlKUmVjXzY1dUtqd0lidERSMmtOQUxrV3ExUzlTeUk3c0kwcTJpNzJQYmdYdHNaU0FCV0hMUGVidzVOU0ptT09IRG9ITk1FTkJjNTh0Q0NVR0JaTG1pYjRrdHFsR2FleVl0dEFFMm1iNHdvRDRHR2tSVDBRQXBFMTF2VGZvbWhEc2RUVEl4OFhlbGtKU3FpUHlRQWFSRUdKUw?oc=5",
         "publisher_url": "https://lbbonline.com",
-        "feed": "Hitlist watch 4/8"
+        "feed": "UK agency account wins"
       },
       "contacts": [],
       "origin": "automated",
@@ -1737,7 +1735,7 @@
       "search_market": "US",
       "caution": "Headline-level lead. Confirm agency/client identity and original source before reaching out. Neither an open production brief nor budget is confirmed by a news headline alone.",
       "id": "rss-ac02a4f5d0a22e14",
-      "date": "2026-12-06",
+      "date": "2026-12-07",
       "title": "McCann Retains Lotto New Zealand's Creative Account — LBB",
       "summary": "Source-linked headline from LBB - Little Black Book. Check the report to confirm full details, campaign credits and territory.",
       "agency": "Agency to confirm",
@@ -2126,7 +2124,7 @@
         "label": "LBB - Little Black Book",
         "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVXJxV0g0Z0UzMUtveERXejl4Wlp6ZjNKQjkwaGtFZzc3VlVtdUJNTmZCZTFoQ1BhTE44eDJXUXNpWEduY2FXOWVhZDZYdVh2c0NhR0tOcnFoRE84YTFEcEZNMmVoVWQyTk1FZFdCdTVXMWN6N1pSWUQ4YmxNQ1FOWjhUTTVGeGNIR0Q1aEZFYjZJa0Z1NXFocy1OXzNGTk1CY1NJQUhQdWwxbW5aTlhmN3JEQnoyX2hL?oc=5",
         "publisher_url": "https://lbbonline.com",
-        "feed": "Hitlist watch 4/8"
+        "feed": "Hitlist watch 3/8"
       },
       "contacts": [],
       "origin": "automated",
@@ -2355,7 +2353,7 @@
         "label": "The Guardian",
         "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcDJ5ajhlZjVMTXN5OHRHRXJsRUdFNTFDNThEYm9teUNJOTBLR0lHbFVQYTdWRk1LQ2l5cWNkUk4xUUVUb1ZlYUN5Zk5KNlNraUpVT3c0N3hDb3cxQ09HVXpORTNxZF9TTXRtMXNRWXBCNkhoWV80ekJVVXpzenFGYVlVWnBRTWNxMzJ4emdPdDllQQ?oc=5",
         "publisher_url": "https://www.theguardian.com",
-        "feed": "Hitlist watch 4/8"
+        "feed": "Hitlist watch 3/8"
       },
       "contacts": [],
       "origin": "automated",
@@ -2508,7 +2506,7 @@
         "label": "LBB - Little Black Book",
         "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVFpjMUU4c2REM2FiUjJQbHRsc2U0NUlqOFZVb0J3WklDdWkySS1PcnFfMi1EdFptMjFDN3JqOW9WOG53VW1DNGg0eXJ4d3ZPcGJ3amxWTE9QY1YycEFiNC1nSUY5U1l5aGFqcnlETHAwei1Edzkwb2doT09TSEx3S0JRaTZUNG1SSHlfamtJMV9wLUxZR1ZJbnRzUWdmaE9PQjJv?oc=5",
         "publisher_url": "https://lbbonline.com",
-        "feed": "Hitlist watch 8/8"
+        "feed": "Hitlist watch 7/8"
       },
       "contacts": [],
       "origin": "automated",
