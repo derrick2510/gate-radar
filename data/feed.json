@@ -1,26 +1,26 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-13T04:39:33Z",
-  "last_successful_fetch": "2026-12-13T04:39:33Z",
-  "status": "healthy",
-  "sources_ok": 20,
+  "generated_at": "2026-12-13T20:01:59Z",
+  "last_successful_fetch": "2026-12-13T20:01:59Z",
+  "status": "partial",
+  "sources_ok": 17,
   "sources_total": 20,
-  "new_items_this_run": 104,
+  "new_items_this_run": 127,
   "sources": [
     {
       "name": "UK agency account wins",
       "state": "ok",
-      "items": 7
+      "items": 6
     },
     {
       "name": "EMEA agency account wins",
       "state": "ok",
-      "items": 4
+      "items": 3
     },
     {
       "name": "US agency account wins",
       "state": "ok",
-      "items": 3
+      "items": 2
     },
     {
       "name": "UK creative campaigns",
@@ -39,8 +39,9 @@
     },
     {
       "name": "UK talent agencies",
-      "state": "ok",
-      "items": 2
+      "state": "error",
+      "items": 0,
+      "reason": "HTTP Error 429: Too Many Requests"
     },
     {
       "name": "EMEA talent agencies",
@@ -70,42 +71,44 @@
     {
       "name": "Hitlist watch 1/8",
       "state": "ok",
-      "items": 0
+      "items": 17
     },
     {
       "name": "Hitlist watch 2/8",
       "state": "ok",
-      "items": 14
+      "items": 3
     },
     {
       "name": "Hitlist watch 3/8",
-      "state": "ok",
-      "items": 13
+      "state": "error",
+      "items": 0,
+      "reason": "HTTP Error 429: Too Many Requests"
     },
     {
       "name": "Hitlist watch 4/8",
       "state": "ok",
-      "items": 17
+      "items": 29
     },
     {
       "name": "Hitlist watch 5/8",
       "state": "ok",
-      "items": 12
+      "items": 24
     },
     {
       "name": "Hitlist watch 6/8",
       "state": "ok",
-      "items": 4
+      "items": 27
     },
     {
       "name": "Hitlist watch 7/8",
-      "state": "ok",
-      "items": 27
+      "state": "error",
+      "items": 0,
+      "reason": "HTTP Error 429: Too Many Requests"
     },
     {
       "name": "Hitlist watch 8/8",
       "state": "ok",
-      "items": 14
+      "items": 31
     }
   ],
   "items": [
@@ -1409,7 +1412,7 @@
         "label": "LBB - Little Black Book",
         "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE44blQ1ampGVk9BRHh5M280SE94MzJQdW1SNDg1VTBzQmQ1bTIycm5BaC1ULXdmX2tHSi03aFpVcnh2LTlKTGxjZURmRkZmRzNITG9uYWoxUlBLWFRpTldvLV9yUTE0OGdIdjVRdW94Mzh2S3dS?oc=5",
         "publisher_url": "https://lbbonline.com",
-        "feed": "Hitlist watch 3/8"
+        "feed": "Hitlist watch 2/8"
       },
       "contacts": [],
       "origin": "automated",
