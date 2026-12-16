@@ -1,16 +1,16 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-16T14:34:51Z",
-  "last_successful_fetch": "2026-12-16T14:34:51Z",
-  "status": "partial",
-  "sources_ok": 19,
+  "generated_at": "2026-12-16T22:39:37Z",
+  "last_successful_fetch": "2026-12-16T22:39:37Z",
+  "status": "healthy",
+  "sources_ok": 20,
   "sources_total": 20,
-  "new_items_this_run": 139,
+  "new_items_this_run": 114,
   "sources": [
     {
       "name": "UK agency account wins",
       "state": "ok",
-      "items": 6
+      "items": 5
     },
     {
       "name": "EMEA agency account wins",
@@ -25,7 +25,7 @@
     {
       "name": "UK creative campaigns",
       "state": "ok",
-      "items": 0
+      "items": 1
     },
     {
       "name": "EMEA creative campaigns",
@@ -75,38 +75,37 @@
     {
       "name": "Hitlist watch 2/8",
       "state": "ok",
-      "items": 15
+      "items": 14
     },
     {
       "name": "Hitlist watch 3/8",
       "state": "ok",
-      "items": 2
+      "items": 32
     },
     {
       "name": "Hitlist watch 4/8",
       "state": "ok",
-      "items": 46
+      "items": 12
     },
     {
       "name": "Hitlist watch 5/8",
       "state": "ok",
-      "items": 28
+      "items": 17
     },
     {
       "name": "Hitlist watch 6/8",
-      "state": "error",
-      "items": 0,
-      "reason": "HTTP Error 429: Too Many Requests"
+      "state": "ok",
+      "items": 11
     },
     {
       "name": "Hitlist watch 7/8",
       "state": "ok",
-      "items": 25
+      "items": 15
     },
     {
       "name": "Hitlist watch 8/8",
       "state": "ok",
-      "items": 17
+      "items": 2
     }
   ],
   "items": [
@@ -1451,7 +1450,7 @@
         "label": "LBB - Little Black Book",
         "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE44blQ1ampGVk9BRHh5M280SE94MzJQdW1SNDg1VTBzQmQ1bTIycm5BaC1ULXdmX2tHSi03aFpVcnh2LTlKTGxjZURmRkZmRzNITG9uYWoxUlBLWFRpTldvLV9yUTE0OGdIdjVRdW94Mzh2S3dS?oc=5",
         "publisher_url": "https://lbbonline.com",
-        "feed": "Hitlist watch 3/8"
+        "feed": "Hitlist watch 8/8"
       },
       "contacts": [],
       "origin": "automated",
@@ -1837,6 +1836,83 @@
       "target_match": false,
       "talent_signal": false,
       "target_note": "No agency hitlist match confirmed",
+      "contact_note": "Contacts are not inferred from news headlines. Verify names, titles and public profiles separately before outreach."
+    },
+    {
+      "type": "Industry news",
+      "priority": "Low",
+      "sector": "Creative & production",
+      "signal_score": 16,
+      "signal_reasons": [
+        "General creative-industry context. There is no concrete commissioning or account-win signal in the headline.",
+        "Agency name matches the private target list; identity still needs verification.",
+        "Headline contains a market reference: EMEA."
+      ],
+      "priority_reason": "General creative-industry context. There is no concrete commissioning or account-win signal in the headline.",
+      "next_action": "Monitor the account or research further; no immediate cold outreach recommended from this story alone.",
+      "angle": "Useful context to research, not enough to justify a production-specific approach by itself.",
+      "ask": "How does your team typically plan film and content production?",
+      "region": "EMEA",
+      "region_evidence": "Headline evidence",
+      "search_market": "UK",
+      "caution": "Headline-level lead. Confirm agency/client identity and original source before reaching out. Neither an open production brief nor budget is confirmed by a news headline alone.",
+      "id": "rss-b5db4cc07970bd90",
+      "date": "2026-12-16",
+      "title": "Ark Agency Reveals Menabrea, Italy's 'Best Kept Secret' 09/29/2026",
+      "summary": "Source-linked headline from MediaPost. Check the report to confirm full details, campaign credits and territory.",
+      "agency": "ARK",
+      "brand": "Brand to confirm",
+      "production": "Not established by headline",
+      "source": {
+        "label": "MediaPost",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQOG52VFBJX09KcG1NX1lLME9tOW45UjdIbkgzSUQzVWZEMGpDVGRYcWJsWE10UzV1d3RkcGpVanFfdi1NU29FbmNJOFI2dnA4WUR4MUhURGNVcGNaM3V1aGhVbllRT1BrdVNSM1dqSGEwaWhpSmZWSGZmZDdGY0c5MjhaTTB5M3BkbUZqSkpzWEs3X0pUSFIxTTlQN3N1eWtKOWFZQXlxSUZabFI0ZnllZWVCRllZQQ?oc=5",
+        "publisher_url": "https://www.mediapost.com",
+        "feed": "UK creative campaigns"
+      },
+      "contacts": [],
+      "origin": "automated",
+      "review_status": "Headline collected — requires review",
+      "target_match": true,
+      "talent_signal": false,
+      "target_note": "Hitlist name match; verify this is the intended agency before outreach.",
+      "contact_note": "Contacts are not inferred from news headlines. Verify names, titles and public profiles separately before outreach."
+    },
+    {
+      "type": "Industry news",
+      "priority": "Low",
+      "sector": "Creative & production",
+      "signal_score": 16,
+      "signal_reasons": [
+        "General creative-industry context. There is no concrete commissioning or account-win signal in the headline.",
+        "Agency name matches the private target list; identity still needs verification."
+      ],
+      "priority_reason": "General creative-industry context. There is no concrete commissioning or account-win signal in the headline.",
+      "next_action": "Monitor the account or research further; no immediate cold outreach recommended from this story alone.",
+      "angle": "Useful context to research, not enough to justify a production-specific approach by itself.",
+      "ask": "How does your team typically plan film and content production?",
+      "region": "To verify",
+      "region_evidence": "Search-market context only",
+      "search_market": "UK/EMEA/US",
+      "caution": "Headline-level lead. Confirm agency/client identity and original source before reaching out. Neither an open production brief nor budget is confirmed by a news headline alone.",
+      "id": "rss-5b50e1f89e9ef9c1",
+      "date": "2026-12-16",
+      "title": "Manifest Is Putting Its Agency Positioning to the Test — LBB",
+      "summary": "Source-linked headline from LBB - Little Black Book. Check the report to confirm full details, campaign credits and territory.",
+      "agency": "MANIFEST",
+      "brand": "Brand to confirm",
+      "production": "Not established by headline",
+      "source": {
+        "label": "LBB - Little Black Book",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5SYnRaNjM4LUlWWnotOUxoQUpDNWF5Y285Z04wNXRESFBoWDJGdDN3NUU5NFoyMVVKRno3QjhDa0k2Q19tdjNpZFhTbTg4RVhGd1dNUjJBalY4dWlvX1JUVXgyVTg?oc=5",
+        "publisher_url": "https://lbbonline.com",
+        "feed": "Hitlist watch 2/8"
+      },
+      "contacts": [],
+      "origin": "automated",
+      "review_status": "Headline collected — requires review",
+      "target_match": true,
+      "talent_signal": false,
+      "target_note": "Hitlist name match; verify this is the intended agency before outreach.",
       "contact_note": "Contacts are not inferred from news headlines. Verify names, titles and public profiles separately before outreach."
     },
     {
