@@ -1,16 +1,16 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-15T06:48:33Z",
-  "last_successful_fetch": "2026-12-15T06:48:33Z",
+  "generated_at": "2026-12-16T02:59:21Z",
+  "last_successful_fetch": "2026-12-16T02:59:21Z",
   "status": "healthy",
   "sources_ok": 20,
   "sources_total": 20,
-  "new_items_this_run": 153,
+  "new_items_this_run": 137,
   "sources": [
     {
       "name": "UK agency account wins",
       "state": "ok",
-      "items": 7
+      "items": 5
     },
     {
       "name": "EMEA agency account wins",
@@ -20,7 +20,7 @@
     {
       "name": "US agency account wins",
       "state": "ok",
-      "items": 2
+      "items": 1
     },
     {
       "name": "UK creative campaigns",
@@ -40,7 +40,7 @@
     {
       "name": "UK talent agencies",
       "state": "ok",
-      "items": 1
+      "items": 2
     },
     {
       "name": "EMEA talent agencies",
@@ -70,42 +70,42 @@
     {
       "name": "Hitlist watch 1/8",
       "state": "ok",
-      "items": 32
+      "items": 12
     },
     {
       "name": "Hitlist watch 2/8",
       "state": "ok",
-      "items": 9
+      "items": 32
     },
     {
       "name": "Hitlist watch 3/8",
       "state": "ok",
-      "items": 16
+      "items": 10
     },
     {
       "name": "Hitlist watch 4/8",
       "state": "ok",
-      "items": 10
+      "items": 17
     },
     {
       "name": "Hitlist watch 5/8",
       "state": "ok",
-      "items": 16
+      "items": 11
     },
     {
       "name": "Hitlist watch 6/8",
       "state": "ok",
-      "items": 2
+      "items": 14
     },
     {
       "name": "Hitlist watch 7/8",
       "state": "ok",
-      "items": 45
+      "items": 1
     },
     {
       "name": "Hitlist watch 8/8",
       "state": "ok",
-      "items": 29
+      "items": 45
     }
   ],
   "items": [
@@ -708,77 +708,41 @@
       "contact_note": "Contacts are not inferred from news headlines. Verify names, titles and public profiles separately before outreach."
     },
     {
-      "type": "Account win",
+      "type": "Campaign",
       "priority": "Medium",
-      "sector": "Creative & production",
-      "signal_score": 65,
+      "sector": "Talent & representation",
+      "signal_score": 59,
       "signal_reasons": [
-        "Agency/client appointment reported, but this is not a verified hitlist win or production requirement."
+        "Talent representation/partnership activity may prompt branded-content planning, but no production buying decision is evidenced.",
+        "Talent/representation angle; identify a partnerships or content owner."
       ],
-      "priority_reason": "Agency/client appointment reported, but this is not a verified hitlist win or production requirement.",
-      "next_action": "Check whether the account fits GATE’s sectors, confirm decision-makers and whether external production is relevant.",
-      "angle": "An agency/client appointment may lead to creative production, but no production brief is established.",
-      "ask": "I saw the account appointment and wondered how the team usually brings production partners into new client work?",
-      "region": "To verify",
-      "region_evidence": "Search-market context only",
-      "search_market": "EMEA",
-      "caution": "Headline-level lead. Confirm agency/client identity and original source before reaching out. Neither an open production brief nor budget is confirmed by a news headline alone.",
-      "id": "rss-3c45fe4c0ee7de6d",
-      "date": "2026-11-24",
-      "title": "Reckitt-owned Veet appoints global creative agency",
-      "summary": "Source-linked headline from Campaign UK. Check the report to confirm full details, campaign credits and territory.",
-      "agency": "Agency to confirm",
-      "brand": "Brand to confirm",
-      "production": "Not established by headline",
-      "source": {
-        "label": "Campaign UK",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNcHg2V2h6aXhPUXhRcDR1WF82WU5wOGQ3NDRvSzRwdEVRQUlGQWpfWXFGUzJvQ1JSeDBLdlU0Q0p5N0RIQUpOZUEtUWtxVFhmUnY4aW03WThGT2l4Y2xPQ3BvY2U5aXdzczE3WkZxVjdkZ0RHZWkzdWNkZVBlUGcyNzIxeFdoekRuQTM0RWlPanBualJraHV0SlR2VV9MRHRGVjVvRXRNaEZPWFpJQ3JnbUdRRzdmWk0?oc=5",
-        "publisher_url": "https://www.campaignlive.co.uk",
-        "feed": "EMEA creative campaigns"
-      },
-      "contacts": [],
-      "origin": "automated",
-      "review_status": "Headline collected — requires review",
-      "target_match": false,
-      "talent_signal": false,
-      "target_note": "No agency hitlist match confirmed",
-      "contact_note": "Contacts are not inferred from news headlines. Verify names, titles and public profiles separately before outreach."
-    },
-    {
-      "type": "Account win",
-      "priority": "Medium",
-      "sector": "Creative & production",
-      "signal_score": 65,
-      "signal_reasons": [
-        "Agency/client appointment reported, but this is not a verified hitlist win or production requirement."
-      ],
-      "priority_reason": "Agency/client appointment reported, but this is not a verified hitlist win or production requirement.",
-      "next_action": "Check whether the account fits GATE’s sectors, confirm decision-makers and whether external production is relevant.",
-      "angle": "An agency/client appointment may lead to creative production, but no production brief is established.",
-      "ask": "I saw the account appointment and wondered how the team usually brings production partners into new client work?",
+      "priority_reason": "Talent representation/partnership activity may prompt branded-content planning, but no production buying decision is evidenced.",
+      "next_action": "Identify the partnerships/content lead; ask whether talent produces campaign or original social content with outside partners.",
+      "angle": "New talent or partnerships sometimes create production needs; first confirm who produces the content.",
+      "ask": "How do you approach video and social production when new talent or brand partnerships come on board?",
       "region": "To verify",
       "region_evidence": "Search-market context only",
       "search_market": "UK",
       "caution": "Headline-level lead. Confirm agency/client identity and original source before reaching out. Neither an open production brief nor budget is confirmed by a news headline alone.",
-      "id": "rss-2e078d4914c10827",
-      "date": "2026-11-24",
-      "title": "Ogilvy Appointed as Global Agency of Record for Veet — LBB",
-      "summary": "Source-linked headline from LBB - Little Black Book. Check the report to confirm full details, campaign credits and territory.",
+      "id": "rss-4d7d99b5a6eff4d8",
+      "date": "2026-12-15",
+      "title": "Octave strikes commercial deal with sports talent agency NEI",
+      "summary": "Source-linked headline from Broadcast. Check the report to confirm full details, campaign credits and territory.",
       "agency": "Agency to confirm",
       "brand": "Brand to confirm",
       "production": "Not established by headline",
       "source": {
-        "label": "LBB - Little Black Book",
-        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPb2NfNFhWSWZWX2VhVl9YT1VyX252dENpcmRiNUxaTUxEZEJfWlJQQ3JTTngxT04wS3VNV0FRYjREeS1UcnFHeXhWTTM1a1NGZTlQc0JLbXdIV3RyTThUbTdhblIzUUhyQlVVRVhSdTQ0ZTF1QmlINDBkbE1lbDdTekdhT09Jdw?oc=5",
-        "publisher_url": "https://lbbonline.com",
-        "feed": "UK agency account wins"
+        "label": "Broadcast",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNWnRiWkNpTW8wMllOaDBmY2VLYUZyUGtjcWItaE0yV2FEdENDWEttYUhEZ3hUSWpJMzFUa2ltSDAzZVhNa0VVUmNvanJ4UE93Rl9rdXZZVkhCQTUwMV9TN242aWc5ZDRJZkxjUk0xRGM2N2VpZzdQckplTURTaDZqd2l4ZFQ3SUh5UEtUOXU3cldkOFR2VHlRT05oUlg1akpYVURyMWh0cXZ4ZnN4ZllUVmhudlBMQW5VVnc?oc=5",
+        "publisher_url": "https://www.broadcastnow.co.uk",
+        "feed": "UK talent agencies"
       },
       "contacts": [],
       "origin": "automated",
       "review_status": "Headline collected — requires review",
       "target_match": false,
-      "talent_signal": false,
-      "target_note": "No agency hitlist match confirmed",
+      "talent_signal": true,
+      "target_note": "Talent agency signal; qualify roster, sector and relevance.",
       "contact_note": "Contacts are not inferred from news headlines. Verify names, titles and public profiles separately before outreach."
     },
     {
@@ -1268,78 +1232,42 @@
       "contact_note": "Contacts are not inferred from news headlines. Verify names, titles and public profiles separately before outreach."
     },
     {
-      "type": "Campaign",
+      "type": "Industry move",
       "priority": "Low",
       "sector": "Creative & production",
-      "signal_score": 32,
+      "signal_score": 22,
       "signal_reasons": [
-        "A published campaign is a conversation starter, not evidence of an upcoming production brief.",
-        "Headline contains a market reference: UK."
+        "Personnel change or industry appointment; useful for relationship-building, not evidence of available production work.",
+        "Agency name matches the private target list; identity still needs verification.",
+        "Headline contains a market reference: EMEA."
       ],
-      "priority_reason": "A published campaign is a conversation starter, not evidence of an upcoming production brief.",
-      "next_action": "Confirm creative and production credits, then ask about follow-on assets, adaptations, or upcoming work rather than the already-delivered campaign.",
-      "angle": "The campaign may already be finished. Explore next phases or related film/social work without implying an open brief.",
-      "ask": "I noticed the campaign. Do you usually handle follow-on film and social assets internally or work with additional production partners?",
-      "region": "UK",
+      "priority_reason": "Personnel change or industry appointment; useful for relationship-building, not evidence of available production work.",
+      "next_action": "Consider a friendly congratulations; learn their remit and production decision process before asking about opportunities.",
+      "angle": "A new contact or remit can justify a light-touch introduction but does not imply a production need.",
+      "ask": "Congratulations on the news. How does your team typically work with outside production partners?",
+      "region": "EMEA",
       "region_evidence": "Headline evidence",
-      "search_market": "UK",
+      "search_market": "EMEA",
       "caution": "Headline-level lead. Confirm agency/client identity and original source before reaching out. Neither an open production brief nor budget is confirmed by a news headline alone.",
-      "id": "rss-a0023e12b3c72e58",
-      "date": "2026-11-24",
-      "title": "Tiktok And Akcelo Bring £10bn Economic Impact To Life In New UK Brand Campaign",
-      "summary": "Source-linked headline from Roastbrief US. Check the report to confirm full details, campaign credits and territory.",
-      "agency": "Agency to confirm",
-      "brand": "TikTok",
-      "production": "Not established by headline",
-      "source": {
-        "label": "Roastbrief US",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNR0Vka25vWnBNSzRBTnE0MXM2V3hUb1JzU0YtWlhKRjFkNG1KdTIwZGFRaXhjc0kzTEJfek1EQ1lLOWthN0ZSLUd2enc0VFhIWkk5dUdRS3lTSldYVmtCNFpJaTh5ajE5allybkNwNEJqeTZoTnZ1eGNmOUFQejUxNWpZZzlKVUlOY3lEMkhybkNkOVlxazVIdEJBcTZwZk5yNnc?oc=5",
-        "publisher_url": "https://roastbrief.us",
-        "feed": "UK creative campaigns"
-      },
-      "contacts": [],
-      "origin": "automated",
-      "review_status": "Headline collected — requires review",
-      "target_match": false,
-      "talent_signal": false,
-      "target_note": "No agency hitlist match confirmed",
-      "contact_note": "Contacts are not inferred from news headlines. Verify names, titles and public profiles separately before outreach."
-    },
-    {
-      "type": "Campaign",
-      "priority": "Low",
-      "sector": "Creative & production",
-      "signal_score": 32,
-      "signal_reasons": [
-        "A published campaign is a conversation starter, not evidence of an upcoming production brief."
-      ],
-      "priority_reason": "A published campaign is a conversation starter, not evidence of an upcoming production brief.",
-      "next_action": "Confirm creative and production credits, then ask about follow-on assets, adaptations, or upcoming work rather than the already-delivered campaign.",
-      "angle": "The campaign may already be finished. Explore next phases or related film/social work without implying an open brief.",
-      "ask": "I noticed the campaign. Do you usually handle follow-on film and social assets internally or work with additional production partners?",
-      "region": "To verify",
-      "region_evidence": "Search-market context only",
-      "search_market": "US",
-      "caution": "Headline-level lead. Confirm agency/client identity and original source before reaching out. Neither an open production brief nor budget is confirmed by a news headline alone.",
-      "id": "rss-49efa3a49a5446ab",
-      "date": "2026-11-24",
-      "title": "Earn $1,500 for a Sports TV Commercial + More Voiceover Jobs",
-      "summary": "Source-linked headline from Backstage. Check the report to confirm full details, campaign credits and territory.",
-      "agency": "Agency to confirm",
+      "id": "rss-2fea0585267c195f",
+      "date": "2026-12-15",
+      "title": "zooplus Appoints DEPT® as Lead Creative Partner Across Europe — LBB",
+      "summary": "Source-linked headline from LBB - Little Black Book. Check the report to confirm full details, campaign credits and territory.",
+      "agency": "DEPT",
       "brand": "Brand to confirm",
       "production": "Not established by headline",
       "source": {
-        "label": "Backstage",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBWY3gxcGVxS2JZNUZMb2p4ay14djNhclB6VFoxblZZVXBSSW1lMVh6WEtHenQwQVY4S1dSbGVwQWc2ZDNiQ2xKSmlRRm9WZk1Ra0pZQUt0Sl9RZFpTTnFDREZabVVfbXU0LW1sSGR6MkVRS0xPVGc?oc=5",
-        "publisher_url": "https://www.backstage.com",
-        "feed": "US creative campaigns"
+        "label": "LBB - Little Black Book",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSVg0bEFMTzM1SWFweXRoemNCdXdkNTVJWG51S01fdWhiWUdtdlFnQ3FBSHlPbzJkZmg3aWNKQ2lLMWlVWXIwdnR4YkFvaDBQMWQ5TmdDMFpiRUMzWmdPYXhSR2JLc3JFZ0x4NGc5N0h3VDk1emxUbEpqXzlRSVJrVmw5V2VLSlZKTFJzQUxwSW8?oc=5",
+        "publisher_url": "https://lbbonline.com",
+        "feed": "EMEA agency account wins"
       },
       "contacts": [],
       "origin": "automated",
       "review_status": "Headline collected — requires review",
-      "target_match": false,
+      "target_match": true,
       "talent_signal": false,
-      "target_note": "No agency hitlist match confirmed",
+      "target_note": "Hitlist name match; verify this is the intended agency before outreach.",
       "contact_note": "Contacts are not inferred from news headlines. Verify names, titles and public profiles separately before outreach."
     },
     {
@@ -1485,7 +1413,7 @@
         "label": "LBB - Little Black Book",
         "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE44blQ1ampGVk9BRHh5M280SE94MzJQdW1SNDg1VTBzQmQ1bTIycm5BaC1ULXdmX2tHSi03aFpVcnh2LTlKTGxjZURmRkZmRzNITG9uYWoxUlBLWFRpTldvLV9yUTE0OGdIdjVRdW94Mzh2S3dS?oc=5",
         "publisher_url": "https://lbbonline.com",
-        "feed": "Hitlist watch 6/8"
+        "feed": "Hitlist watch 7/8"
       },
       "contacts": [],
       "origin": "automated",
@@ -1871,44 +1799,6 @@
       "target_match": false,
       "talent_signal": false,
       "target_note": "No agency hitlist match confirmed",
-      "contact_note": "Contacts are not inferred from news headlines. Verify names, titles and public profiles separately before outreach."
-    },
-    {
-      "type": "Industry move",
-      "priority": "Low",
-      "sector": "Creative & production",
-      "signal_score": 22,
-      "signal_reasons": [
-        "Personnel change or industry appointment; useful for relationship-building, not evidence of available production work.",
-        "Agency name matches the private target list; identity still needs verification."
-      ],
-      "priority_reason": "Personnel change or industry appointment; useful for relationship-building, not evidence of available production work.",
-      "next_action": "Consider a friendly congratulations; learn their remit and production decision process before asking about opportunities.",
-      "angle": "A new contact or remit can justify a light-touch introduction but does not imply a production need.",
-      "ask": "Congratulations on the news. How does your team typically work with outside production partners?",
-      "region": "To verify",
-      "region_evidence": "Search-market context only",
-      "search_market": "UK",
-      "caution": "Headline-level lead. Confirm agency/client identity and original source before reaching out. Neither an open production brief nor budget is confirmed by a news headline alone.",
-      "id": "rss-6dc1d6763a4ceed9",
-      "date": "2026-11-24",
-      "title": "Bray Leino Appoints Katy Hopkins as Executive Creative Director — LBB",
-      "summary": "Source-linked headline from LBB - Little Black Book. Check the report to confirm full details, campaign credits and territory.",
-      "agency": "BRAY LEINO",
-      "brand": "Brand to confirm",
-      "production": "Not established by headline",
-      "source": {
-        "label": "LBB - Little Black Book",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNM0xjakMxcVBCckN3eWZXOURyTERlTGVkMnFXT3pTQ2xITDE4Y0FuRGJfdzR1REJrQmRaZFFmd0tDN1pZY3hxQjBRVTZTenpZWTJRUHR2RVRnUnVHQVR4LU90NVNXbjQwaGZsQjk2RU9CUHdLaVpVeGMyclh1dlpraEFYcWZCWGhVV2NHZFFHZ19kY0p6?oc=5",
-        "publisher_url": "https://lbbonline.com",
-        "feed": "UK agency account wins"
-      },
-      "contacts": [],
-      "origin": "automated",
-      "review_status": "Headline collected — requires review",
-      "target_match": true,
-      "talent_signal": false,
-      "target_note": "Hitlist name match; verify this is the intended agency before outreach.",
       "contact_note": "Contacts are not inferred from news headlines. Verify names, titles and public profiles separately before outreach."
     },
     {
@@ -2847,83 +2737,6 @@
         "label": "Campaign UK",
         "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNcktMX25naHVhd0JaMTQtNXVvb2xyMjBNSWNYVGh6TjUzUjQ5ZWVJQnp4WEVweHRPWUJmQld1UjBWTW1XdDIwRlg3SlBoM3R5VmNvcksxd3hid3QzYldIbHQ3c1REYzRfa09hS215VlJUd184OVo4alhVSUNRZlAxdkJrUzZzQ0ZuRlJXb0RONDIwMnp1eG10R1pDTWh5andTWUhaSkdfa2ZCRzU5QUo5TEVuUkZaZ3NfMWRaTmVJRjQyNHRjU1FrUkx3eE5pb3ExU19rR19Fa2FkZw?oc=5",
         "publisher_url": "https://www.campaignlive.co.uk",
-        "feed": "Hitlist watch 6/8"
-      },
-      "contacts": [],
-      "origin": "automated",
-      "review_status": "Headline collected — requires review",
-      "target_match": true,
-      "talent_signal": false,
-      "target_note": "Hitlist name match; verify this is the intended agency before outreach.",
-      "contact_note": "Contacts are not inferred from news headlines. Verify names, titles and public profiles separately before outreach."
-    },
-    {
-      "type": "Industry news",
-      "priority": "Low",
-      "sector": "Creative & production",
-      "signal_score": 16,
-      "signal_reasons": [
-        "General creative-industry context. There is no concrete commissioning or account-win signal in the headline.",
-        "Agency name matches the private target list; identity still needs verification."
-      ],
-      "priority_reason": "General creative-industry context. There is no concrete commissioning or account-win signal in the headline.",
-      "next_action": "Monitor the account or research further; no immediate cold outreach recommended from this story alone.",
-      "angle": "Useful context to research, not enough to justify a production-specific approach by itself.",
-      "ask": "How does your team typically plan film and content production?",
-      "region": "To verify",
-      "region_evidence": "Search-market context only",
-      "search_market": "UK/EMEA/US",
-      "caution": "Headline-level lead. Confirm agency/client identity and original source before reaching out. Neither an open production brief nor budget is confirmed by a news headline alone.",
-      "id": "rss-0186884ae84d4f42",
-      "date": "2026-11-24",
-      "title": "Channel 4 hit as Unilever switches from TV to influencer marketing",
-      "summary": "Source-linked headline from The Guardian. Check the report to confirm full details, campaign credits and territory.",
-      "agency": "CHANNEL 4",
-      "brand": "Channel 4, Unilever",
-      "production": "Not established by headline",
-      "source": {
-        "label": "The Guardian",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcDJ5ajhlZjVMTXN5OHRHRXJsRUdFNTFDNThEYm9teUNJOTBLR0lHbFVQYTdWRk1LQ2l5cWNkUk4xUUVUb1ZlYUN5Zk5KNlNraUpVT3c0N3hDb3cxQ09HVXpORTNxZF9TTXRtMXNRWXBCNkhoWV80ekJVVXpzenFGYVlVWnBRTWNxMzJ4emdPdDllQQ?oc=5",
-        "publisher_url": "https://www.theguardian.com",
-        "feed": "Hitlist watch 1/8"
-      },
-      "contacts": [],
-      "origin": "automated",
-      "review_status": "Headline collected — requires review",
-      "target_match": true,
-      "talent_signal": false,
-      "target_note": "Hitlist name match; verify this is the intended agency before outreach.",
-      "contact_note": "Contacts are not inferred from news headlines. Verify names, titles and public profiles separately before outreach."
-    },
-    {
-      "type": "Industry news",
-      "priority": "Low",
-      "sector": "Creative & production",
-      "signal_score": 16,
-      "signal_reasons": [
-        "General creative-industry context. There is no concrete commissioning or account-win signal in the headline.",
-        "Agency name matches the private target list; identity still needs verification.",
-        "Headline contains a market reference: UK."
-      ],
-      "priority_reason": "General creative-industry context. There is no concrete commissioning or account-win signal in the headline.",
-      "next_action": "Monitor the account or research further; no immediate cold outreach recommended from this story alone.",
-      "angle": "Useful context to research, not enough to justify a production-specific approach by itself.",
-      "ask": "How does your team typically plan film and content production?",
-      "region": "UK",
-      "region_evidence": "Headline evidence",
-      "search_market": "UK/EMEA/US",
-      "caution": "Headline-level lead. Confirm agency/client identity and original source before reaching out. Neither an open production brief nor budget is confirmed by a news headline alone.",
-      "id": "rss-64e1d081f866911c",
-      "date": "2026-11-24",
-      "title": "Channel 4 Serves Up Sweeter Ad Break for 'The Great British Bake Off' Final with 5 Brand Take Over — LBB",
-      "summary": "Source-linked headline from LBB - Little Black Book. Check the report to confirm full details, campaign credits and territory.",
-      "agency": "CHANNEL 4",
-      "brand": "Channel 4",
-      "production": "Not established by headline",
-      "source": {
-        "label": "LBB - Little Black Book",
-        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVlNscGgwU3drN3RHenhzalNYUk9oM1RxWU9vUTIwMGFwcUFaY296Z0dzQ0JWV0paWFNLTWNmWnFpc0FaWDJ1QjFKOEtXbVJkU3RIM19SdUZobmg1QVVycm52Mjd2YkRuQWtDUTRyRjg2MHRTTzZPMU42X2djeGFXZ1dmTHFHTEdhRXBHT0VIRUVFUXVLY3Ffa2ozSGFDUmZoWGxvYXNVQW5URlpCbzFNMnFYRHpVMk9Gd1MtblM1cFo?oc=5",
-        "publisher_url": "https://lbbonline.com",
         "feed": "Hitlist watch 6/8"
       },
       "contacts": [],
