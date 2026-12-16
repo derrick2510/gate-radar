@@ -1,21 +1,21 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-16T02:59:21Z",
-  "last_successful_fetch": "2026-12-16T02:59:21Z",
-  "status": "healthy",
-  "sources_ok": 20,
+  "generated_at": "2026-12-16T14:34:51Z",
+  "last_successful_fetch": "2026-12-16T14:34:51Z",
+  "status": "partial",
+  "sources_ok": 19,
   "sources_total": 20,
-  "new_items_this_run": 137,
+  "new_items_this_run": 139,
   "sources": [
     {
       "name": "UK agency account wins",
       "state": "ok",
-      "items": 5
+      "items": 6
     },
     {
       "name": "EMEA agency account wins",
       "state": "ok",
-      "items": 3
+      "items": 4
     },
     {
       "name": "US agency account wins",
@@ -30,7 +30,7 @@
     {
       "name": "EMEA creative campaigns",
       "state": "ok",
-      "items": 1
+      "items": 0
     },
     {
       "name": "US creative campaigns",
@@ -70,42 +70,43 @@
     {
       "name": "Hitlist watch 1/8",
       "state": "ok",
-      "items": 12
+      "items": 13
     },
     {
       "name": "Hitlist watch 2/8",
       "state": "ok",
-      "items": 32
+      "items": 15
     },
     {
       "name": "Hitlist watch 3/8",
       "state": "ok",
-      "items": 10
+      "items": 2
     },
     {
       "name": "Hitlist watch 4/8",
       "state": "ok",
-      "items": 17
+      "items": 46
     },
     {
       "name": "Hitlist watch 5/8",
       "state": "ok",
-      "items": 11
+      "items": 28
     },
     {
       "name": "Hitlist watch 6/8",
-      "state": "ok",
-      "items": 14
+      "state": "error",
+      "items": 0,
+      "reason": "HTTP Error 429: Too Many Requests"
     },
     {
       "name": "Hitlist watch 7/8",
       "state": "ok",
-      "items": 1
+      "items": 25
     },
     {
       "name": "Hitlist watch 8/8",
       "state": "ok",
-      "items": 45
+      "items": 17
     }
   ],
   "items": [
@@ -1237,6 +1238,43 @@
       "sector": "Creative & production",
       "signal_score": 22,
       "signal_reasons": [
+        "Personnel change or industry appointment; useful for relationship-building, not evidence of available production work."
+      ],
+      "priority_reason": "Personnel change or industry appointment; useful for relationship-building, not evidence of available production work.",
+      "next_action": "Consider a friendly congratulations; learn their remit and production decision process before asking about opportunities.",
+      "angle": "A new contact or remit can justify a light-touch introduction but does not imply a production need.",
+      "ask": "Congratulations on the news. How does your team typically work with outside production partners?",
+      "region": "To verify",
+      "region_evidence": "Search-market context only",
+      "search_market": "EMEA",
+      "caution": "Headline-level lead. Confirm agency/client identity and original source before reaching out. Neither an open production brief nor budget is confirmed by a news headline alone.",
+      "id": "rss-e0d10832d92d2b06",
+      "date": "2026-12-16",
+      "title": "Growing creative agency appoints first head of client services",
+      "summary": "Source-linked headline from Business Biscuit. Check the report to confirm full details, campaign credits and territory.",
+      "agency": "Agency to confirm",
+      "brand": "Brand to confirm",
+      "production": "Not established by headline",
+      "source": {
+        "label": "Business Biscuit",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONE1YZzVsbzA1Nnc5dHlMTVljaUdDRG5NczJqeVdISnI3Y2tMWmhGbGltQ2FUQm83Y1BIck1MaUI0akNJRkxrUkpxWGFfWUR6YmxmSGZIckI3X1JlWmdMc3poZEpOeWZMU24zRzBXSXlpdzdiaFBlalJBZ2N4RWFwdEFKUEc2ZWk0ZkVKMW9jOUZtVi0ySlVsdlVJRTFBbEZVdTd2VmhTYnBSXzkxbWgtRDgzdnc0V0F1eFpvNFVtN0hBbWM?oc=5",
+        "publisher_url": "https://businessbiscuit.com",
+        "feed": "EMEA agency account wins"
+      },
+      "contacts": [],
+      "origin": "automated",
+      "review_status": "Headline collected — requires review",
+      "target_match": false,
+      "talent_signal": false,
+      "target_note": "No agency hitlist match confirmed",
+      "contact_note": "Contacts are not inferred from news headlines. Verify names, titles and public profiles separately before outreach."
+    },
+    {
+      "type": "Industry move",
+      "priority": "Low",
+      "sector": "Creative & production",
+      "signal_score": 22,
+      "signal_reasons": [
         "Personnel change or industry appointment; useful for relationship-building, not evidence of available production work.",
         "Agency name matches the private target list; identity still needs verification.",
         "Headline contains a market reference: EMEA."
@@ -1413,7 +1451,7 @@
         "label": "LBB - Little Black Book",
         "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE44blQ1ampGVk9BRHh5M280SE94MzJQdW1SNDg1VTBzQmQ1bTIycm5BaC1ULXdmX2tHSi03aFpVcnh2LTlKTGxjZURmRkZmRzNITG9uYWoxUlBLWFRpTldvLV9yUTE0OGdIdjVRdW94Mzh2S3dS?oc=5",
         "publisher_url": "https://lbbonline.com",
-        "feed": "Hitlist watch 7/8"
+        "feed": "Hitlist watch 3/8"
       },
       "contacts": [],
       "origin": "automated",
@@ -1754,7 +1792,7 @@
         "label": "LBB - Little Black Book",
         "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVk5RZEtJbC04Y0VwZFI2VmVuMHh6WjNZWDVqTlY5Um1ud0VJOV96ZVR2Z2lqd0NaZVNyaDFCZG5OaFUxanRLMEtvYVBQR0J6RWtZNkZDVHZCZzBYTVVzZVQ5OWhWUWpLaXJ0bWZjbFVaeVRzWDlFbXVtY3YyZHc5bXRPMHEtc0tl?oc=5",
         "publisher_url": "https://lbbonline.com",
-        "feed": "Hitlist watch 8/8"
+        "feed": "Hitlist watch 5/8"
       },
       "contacts": [],
       "origin": "automated",
@@ -1934,14 +1972,14 @@
       "id": "rss-9c2fbe7ef14de927",
       "date": "2026-12-12",
       "title": "Tom Silvagni’s loyal partner Alannah Iaconis signs with major Sydney talent agency",
-      "summary": "Source-linked headline from Herald Sun. Check the report to confirm full details, campaign credits and territory.",
+      "summary": "Source-linked headline from Geelong Advertiser. Check the report to confirm full details, campaign credits and territory.",
       "agency": "Agency to confirm",
       "brand": "Brand to confirm",
       "production": "Not established by headline",
       "source": {
-        "label": "Herald Sun",
-        "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNZlRGRkVDd3pKbm44QjlFanMyNHBJVlFfalR3Q01vbUJxdFNNcUgwV2RJOElUQnktWTBjQkhuTWM2UFFISy15cFVJak12aWs0QVAzZFozQ0dKYmx0VnZRWk8yU2FIQUxJSjdKZHQ5MlFvZm5vZEJTc2lFRnM5OVM5bnExSzZnQ3V4ZzlLbmdUSUd0RHhoMlg5V1QzTkgxcGU0NE1fQWNTU1N3ZEplTDRiQnI2MmotcVU2bHU3YXpoSkMzS2ZER3JkNzlPY3pfeDlZb05uUVJpQjI5S3JGRFBINl9LejVDVW1Ka0dDQ0VLU1hZWU5LRzVEb01GSGl4a25SLXRRcFpWRzJOTExWUXc?oc=5",
-        "publisher_url": "https://www.heraldsun.com.au",
+        "label": "Geelong Advertiser",
+        "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxObWZCWTVNSXRCWERLbGo1SGdJSzZ1dzI2VExBVlR2eG92WndBeTRzd0JaZVFBdjAtUWFUbGtobGdsUDRzOXdOeWdMdUdETm1vb3RWZnpQcV9rVE9OblVia19zUkFjTmhjNk8wY1NvOHRuS3NqUXlVU002ZEhWMU4wOXM3c0pRYnJiWDI2VHdEdHA3MDJfWEkwVXpveXljdXJWSXJRbnY2TzdOc29walN2Zzk5UlJvamlZbXN0aTM3RGtIVkRDNkVpaGhJLUVSZGcyMllCWnhaRm1DTDY4UDg0alRXWHIyaFZEdGxlUmxEeTh6MHhZLTllTHM5ZlVkWlI2YS1hOGx6SQ?oc=5",
+        "publisher_url": "https://www.geelongadvertiser.com.au",
         "feed": "EMEA talent agencies"
       },
       "contacts": [],
