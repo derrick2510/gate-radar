@@ -1,16 +1,16 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-18T01:31:56Z",
-  "last_successful_fetch": "2026-12-18T01:31:56Z",
-  "status": "partial",
-  "sources_ok": 18,
+  "generated_at": "2026-12-18T08:27:46Z",
+  "last_successful_fetch": "2026-12-18T08:27:46Z",
+  "status": "healthy",
+  "sources_ok": 20,
   "sources_total": 20,
-  "new_items_this_run": 117,
+  "new_items_this_run": 129,
   "sources": [
     {
       "name": "UK agency account wins",
       "state": "ok",
-      "items": 6
+      "items": 5
     },
     {
       "name": "EMEA agency account wins",
@@ -40,7 +40,7 @@
     {
       "name": "UK talent agencies",
       "state": "ok",
-      "items": 2
+      "items": 1
     },
     {
       "name": "EMEA talent agencies",
@@ -50,7 +50,7 @@
     {
       "name": "US talent agencies",
       "state": "ok",
-      "items": 1
+      "items": 0
     },
     {
       "name": "UK production procurement",
@@ -70,44 +70,42 @@
     {
       "name": "Hitlist watch 1/8",
       "state": "ok",
-      "items": 28
+      "items": 17
     },
     {
       "name": "Hitlist watch 2/8",
       "state": "ok",
-      "items": 24
+      "items": 14
     },
     {
       "name": "Hitlist watch 3/8",
-      "state": "error",
-      "items": 0,
-      "reason": "HTTP Error 429: Too Many Requests"
+      "state": "ok",
+      "items": 5
     },
     {
       "name": "Hitlist watch 4/8",
       "state": "ok",
-      "items": 17
+      "items": 26
     },
     {
       "name": "Hitlist watch 5/8",
-      "state": "error",
-      "items": 0,
-      "reason": "HTTP Error 429: Too Many Requests"
+      "state": "ok",
+      "items": 14
     },
     {
       "name": "Hitlist watch 6/8",
       "state": "ok",
-      "items": 8
+      "items": 16
     },
     {
       "name": "Hitlist watch 7/8",
       "state": "ok",
-      "items": 43
+      "items": 32
     },
     {
       "name": "Hitlist watch 8/8",
       "state": "ok",
-      "items": 0
+      "items": 13
     }
   ],
   "items": [
@@ -291,7 +289,7 @@
         "label": "LBB - Little Black Book",
         "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWDBWTnFBWXFRR2lwbEl3MGtYNy1jUXh0OGgzMmxQdXBLdkNvVTZKTTdxTHJnOXJPRy1sUXpTRjI5LXYwWWxsSG1mZVdOVjBSam9YWnVIUDBPWWx5NWIwZjBxTFcxUjNVOVlTMDg3XzlxMmdSZzV6NVJVSWcwcDVkTG1sckt3Qk0z?oc=5",
         "publisher_url": "https://lbbonline.com",
-        "feed": "Hitlist watch 2/8"
+        "feed": "Hitlist watch 6/8"
       },
       "contacts": [],
       "origin": "automated",
@@ -1745,7 +1743,7 @@
       "ask": "How does your team typically plan film and content production?",
       "region": "To verify",
       "region_evidence": "Search-market context only",
-      "search_market": "US",
+      "search_market": "EMEA",
       "caution": "Headline-level lead. Confirm agency/client identity and original source before reaching out. Neither an open production brief nor budget is confirmed by a news headline alone.",
       "id": "rss-bf702abb0ae28b0a",
       "date": "2026-12-18",
@@ -1758,7 +1756,7 @@
         "label": "Herald Sun",
         "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNZlRGRkVDd3pKbm44QjlFanMyNHBJVlFfalR3Q01vbUJxdFNNcUgwV2RJOElUQnktWTBjQkhuTWM2UFFISy15cFVJak12aWs0QVAzZFozQ0dKYmx0VnZRWk8yU2FIQUxJSjdKZHQ5MlFvZm5vZEJTc2lFRnM5OVM5bnExSzZnQ3V4ZzlLbmdUSUd0RHhoMlg5V1QzTkgxcGU0NE1fQWNTU1N3ZEplTDRiQnI2MmotcVU2bHU3YXpoSkMzS2ZER3JkNzlPY3pfeDlZb05uUVJpQjI5S3JGRFBINl9LejVDVW1Ka0dDQ0VLU1hZWU5LRzVEb01GSGl4a25SLXRRcFpWRzJOTExWUXc?oc=5",
         "publisher_url": "https://www.heraldsun.com.au",
-        "feed": "US talent agencies"
+        "feed": "EMEA talent agencies"
       },
       "contacts": [],
       "origin": "automated",
@@ -1873,7 +1871,7 @@
         "label": "LBB - Little Black Book",
         "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5SYnRaNjM4LUlWWnotOUxoQUpDNWF5Y285Z04wNXRESFBoWDJGdDN3NUU5NFoyMVVKRno3QjhDa0k2Q19tdjNpZFhTbTg4RVhGd1dNUjJBalY4dWlvX1JUVXgyVTg?oc=5",
         "publisher_url": "https://lbbonline.com",
-        "feed": "Hitlist watch 2/8"
+        "feed": "Hitlist watch 6/8"
       },
       "contacts": [],
       "origin": "automated",
@@ -2100,7 +2098,7 @@
         "label": "Creative Review",
         "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUV9RTEwzaC1ybUp5bmFMQi1PckE3U0ZlUkw1aTNoVEV2MUZjQjRZcFFOazk4X2I2MjByTlFqeWFNZzNRelQzSXgyUTRLZFFpNVdvQlNpUkhMUklMczRtYnNOZmMtUEh6TzczSUg5Mk1XVG5wd0loRmpOVVVramJTckN1eFFPbXprR1dnbTFCLW5TMUZfeTlCVjd6VkdMbk1xR3dpenVYdUZvNHc?oc=5",
         "publisher_url": "https://www.creativereview.co.uk",
-        "feed": "Hitlist watch 3/8"
+        "feed": "Hitlist watch 7/8"
       },
       "contacts": [],
       "origin": "automated",
