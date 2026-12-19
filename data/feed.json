@@ -1,11 +1,11 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-18T20:36:41Z",
-  "last_successful_fetch": "2026-12-18T20:36:41Z",
+  "generated_at": "2026-12-19T00:39:44Z",
+  "last_successful_fetch": "2026-12-19T00:39:44Z",
   "status": "healthy",
   "sources_ok": 20,
   "sources_total": 20,
-  "new_items_this_run": 113,
+  "new_items_this_run": 169,
   "sources": [
     {
       "name": "UK agency account wins",
@@ -70,37 +70,37 @@
     {
       "name": "Hitlist watch 1/8",
       "state": "ok",
-      "items": 14
+      "items": 28
     },
     {
       "name": "Hitlist watch 2/8",
       "state": "ok",
-      "items": 17
+      "items": 25
     },
     {
       "name": "Hitlist watch 3/8",
       "state": "ok",
-      "items": 32
+      "items": 24
     },
     {
       "name": "Hitlist watch 4/8",
       "state": "ok",
-      "items": 13
+      "items": 18
     },
     {
       "name": "Hitlist watch 5/8",
       "state": "ok",
-      "items": 18
+      "items": 31
     },
     {
       "name": "Hitlist watch 6/8",
       "state": "ok",
-      "items": 11
+      "items": 8
     },
     {
       "name": "Hitlist watch 7/8",
       "state": "ok",
-      "items": 14
+      "items": 42
     },
     {
       "name": "Hitlist watch 8/8",
@@ -124,7 +124,7 @@
       "ask": "I saw the recent client appointment and was curious how you approach external film and social production as that relationship develops?",
       "region": "To verify",
       "region_evidence": "Search-market context only",
-      "search_market": "EMEA",
+      "search_market": "UK/EMEA/US",
       "caution": "Headline-level lead. Confirm agency/client identity and original source before reaching out. Neither an open production brief nor budget is confirmed by a news headline alone.",
       "id": "rss-1b30f97362201a2a",
       "date": "2026-12-14",
@@ -137,7 +137,7 @@
         "label": "Campaign UK",
         "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNVNCQlFLa0ZoNDZ5SllEWjRJQ2ZkQmZaQ2RKRktUcUhYQkJTbnp5NTNqSTNTdWlUOWZkWU9wSkhLdFpzZXlMOHE1OVhjS0pjNmVod2hVM28xTG1BRlZwX0d3TnY2TmV4MlA1ckVxT0pWS2tFWnlQSEVpcjB4a1JIT0UwekE1VGg0c0hVN3Y4SUZwZVY4R2xsWi10dHdRcFlfU2piSWNTRjV1QnRKUGZLeg?oc=5",
         "publisher_url": "https://www.campaignlive.co.uk",
-        "feed": "EMEA agency account wins"
+        "feed": "Hitlist watch 5/8"
       },
       "contacts": [],
       "origin": "automated",
@@ -672,44 +672,6 @@
       "contact_note": "Contacts are not inferred from news headlines. Verify names, titles and public profiles separately before outreach."
     },
     {
-      "type": "Industry news",
-      "priority": "Medium",
-      "sector": "Talent & representation",
-      "signal_score": 59,
-      "signal_reasons": [
-        "Talent representation/partnership activity may prompt branded-content planning, but no production buying decision is evidenced.",
-        "Talent/representation angle; identify a partnerships or content owner."
-      ],
-      "priority_reason": "Talent representation/partnership activity may prompt branded-content planning, but no production buying decision is evidenced.",
-      "next_action": "Identify the partnerships/content lead; ask whether talent produces campaign or original social content with outside partners.",
-      "angle": "New talent or partnerships sometimes create production needs; first confirm who produces the content.",
-      "ask": "How do you approach video and social production when new talent or brand partnerships come on board?",
-      "region": "To verify",
-      "region_evidence": "Search-market context only",
-      "search_market": "EMEA",
-      "caution": "Headline-level lead. Confirm agency/client identity and original source before reaching out. Neither an open production brief nor budget is confirmed by a news headline alone.",
-      "id": "rss-f1c2af9e7854b8ae",
-      "date": "2026-11-27",
-      "title": "Hearst launches a creator studio that works like a talent agency",
-      "summary": "Source-linked headline from The Future Laboratory. Check the report to confirm full details, campaign credits and territory.",
-      "agency": "Agency to confirm",
-      "brand": "Brand to confirm",
-      "production": "Not established by headline",
-      "source": {
-        "label": "The Future Laboratory",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOdVlyYmJCbjdCdGY5UjVaMERLVFRpcHJpNU1Ma3dyeDJCQ1VzbUY2YkE5T0JiRi1rMkZ0T2sxLWUwX0hHSjZTSmo4ZnlQNklHQ1hYSkM2bmgwZ0VDc0luYVdsbmp3NjlSeHE5ZU1FTDVCWDk2LW5xdU5QeXd5QzlJVg?oc=5",
-        "publisher_url": "https://app.thefuturelaboratory.com",
-        "feed": "EMEA talent agencies"
-      },
-      "contacts": [],
-      "origin": "automated",
-      "review_status": "Headline collected — requires review",
-      "target_match": false,
-      "talent_signal": true,
-      "target_note": "Talent agency signal; qualify roster, sector and relevance.",
-      "contact_note": "Contacts are not inferred from news headlines. Verify names, titles and public profiles separately before outreach."
-    },
-    {
       "type": "Campaign",
       "priority": "Medium",
       "sector": "Creative & production",
@@ -1232,43 +1194,6 @@
       "contact_note": "Contacts are not inferred from news headlines. Verify names, titles and public profiles separately before outreach."
     },
     {
-      "type": "Campaign",
-      "priority": "Low",
-      "sector": "Creative & production",
-      "signal_score": 32,
-      "signal_reasons": [
-        "A published campaign is a conversation starter, not evidence of an upcoming production brief."
-      ],
-      "priority_reason": "A published campaign is a conversation starter, not evidence of an upcoming production brief.",
-      "next_action": "Confirm creative and production credits, then ask about follow-on assets, adaptations, or upcoming work rather than the already-delivered campaign.",
-      "angle": "The campaign may already be finished. Explore next phases or related film/social work without implying an open brief.",
-      "ask": "I noticed the campaign. Do you usually handle follow-on film and social assets internally or work with additional production partners?",
-      "region": "To verify",
-      "region_evidence": "Search-market context only",
-      "search_market": "UK",
-      "caution": "Headline-level lead. Confirm agency/client identity and original source before reaching out. Neither an open production brief nor budget is confirmed by a news headline alone.",
-      "id": "rss-aa0efbe1d0243920",
-      "date": "2026-11-27",
-      "title": "INNOCEAN Named Korea Creative Agency of the Year by Campaign Asia for Second Consecutive Year — LBB",
-      "summary": "Source-linked headline from LBB - Little Black Book. Check the report to confirm full details, campaign credits and territory.",
-      "agency": "Agency to confirm",
-      "brand": "Brand to confirm",
-      "production": "Not established by headline",
-      "source": {
-        "label": "LBB - Little Black Book",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRjdDenBQVFM3c0FZVjNnSkUxMkV1NnAyNHV2SFNLU2dDamU4eVp3Z0lvQ2FZVTZzY1NIdHlIMXZVTmZyd0R2bkpzQlBhbGYxTjBfWEdUNEM2aWhkYlpwV2dCVTBhTkV1dmVoRExKdXlaUThvLTh4eFpqSWVUc1BXMUtuNDdnZWFYRnVnSFlxUW4yZnRZdTZpTUFQR2tSSURsbkhQLWJhNmFmNUFlVXRVLXlwV1U0Q1EtUVc3ZA?oc=5",
-        "publisher_url": "https://lbbonline.com",
-        "feed": "UK agency account wins"
-      },
-      "contacts": [],
-      "origin": "automated",
-      "review_status": "Headline collected — requires review",
-      "target_match": false,
-      "talent_signal": false,
-      "target_note": "No agency hitlist match confirmed",
-      "contact_note": "Contacts are not inferred from news headlines. Verify names, titles and public profiles separately before outreach."
-    },
-    {
       "type": "Industry move",
       "priority": "Low",
       "sector": "Creative & production",
@@ -1284,7 +1209,7 @@
       "ask": "Congratulations on the news. How does your team typically work with outside production partners?",
       "region": "UK",
       "region_evidence": "Headline evidence",
-      "search_market": "UK",
+      "search_market": "UK/EMEA/US",
       "caution": "Headline-level lead. Confirm agency/client identity and original source before reaching out. Neither an open production brief nor budget is confirmed by a news headline alone.",
       "id": "rss-0564a1d327750e48",
       "date": "2026-12-18",
@@ -1297,7 +1222,7 @@
         "label": "Campaign UK",
         "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPbVFjaXp2bTFoa2dBU2lZVHRaX3BmbkZPVldEN1FuOGFraHFrTGlEaGlYY3lTWnVhR1dkVm85bkJpaDluc0xSN2V0T0xrYXBQM29wRE10M0d4OExnU0Ric2ktS3p6N0RkSjlRbkx3eHhBcjNYWFdWRTR5Tk9ZRHN3QnZPTmxLWjlqRjJ3UVlleXdVVjI4QmxROGVJeWs5N2d0NmZSMXBldlB1TF8wSklXLWh2eWRzb1ZfdThZcFhVdG5zTEkyQ0c1RklxemtFQzkwaTRqNzVvSi1Zeld6a3RSeDhGRQ?oc=5",
         "publisher_url": "https://www.campaignlive.co.uk",
-        "feed": "UK agency account wins"
+        "feed": "Hitlist watch 3/8"
       },
       "contacts": [],
       "origin": "automated",
@@ -2621,7 +2546,7 @@
         "label": "LBB - Little Black Book",
         "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZkU3bl9JYU1ydVFtNE1lenRfaUlMalY4U2FYanIxOVg3T3FodjdVQUdzNzY2aGpGN05INUh1bDhQOFVDWlR5cVNBcWNtY2FTUkItUFFMb084RWJfODZzeDZlN1ZxVFlZSzZ3YjQzc0c4cFdIY1M4V1hMQXQ3eW1KNnQ2OXFiYUpFTjU2SXM4YzlIZWlS?oc=5",
         "publisher_url": "https://lbbonline.com",
-        "feed": "Hitlist watch 4/8"
+        "feed": "Hitlist watch 1/8"
       },
       "contacts": [],
       "origin": "automated",
@@ -2743,82 +2668,6 @@
       "target_match": false,
       "talent_signal": true,
       "target_note": "Talent agency signal; qualify roster, sector and relevance.",
-      "contact_note": "Contacts are not inferred from news headlines. Verify names, titles and public profiles separately before outreach."
-    },
-    {
-      "type": "Industry news",
-      "priority": "Low",
-      "sector": "Creative & production",
-      "signal_score": 16,
-      "signal_reasons": [
-        "General creative-industry context. There is no concrete commissioning or account-win signal in the headline."
-      ],
-      "priority_reason": "General creative-industry context. There is no concrete commissioning or account-win signal in the headline.",
-      "next_action": "Monitor the account or research further; no immediate cold outreach recommended from this story alone.",
-      "angle": "Useful context to research, not enough to justify a production-specific approach by itself.",
-      "ask": "How does your team typically plan film and content production?",
-      "region": "To verify",
-      "region_evidence": "Search-market context only",
-      "search_market": "UK",
-      "caution": "Headline-level lead. Confirm agency/client identity and original source before reaching out. Neither an open production brief nor budget is confirmed by a news headline alone.",
-      "id": "rss-6c911b89bd0edb65",
-      "date": "2026-11-27",
-      "title": "INNOCEAN wins Korea creative agency award for second straight year",
-      "summary": "Source-linked headline from Chosunbiz. Check the report to confirm full details, campaign credits and territory.",
-      "agency": "Agency to confirm",
-      "brand": "Brand to confirm",
-      "production": "Not established by headline",
-      "source": {
-        "label": "Chosunbiz",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObnVDZ3dhN0dmbUJuYnFFcXFKaTNmT1piRUktek41WWNJaEY1akIzbi1YUGxIWVRjYXAxRG1XNkJ4aDBKWldtTUpkRHRvVU9ZTlo2T2RTM1NxcWpiQ1BPNk1Jd1pybG12ckw0QVYtNllLZmkxTW9aRll6VzdmSkY1Y3ZXQjdlTnEtaFVnY1FwTFRtUVBuLUHSAZYBQVVfeXFMTm51Q2d3YTdHZm1CbmJxRXFxSmkzZk9aYkVJLXpONVljSWhGNWpCM24tWFBsSFlUY2FwMURtVzZCeGgwSlpXbU1KZER0b1VPWU5aNk9kUzNTcXFqYkNQTzZNSXdacmxtdnJMNEFWLTZZS2ZpMU1vWkZZelc3ZkpGNWN2V0I3ZU5xLWhVZ2NRcExUbVFQbi1B?oc=5",
-        "publisher_url": "https://biz.chosun.com",
-        "feed": "UK agency account wins"
-      },
-      "contacts": [],
-      "origin": "automated",
-      "review_status": "Headline collected — requires review",
-      "target_match": false,
-      "talent_signal": false,
-      "target_note": "No agency hitlist match confirmed",
-      "contact_note": "Contacts are not inferred from news headlines. Verify names, titles and public profiles separately before outreach."
-    },
-    {
-      "type": "Industry news",
-      "priority": "Low",
-      "sector": "Creative & production",
-      "signal_score": 16,
-      "signal_reasons": [
-        "General creative-industry context. There is no concrete commissioning or account-win signal in the headline.",
-        "Agency name matches the private target list; identity still needs verification.",
-        "Headline contains a market reference: UK."
-      ],
-      "priority_reason": "General creative-industry context. There is no concrete commissioning or account-win signal in the headline.",
-      "next_action": "Monitor the account or research further; no immediate cold outreach recommended from this story alone.",
-      "angle": "Useful context to research, not enough to justify a production-specific approach by itself.",
-      "ask": "How does your team typically plan film and content production?",
-      "region": "UK",
-      "region_evidence": "Headline evidence",
-      "search_market": "UK",
-      "caution": "Headline-level lead. Confirm agency/client identity and original source before reaching out. Neither an open production brief nor budget is confirmed by a news headline alone.",
-      "id": "rss-431803c2f507938b",
-      "date": "2026-11-27",
-      "title": "Mother London Promotes Tom Bender to Chief Creative Officer — LBB",
-      "summary": "Source-linked headline from LBB - Little Black Book. Check the report to confirm full details, campaign credits and territory.",
-      "agency": "MOTHER",
-      "brand": "Brand to confirm",
-      "production": "Not established by headline",
-      "source": {
-        "label": "LBB - Little Black Book",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQLUY0YmV1VW9hUTQ0Y1BRS2Z1WU11WUdSMWlCS2ltclJXengxOGh2dVJKS1Q2XzBaelNPd2EyRE9HdVdzTWpZal9aRjAzU0E3cTZ3Y3c2YUVLNEc0OHlleUNpSWNzdzNPTFp3cUswbDltM1FRNzhvOHZlUDBMZWdtT25YTUdyZDNiVEJuOE5zOA?oc=5",
-        "publisher_url": "https://lbbonline.com",
-        "feed": "UK agency account wins"
-      },
-      "contacts": [],
-      "origin": "automated",
-      "review_status": "Headline collected — requires review",
-      "target_match": true,
-      "talent_signal": false,
-      "target_note": "Hitlist name match; verify this is the intended agency before outreach.",
       "contact_note": "Contacts are not inferred from news headlines. Verify names, titles and public profiles separately before outreach."
     }
   ],
