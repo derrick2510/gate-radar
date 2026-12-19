@@ -1,16 +1,16 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-19T13:22:32Z",
-  "last_successful_fetch": "2026-12-19T13:22:32Z",
+  "generated_at": "2026-12-19T18:33:18Z",
+  "last_successful_fetch": "2026-12-19T18:33:18Z",
   "status": "healthy",
   "sources_ok": 20,
   "sources_total": 20,
-  "new_items_this_run": 136,
+  "new_items_this_run": 130,
   "sources": [
     {
       "name": "UK agency account wins",
       "state": "ok",
-      "items": 11
+      "items": 9
     },
     {
       "name": "EMEA agency account wins",
@@ -25,7 +25,7 @@
     {
       "name": "UK creative campaigns",
       "state": "ok",
-      "items": 3
+      "items": 4
     },
     {
       "name": "EMEA creative campaigns",
@@ -45,12 +45,12 @@
     {
       "name": "EMEA talent agencies",
       "state": "ok",
-      "items": 1
+      "items": 2
     },
     {
       "name": "US talent agencies",
       "state": "ok",
-      "items": 0
+      "items": 1
     },
     {
       "name": "UK production procurement",
@@ -70,42 +70,42 @@
     {
       "name": "Hitlist watch 1/8",
       "state": "ok",
-      "items": 5
+      "items": 42
     },
     {
       "name": "Hitlist watch 2/8",
       "state": "ok",
-      "items": 28
+      "items": 0
     },
     {
       "name": "Hitlist watch 3/8",
       "state": "ok",
-      "items": 14
+      "items": 16
     },
     {
       "name": "Hitlist watch 4/8",
       "state": "ok",
-      "items": 18
+      "items": 11
     },
     {
       "name": "Hitlist watch 5/8",
       "state": "ok",
-      "items": 32
+      "items": 17
     },
     {
       "name": "Hitlist watch 6/8",
       "state": "ok",
-      "items": 14
+      "items": 12
     },
     {
       "name": "Hitlist watch 7/8",
       "state": "ok",
-      "items": 19
+      "items": 5
     },
     {
       "name": "Hitlist watch 8/8",
       "state": "ok",
-      "items": 12
+      "items": 28
     }
   ],
   "items": [
@@ -737,6 +737,44 @@
         "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQ3R4SmotaG5WVlAwYWFBVjZ5UjVmLUx6Q3dsUGJwRXg3Vm51dVkwVXhsUUFBejFsU0pFY2NaZ1UtOUMzUEJHcWJBTUFjeldDVFIySmNFdzNSMjBZaHBHR3hOMnVnSlo2bndLQjFVNDNZUjRDbzdTV2kyRElDSzd6QUZDbkJGU0xhOTNjcVh0aTZneVhDbWNTUU8xeUVTNlZvQXg2eHlaQlJNSThhbEtndUpDbw?oc=5",
         "publisher_url": "https://adage.com",
         "feed": "US creative campaigns"
+      },
+      "contacts": [],
+      "origin": "automated",
+      "review_status": "Headline collected — requires review",
+      "target_match": true,
+      "talent_signal": false,
+      "target_note": "Hitlist name match; verify this is the intended agency before outreach.",
+      "contact_note": "Contacts are not inferred from news headlines. Verify names, titles and public profiles separately before outreach."
+    },
+    {
+      "type": "Campaign",
+      "priority": "Medium",
+      "sector": "Creative & production",
+      "signal_score": 53,
+      "signal_reasons": [
+        "A hitlist agency is associated with a published campaign; follow-on work is only hypothetical.",
+        "Agency name matches the private target list; identity still needs verification."
+      ],
+      "priority_reason": "A hitlist agency is associated with a published campaign; follow-on work is only hypothetical.",
+      "next_action": "Confirm creative and production credits, then ask about follow-on assets, adaptations, or upcoming work rather than the already-delivered campaign.",
+      "angle": "The campaign may already be finished. Explore next phases or related film/social work without implying an open brief.",
+      "ask": "I noticed the campaign. Do you usually handle follow-on film and social assets internally or work with additional production partners?",
+      "region": "To verify",
+      "region_evidence": "Search-market context only",
+      "search_market": "UK",
+      "caution": "Headline-level lead. Confirm agency/client identity and original source before reaching out. Neither an open production brief nor budget is confirmed by a news headline alone.",
+      "id": "rss-0d360dcb98d9f302",
+      "date": "2026-12-17",
+      "title": "Moneysupermarket “Haystack” by New Commercial Arts",
+      "summary": "Source-linked headline from Campaign UK. Check the report to confirm full details, campaign credits and territory.",
+      "agency": "NEW COMMERCIAL ARTS",
+      "brand": "Brand to confirm",
+      "production": "Not established by headline",
+      "source": {
+        "label": "Campaign UK",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZjJzOWtZcmhNSU9JVjNMRXhfckhrZTY4OVRQblQtWFRZMFlHdy1ZNmhRTlFYeGdnemhJNi1kX2xYcGRHaE00Z29PWmpWdVJFckFmaWpkVVVhNTUtR3RGeENwYWVOTDN4SE1TcnYxekhfcmhJYjZBUlpkQmpqZGNxM0xpT1Y1TExLSmc3b3UzcVZXY01FY0ItTXRoUjgzMnZwMkwxZ2t3Z2xMdG1sRHdsWl9hU1g?oc=5",
+        "publisher_url": "https://www.campaignlive.co.uk",
+        "feed": "UK creative campaigns"
       },
       "contacts": [],
       "origin": "automated",
