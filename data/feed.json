@@ -1,16 +1,16 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-19T00:39:44Z",
-  "last_successful_fetch": "2026-12-19T00:39:44Z",
+  "generated_at": "2026-12-19T06:27:28Z",
+  "last_successful_fetch": "2026-12-19T06:27:28Z",
   "status": "healthy",
   "sources_ok": 20,
   "sources_total": 20,
-  "new_items_this_run": 169,
+  "new_items_this_run": 143,
   "sources": [
     {
       "name": "UK agency account wins",
       "state": "ok",
-      "items": 10
+      "items": 11
     },
     {
       "name": "EMEA agency account wins",
@@ -50,7 +50,7 @@
     {
       "name": "US talent agencies",
       "state": "ok",
-      "items": 0
+      "items": 2
     },
     {
       "name": "UK production procurement",
@@ -70,42 +70,42 @@
     {
       "name": "Hitlist watch 1/8",
       "state": "ok",
-      "items": 28
+      "items": 23
     },
     {
       "name": "Hitlist watch 2/8",
       "state": "ok",
-      "items": 25
+      "items": 18
     },
     {
       "name": "Hitlist watch 3/8",
       "state": "ok",
-      "items": 24
+      "items": 31
     },
     {
       "name": "Hitlist watch 4/8",
       "state": "ok",
-      "items": 18
+      "items": 8
     },
     {
       "name": "Hitlist watch 5/8",
       "state": "ok",
-      "items": 31
+      "items": 41
     },
     {
       "name": "Hitlist watch 6/8",
       "state": "ok",
-      "items": 8
+      "items": 0
     },
     {
       "name": "Hitlist watch 7/8",
       "state": "ok",
-      "items": 42
+      "items": 15
     },
     {
       "name": "Hitlist watch 8/8",
       "state": "ok",
-      "items": 0
+      "items": 11
     }
   ],
   "items": [
@@ -137,7 +137,7 @@
         "label": "Campaign UK",
         "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNVNCQlFLa0ZoNDZ5SllEWjRJQ2ZkQmZaQ2RKRktUcUhYQkJTbnp5NTNqSTNTdWlUOWZkWU9wSkhLdFpzZXlMOHE1OVhjS0pjNmVod2hVM28xTG1BRlZwX0d3TnY2TmV4MlA1ckVxT0pWS2tFWnlQSEVpcjB4a1JIT0UwekE1VGg0c0hVN3Y4SUZwZVY4R2xsWi10dHdRcFlfU2piSWNTRjV1QnRKUGZLeg?oc=5",
         "publisher_url": "https://www.campaignlive.co.uk",
-        "feed": "Hitlist watch 5/8"
+        "feed": "Hitlist watch 3/8"
       },
       "contacts": [],
       "origin": "automated",
@@ -335,6 +335,43 @@
       "target_match": true,
       "talent_signal": false,
       "target_note": "Hitlist name match; verify this is the intended agency before outreach.",
+      "contact_note": "Contacts are not inferred from news headlines. Verify names, titles and public profiles separately before outreach."
+    },
+    {
+      "type": "Account win",
+      "priority": "Medium",
+      "sector": "Creative & production",
+      "signal_score": 65,
+      "signal_reasons": [
+        "Agency/client appointment reported, but this is not a verified hitlist win or production requirement."
+      ],
+      "priority_reason": "Agency/client appointment reported, but this is not a verified hitlist win or production requirement.",
+      "next_action": "Check whether the account fits GATE’s sectors, confirm decision-makers and whether external production is relevant.",
+      "angle": "An agency/client appointment may lead to creative production, but no production brief is established.",
+      "ask": "I saw the account appointment and wondered how the team usually brings production partners into new client work?",
+      "region": "To verify",
+      "region_evidence": "Search-market context only",
+      "search_market": "UK",
+      "caution": "Headline-level lead. Confirm agency/client identity and original source before reaching out. Neither an open production brief nor budget is confirmed by a news headline alone.",
+      "id": "rss-75f1b04bf6cbc9dc",
+      "date": "2026-12-19",
+      "title": "Publicis wins Aldi Süd’s global creative account across 10 markets",
+      "summary": "Source-linked headline from Marketing Edge. Check the report to confirm full details, campaign credits and territory.",
+      "agency": "Agency to confirm",
+      "brand": "Brand to confirm",
+      "production": "Not established by headline",
+      "source": {
+        "label": "Marketing Edge",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTkc2YmwyYk04aXdjRVdqNkxtaHloWE9VOTEyWm1EYV9rMHhiWVMxOElkS0pwVVU3N0Z6Si05YV9iUVIyeFRIV1ZMSVNrYnZLOVhFU0REZWx2UVNFUkt1OElITGRuWTYwQlUyYUJLa0ZvdkIwaHo4RTFCekwxNzZ3WXprUmhZR1FnZ04xY19ma29rd2VXZFRPRmI0UQ?oc=5",
+        "publisher_url": "https://marketingedge.com.ng",
+        "feed": "UK agency account wins"
+      },
+      "contacts": [],
+      "origin": "automated",
+      "review_status": "Headline collected — requires review",
+      "target_match": false,
+      "talent_signal": false,
+      "target_note": "No agency hitlist match confirmed",
       "contact_note": "Contacts are not inferred from news headlines. Verify names, titles and public profiles separately before outreach."
     },
     {
@@ -875,6 +912,43 @@
       "region_evidence": "Search-market context only",
       "search_market": "UK",
       "caution": "Headline-level lead. Confirm agency/client identity and original source before reaching out. Neither an open production brief nor budget is confirmed by a news headline alone.",
+      "id": "rss-2ba37fa0a47e2217",
+      "date": "2026-12-15",
+      "title": "Netflix Taps Kieran Culkin for “Unhinged” Holiday Marketing Campaign",
+      "summary": "Source-linked headline from The Hollywood Reporter. Check the report to confirm full details, campaign credits and territory.",
+      "agency": "Agency to confirm",
+      "brand": "Netflix",
+      "production": "Not established by headline",
+      "source": {
+        "label": "The Hollywood Reporter",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPYWpGdHNHQ2N1X1U1NFFUcTVxbkZNbndsUXhHb2FXU1FiZE5CcFk4Y0NHeVJrcnJYTVNrYWFrVVQ3R2pKX3BhRWhzVEdoMlB5Wk50U2xYNDJRZk1Pb1lid2UySGlvLXE0RklWTFFKZlYwRDVDZEJTZE1rNkh1RFBXajJidlV1dmVnT2pjSnB4ZGR0WXIwWDFvcDNQQlFpbWFyV0dSdFpiejlkSXIyR0FnS0lpaw?oc=5",
+        "publisher_url": "https://www.hollywoodreporter.com",
+        "feed": "UK creative campaigns"
+      },
+      "contacts": [],
+      "origin": "automated",
+      "review_status": "Headline collected — requires review",
+      "target_match": false,
+      "talent_signal": false,
+      "target_note": "No agency hitlist match confirmed",
+      "contact_note": "Contacts are not inferred from news headlines. Verify names, titles and public profiles separately before outreach."
+    },
+    {
+      "type": "Campaign",
+      "priority": "Low",
+      "sector": "Creative & production",
+      "signal_score": 32,
+      "signal_reasons": [
+        "A published campaign is a conversation starter, not evidence of an upcoming production brief."
+      ],
+      "priority_reason": "A published campaign is a conversation starter, not evidence of an upcoming production brief.",
+      "next_action": "Confirm creative and production credits, then ask about follow-on assets, adaptations, or upcoming work rather than the already-delivered campaign.",
+      "angle": "The campaign may already be finished. Explore next phases or related film/social work without implying an open brief.",
+      "ask": "I noticed the campaign. Do you usually handle follow-on film and social assets internally or work with additional production partners?",
+      "region": "To verify",
+      "region_evidence": "Search-market context only",
+      "search_market": "UK",
+      "caution": "Headline-level lead. Confirm agency/client identity and original source before reaching out. Neither an open production brief nor budget is confirmed by a news headline alone.",
       "id": "rss-529ba580e57e5067",
       "date": "2026-12-14",
       "title": "Welcome to Planet Holiday – On the Beach shifts brand strategy with new campaign launch",
@@ -1222,7 +1296,7 @@
         "label": "Campaign UK",
         "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPbVFjaXp2bTFoa2dBU2lZVHRaX3BmbkZPVldEN1FuOGFraHFrTGlEaGlYY3lTWnVhR1dkVm85bkJpaDluc0xSN2V0T0xrYXBQM29wRE10M0d4OExnU0Ric2ktS3p6N0RkSjlRbkx3eHhBcjNYWFdWRTR5Tk9ZRHN3QnZPTmxLWjlqRjJ3UVlleXdVVjI4QmxROGVJeWs5N2d0NmZSMXBldlB1TF8wSklXLWh2eWRzb1ZfdThZcFhVdG5zTEkyQ0c1RklxemtFQzkwaTRqNzVvSi1Zeld6a3RSeDhGRQ?oc=5",
         "publisher_url": "https://www.campaignlive.co.uk",
-        "feed": "Hitlist watch 3/8"
+        "feed": "Hitlist watch 1/8"
       },
       "contacts": [],
       "origin": "automated",
@@ -1818,7 +1892,7 @@
       "ask": "How does your team typically plan film and content production?",
       "region": "To verify",
       "region_evidence": "Search-market context only",
-      "search_market": "EMEA",
+      "search_market": "US",
       "caution": "Headline-level lead. Confirm agency/client identity and original source before reaching out. Neither an open production brief nor budget is confirmed by a news headline alone.",
       "id": "rss-bf702abb0ae28b0a",
       "date": "2026-12-18",
@@ -1831,7 +1905,7 @@
         "label": "Herald Sun",
         "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNZlRGRkVDd3pKbm44QjlFanMyNHBJVlFfalR3Q01vbUJxdFNNcUgwV2RJOElUQnktWTBjQkhuTWM2UFFISy15cFVJak12aWs0QVAzZFozQ0dKYmx0VnZRWk8yU2FIQUxJSjdKZHQ5MlFvZm5vZEJTc2lFRnM5OVM5bnExSzZnQ3V4ZzlLbmdUSUd0RHhoMlg5V1QzTkgxcGU0NE1fQWNTU1N3ZEplTDRiQnI2MmotcVU2bHU3YXpoSkMzS2ZER3JkNzlPY3pfeDlZb05uUVJpQjI5S3JGRFBINl9LejVDVW1Ka0dDQ0VLU1hZWU5LRzVEb01GSGl4a25SLXRRcFpWRzJOTExWUXc?oc=5",
         "publisher_url": "https://www.heraldsun.com.au",
-        "feed": "EMEA talent agencies"
+        "feed": "US talent agencies"
       },
       "contacts": [],
       "origin": "automated",
@@ -1913,6 +1987,44 @@
       "target_match": false,
       "talent_signal": false,
       "target_note": "No agency hitlist match confirmed",
+      "contact_note": "Contacts are not inferred from news headlines. Verify names, titles and public profiles separately before outreach."
+    },
+    {
+      "type": "Industry news",
+      "priority": "Low",
+      "sector": "Talent & representation",
+      "signal_score": 16,
+      "signal_reasons": [
+        "General creative-industry context. There is no concrete commissioning or account-win signal in the headline.",
+        "Talent/representation angle; identify a partnerships or content owner."
+      ],
+      "priority_reason": "General creative-industry context. There is no concrete commissioning or account-win signal in the headline.",
+      "next_action": "Monitor the account or research further; no immediate cold outreach recommended from this story alone.",
+      "angle": "Useful context to research, not enough to justify a production-specific approach by itself.",
+      "ask": "How does your team typically plan film and content production?",
+      "region": "To verify",
+      "region_evidence": "Search-market context only",
+      "search_market": "US",
+      "caution": "Headline-level lead. Confirm agency/client identity and original source before reaching out. Neither an open production brief nor budget is confirmed by a news headline alone.",
+      "id": "rss-e97ce1834586a505",
+      "date": "2026-12-18",
+      "title": "Biden signs with talent agency CAA",
+      "summary": "Source-linked headline from New Age BD. Check the report to confirm full details, campaign credits and territory.",
+      "agency": "Agency to confirm",
+      "brand": "Brand to confirm",
+      "production": "Not established by headline",
+      "source": {
+        "label": "New Age BD",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMUZjLVFfZ0ZXX1lhaDdlSlcxSHQ3a01UdGVoVDhWQ0YycHlUOHV0cXZsZDdpYlVSYlYybE82V0t4bmVuS2hjMGlpM2JtRW9pNW9IQlBGTXJNcGhQb3Iwdl9zWkpXMWNHRGVtWHBsaHFvTUY1cjhNazU2ekNUcVZuTFA2aDhJUQ?oc=5",
+        "publisher_url": "https://www.newagebd.net",
+        "feed": "US talent agencies"
+      },
+      "contacts": [],
+      "origin": "automated",
+      "review_status": "Headline collected — requires review",
+      "target_match": false,
+      "talent_signal": true,
+      "target_note": "Talent agency signal; qualify roster, sector and relevance.",
       "contact_note": "Contacts are not inferred from news headlines. Verify names, titles and public profiles separately before outreach."
     },
     {
@@ -2095,44 +2207,6 @@
         "label": "Wisevoter",
         "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE95N0Z3SDNFN0ctV0JoRzdFVkVlWGRpT2hCUDlpaHRmNkVLSVNob2hvbzAwVWtyeHlSdE1YYU5CQjlUUE9TTW5FWXZRa25IRW1nZFQzdXJwbUlrM0UwZGhFUFFET24tREo3VnVRa0xoaUhMcHYzbFVDYmEtXzg?oc=5",
         "publisher_url": "https://wisevoter.com",
-        "feed": "US talent agencies"
-      },
-      "contacts": [],
-      "origin": "automated",
-      "review_status": "Headline collected — requires review",
-      "target_match": false,
-      "talent_signal": true,
-      "target_note": "Talent agency signal; qualify roster, sector and relevance.",
-      "contact_note": "Contacts are not inferred from news headlines. Verify names, titles and public profiles separately before outreach."
-    },
-    {
-      "type": "Industry news",
-      "priority": "Low",
-      "sector": "Talent & representation",
-      "signal_score": 16,
-      "signal_reasons": [
-        "General creative-industry context. There is no concrete commissioning or account-win signal in the headline.",
-        "Talent/representation angle; identify a partnerships or content owner."
-      ],
-      "priority_reason": "General creative-industry context. There is no concrete commissioning or account-win signal in the headline.",
-      "next_action": "Monitor the account or research further; no immediate cold outreach recommended from this story alone.",
-      "angle": "Useful context to research, not enough to justify a production-specific approach by itself.",
-      "ask": "How does your team typically plan film and content production?",
-      "region": "To verify",
-      "region_evidence": "Search-market context only",
-      "search_market": "US",
-      "caution": "Headline-level lead. Confirm agency/client identity and original source before reaching out. Neither an open production brief nor budget is confirmed by a news headline alone.",
-      "id": "rss-e97ce1834586a505",
-      "date": "2026-12-12",
-      "title": "Biden signs with talent agency CAA",
-      "summary": "Source-linked headline from New Age BD. Check the report to confirm full details, campaign credits and territory.",
-      "agency": "Agency to confirm",
-      "brand": "Brand to confirm",
-      "production": "Not established by headline",
-      "source": {
-        "label": "New Age BD",
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8yMmdWUTlpUXZLM2NLT1VwbjFlQ1BzeFdDT2lFU2xMODZGTFE5SFotOGtyNVhENVI2MWdWWURJdWdlSnplcGx3MjV6Tk51NnJKYjI2cEc5M2VCN0FDb0pVcmMyT0dlRnVCWGFSLWRsNzZxdTU2Ykx0RlB5UHFzdw?oc=5",
-        "publisher_url": "https://www.newagebd.net",
         "feed": "US talent agencies"
       },
       "contacts": [],
