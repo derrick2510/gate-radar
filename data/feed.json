@@ -1,11 +1,11 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-19T22:17:47Z",
-  "last_successful_fetch": "2026-12-19T22:17:47Z",
+  "generated_at": "2026-12-20T01:59:20Z",
+  "last_successful_fetch": "2026-12-20T01:59:20Z",
   "status": "healthy",
   "sources_ok": 20,
   "sources_total": 20,
-  "new_items_this_run": 151,
+  "new_items_this_run": 163,
   "sources": [
     {
       "name": "UK agency account wins",
@@ -20,7 +20,7 @@
     {
       "name": "US agency account wins",
       "state": "ok",
-      "items": 1
+      "items": 0
     },
     {
       "name": "UK creative campaigns",
@@ -70,42 +70,42 @@
     {
       "name": "Hitlist watch 1/8",
       "state": "ok",
-      "items": 18
+      "items": 32
     },
     {
       "name": "Hitlist watch 2/8",
       "state": "ok",
-      "items": 32
+      "items": 14
     },
     {
       "name": "Hitlist watch 3/8",
       "state": "ok",
-      "items": 14
+      "items": 19
     },
     {
       "name": "Hitlist watch 4/8",
       "state": "ok",
-      "items": 19
+      "items": 12
     },
     {
       "name": "Hitlist watch 5/8",
       "state": "ok",
-      "items": 12
+      "items": 15
     },
     {
       "name": "Hitlist watch 6/8",
       "state": "ok",
-      "items": 15
+      "items": 0
     },
     {
       "name": "Hitlist watch 7/8",
       "state": "ok",
-      "items": 0
+      "items": 53
     },
     {
       "name": "Hitlist watch 8/8",
       "state": "ok",
-      "items": 50
+      "items": 27
     }
   ],
   "items": [
@@ -213,7 +213,7 @@
         "label": "LBB - Little Black Book",
         "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQako4MVAzdE05cEJBeWtlcldEdHJ1OW9pX19fZUc1c1RzVFZGODJ6WkhvTUgxUkM3TTlYY3UyX1VHT3p0VktaSVBoeEYtaUxGTjJjbmJUMDRoTGpObXNIZnhmMjBvdHVSWXQzdXNoSjlrckJWaFJYQjVKck5CSVlvdkw1Vy1JckZvajdRLWN1RTJQdw?oc=5",
         "publisher_url": "https://lbbonline.com",
-        "feed": "Hitlist watch 6/8"
+        "feed": "Hitlist watch 5/8"
       },
       "contacts": [],
       "origin": "automated",
@@ -1321,7 +1321,7 @@
       "ask": "Congratulations on the news. How does your team typically work with outside production partners?",
       "region": "UK",
       "region_evidence": "Headline evidence",
-      "search_market": "UK",
+      "search_market": "EMEA",
       "caution": "Headline-level lead. Confirm agency/client identity and original source before reaching out. Neither an open production brief nor budget is confirmed by a news headline alone.",
       "id": "rss-0564a1d327750e48",
       "date": "2026-12-18",
@@ -1334,7 +1334,7 @@
         "label": "Campaign UK",
         "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPbVFjaXp2bTFoa2dBU2lZVHRaX3BmbkZPVldEN1FuOGFraHFrTGlEaGlYY3lTWnVhR1dkVm85bkJpaDluc0xSN2V0T0xrYXBQM29wRE10M0d4OExnU0Ric2ktS3p6N0RkSjlRbkx3eHhBcjNYWFdWRTR5Tk9ZRHN3QnZPTmxLWjlqRjJ3UVlleXdVVjI4QmxROGVJeWs5N2d0NmZSMXBldlB1TF8wSklXLWh2eWRzb1ZfdThZcFhVdG5zTEkyQ0c1RklxemtFQzkwaTRqNzVvSi1Zeld6a3RSeDhGRQ?oc=5",
         "publisher_url": "https://www.campaignlive.co.uk",
-        "feed": "UK agency account wins"
+        "feed": "EMEA agency account wins"
       },
       "contacts": [],
       "origin": "automated",
@@ -2359,7 +2359,7 @@
         "label": "Creative Review",
         "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUV9RTEwzaC1ybUp5bmFMQi1PckE3U0ZlUkw1aTNoVEV2MUZjQjRZcFFOazk4X2I2MjByTlFqeWFNZzNRelQzSXgyUTRLZFFpNVdvQlNpUkhMUklMczRtYnNOZmMtUEh6TzczSUg5Mk1XVG5wd0loRmpOVVVramJTckN1eFFPbXprR1dnbTFCLW5TMUZfeTlCVjd6VkdMbk1xR3dpenVYdUZvNHc?oc=5",
         "publisher_url": "https://www.creativereview.co.uk",
-        "feed": "Hitlist watch 2/8"
+        "feed": "Hitlist watch 1/8"
       },
       "contacts": [],
       "origin": "automated",
@@ -2658,7 +2658,7 @@
         "label": "LBB - Little Black Book",
         "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZkU3bl9JYU1ydVFtNE1lenRfaUlMalY4U2FYanIxOVg3T3FodjdVQUdzNzY2aGpGN05INUh1bDhQOFVDWlR5cVNBcWNtY2FTUkItUFFMb084RWJfODZzeDZlN1ZxVFlZSzZ3YjQzc0c4cFdIY1M4V1hMQXQ3eW1KNnQ2OXFiYUpFTjU2SXM4YzlIZWlS?oc=5",
         "publisher_url": "https://lbbonline.com",
-        "feed": "Hitlist watch 1/8"
+        "feed": "Hitlist watch 8/8"
       },
       "contacts": [],
       "origin": "automated",
