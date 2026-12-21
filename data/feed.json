@@ -1,11 +1,11 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-21T15:45:06Z",
-  "last_successful_fetch": "2026-12-21T15:45:06Z",
+  "generated_at": "2026-12-21T23:06:13Z",
+  "last_successful_fetch": "2026-12-21T23:06:13Z",
   "status": "partial",
-  "sources_ok": 19,
+  "sources_ok": 18,
   "sources_total": 20,
-  "new_items_this_run": 177,
+  "new_items_this_run": 164,
   "sources": [
     {
       "name": "UK agency account wins",
@@ -20,23 +20,23 @@
     {
       "name": "US agency account wins",
       "state": "ok",
-      "items": 1
+      "items": 2
     },
     {
       "name": "UK creative campaigns",
-      "state": "ok",
-      "items": 3
-    },
-    {
-      "name": "EMEA creative campaigns",
       "state": "error",
       "items": 0,
       "reason": "HTTP Error 429: Too Many Requests"
     },
     {
+      "name": "EMEA creative campaigns",
+      "state": "ok",
+      "items": 0
+    },
+    {
       "name": "US creative campaigns",
       "state": "ok",
-      "items": 2
+      "items": 1
     },
     {
       "name": "UK talent agencies",
@@ -46,12 +46,13 @@
     {
       "name": "EMEA talent agencies",
       "state": "ok",
-      "items": 2
+      "items": 1
     },
     {
       "name": "US talent agencies",
-      "state": "ok",
-      "items": 0
+      "state": "error",
+      "items": 0,
+      "reason": "HTTP Error 429: Too Many Requests"
     },
     {
       "name": "UK production procurement",
@@ -71,42 +72,42 @@
     {
       "name": "Hitlist watch 1/8",
       "state": "ok",
-      "items": 0
+      "items": 30
     },
     {
       "name": "Hitlist watch 2/8",
       "state": "ok",
-      "items": 55
+      "items": 14
     },
     {
       "name": "Hitlist watch 3/8",
       "state": "ok",
-      "items": 28
+      "items": 17
     },
     {
       "name": "Hitlist watch 4/8",
       "state": "ok",
-      "items": 22
+      "items": 13
     },
     {
       "name": "Hitlist watch 5/8",
       "state": "ok",
-      "items": 23
+      "items": 15
     },
     {
       "name": "Hitlist watch 6/8",
       "state": "ok",
-      "items": 17
+      "items": 0
     },
     {
       "name": "Hitlist watch 7/8",
       "state": "ok",
-      "items": 30
+      "items": 55
     },
     {
       "name": "Hitlist watch 8/8",
       "state": "ok",
-      "items": 10
+      "items": 28
     }
   ],
   "items": [
@@ -214,7 +215,7 @@
         "label": "LBB - Little Black Book",
         "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQako4MVAzdE05cEJBeWtlcldEdHJ1OW9pX19fZUc1c1RzVFZGODJ6WkhvTUgxUkM3TTlYY3UyX1VHT3p0VktaSVBoeEYtaUxGTjJjbmJUMDRoTGpObXNIZnhmMjBvdHVSWXQzdXNoSjlrckJWaFJYQjVKck5CSVlvdkw1Vy1JckZvajdRLWN1RTJQdw?oc=5",
         "publisher_url": "https://lbbonline.com",
-        "feed": "Hitlist watch 8/8"
+        "feed": "Hitlist watch 5/8"
       },
       "contacts": [],
       "origin": "automated",
@@ -252,7 +253,7 @@
         "label": "LBB - Little Black Book",
         "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMkhqTjlKUmVjXzY1dUtqd0lidERSMmtOQUxrV3ExUzlTeUk3c0kwcTJpNzJQYmdYdHNaU0FCV0hMUGVidzVOU0ptT09IRG9ITk1FTkJjNTh0Q0NVR0JaTG1pYjRrdHFsR2FleVl0dEFFMm1iNHdvRDRHR2tSVDBRQXBFMTF2VGZvbWhEc2RUVEl4OFhlbGtKU3FpUHlRQWFSRUdKUw?oc=5",
         "publisher_url": "https://lbbonline.com",
-        "feed": "Hitlist watch 2/8"
+        "feed": "Hitlist watch 7/8"
       },
       "contacts": [],
       "origin": "automated",
@@ -1397,7 +1398,7 @@
       "ask": "Congratulations on the news. How does your team typically work with outside production partners?",
       "region": "UK",
       "region_evidence": "Headline evidence",
-      "search_market": "UK/EMEA/US",
+      "search_market": "UK",
       "caution": "Headline-level lead. Confirm agency/client identity and original source before reaching out. Neither an open production brief nor budget is confirmed by a news headline alone.",
       "id": "rss-0564a1d327750e48",
       "date": "2026-12-18",
@@ -1410,7 +1411,7 @@
         "label": "Campaign UK",
         "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPbVFjaXp2bTFoa2dBU2lZVHRaX3BmbkZPVldEN1FuOGFraHFrTGlEaGlYY3lTWnVhR1dkVm85bkJpaDluc0xSN2V0T0xrYXBQM29wRE10M0d4OExnU0Ric2ktS3p6N0RkSjlRbkx3eHhBcjNYWFdWRTR5Tk9ZRHN3QnZPTmxLWjlqRjJ3UVlleXdVVjI4QmxROGVJeWs5N2d0NmZSMXBldlB1TF8wSklXLWh2eWRzb1ZfdThZcFhVdG5zTEkyQ0c1RklxemtFQzkwaTRqNzVvSi1Zeld6a3RSeDhGRQ?oc=5",
         "publisher_url": "https://www.campaignlive.co.uk",
-        "feed": "Hitlist watch 5/8"
+        "feed": "UK agency account wins"
       },
       "contacts": [],
       "origin": "automated",
@@ -1994,6 +1995,43 @@
     {
       "type": "Industry news",
       "priority": "Low",
+      "sector": "Creative & production",
+      "signal_score": 16,
+      "signal_reasons": [
+        "General creative-industry context. There is no concrete commissioning or account-win signal in the headline."
+      ],
+      "priority_reason": "General creative-industry context. There is no concrete commissioning or account-win signal in the headline.",
+      "next_action": "Monitor the account or research further; no immediate cold outreach recommended from this story alone.",
+      "angle": "Useful context to research, not enough to justify a production-specific approach by itself.",
+      "ask": "How does your team typically plan film and content production?",
+      "region": "To verify",
+      "region_evidence": "Search-market context only",
+      "search_market": "US",
+      "caution": "Headline-level lead. Confirm agency/client identity and original source before reaching out. Neither an open production brief nor budget is confirmed by a news headline alone.",
+      "id": "rss-fdd7da806d3285ad",
+      "date": "2026-12-21",
+      "title": "72andSunny shoots for the moon with new creative agency",
+      "summary": "Source-linked headline from Reel 360 News. Check the report to confirm full details, campaign credits and territory.",
+      "agency": "Agency to confirm",
+      "brand": "Brand to confirm",
+      "production": "Not established by headline",
+      "source": {
+        "label": "Reel 360 News",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeF9CcE5ZeTRkTl9iSFNDVkFjOXVSc1J3YmdzT1dnQzdULW51MmpPby0td1djemQtUkFUOTA2dWd5S2s4ekkwUk9QSHF4SHJiMndsV1NzMENYc1V4X0t2NEZyQzJtUmFzS2NXZ05ZaWdwdGFQSmlYa1pxYmVBV1VhT3J5cFZ0bjd6d0FkSw?oc=5",
+        "publisher_url": "https://reel360.com",
+        "feed": "US agency account wins"
+      },
+      "contacts": [],
+      "origin": "automated",
+      "review_status": "Headline collected — requires review",
+      "target_match": false,
+      "talent_signal": false,
+      "target_note": "No agency hitlist match confirmed",
+      "contact_note": "Contacts are not inferred from news headlines. Verify names, titles and public profiles separately before outreach."
+    },
+    {
+      "type": "Industry news",
+      "priority": "Low",
       "sector": "Talent & representation",
       "signal_score": 16,
       "signal_reasons": [
@@ -2472,7 +2510,7 @@
         "label": "Creative Review",
         "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUV9RTEwzaC1ybUp5bmFMQi1PckE3U0ZlUkw1aTNoVEV2MUZjQjRZcFFOazk4X2I2MjByTlFqeWFNZzNRelQzSXgyUTRLZFFpNVdvQlNpUkhMUklMczRtYnNOZmMtUEh6TzczSUg5Mk1XVG5wd0loRmpOVVVramJTckN1eFFPbXprR1dnbTFCLW5TMUZfeTlCVjd6VkdMbk1xR3dpenVYdUZvNHc?oc=5",
         "publisher_url": "https://www.creativereview.co.uk",
-        "feed": "Hitlist watch 7/8"
+        "feed": "Hitlist watch 1/8"
       },
       "contacts": [],
       "origin": "automated",
@@ -2771,7 +2809,7 @@
         "label": "LBB - Little Black Book",
         "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZkU3bl9JYU1ydVFtNE1lenRfaUlMalY4U2FYanIxOVg3T3FodjdVQUdzNzY2aGpGN05INUh1bDhQOFVDWlR5cVNBcWNtY2FTUkItUFFMb084RWJfODZzeDZlN1ZxVFlZSzZ3YjQzc0c4cFdIY1M4V1hMQXQ3eW1KNnQ2OXFiYUpFTjU2SXM4YzlIZWlS?oc=5",
         "publisher_url": "https://lbbonline.com",
-        "feed": "Hitlist watch 3/8"
+        "feed": "Hitlist watch 8/8"
       },
       "contacts": [],
       "origin": "automated",
