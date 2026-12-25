@@ -1,11 +1,11 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-24T23:04:09Z",
-  "last_successful_fetch": "2026-12-24T23:04:09Z",
+  "generated_at": "2026-12-25T03:12:38Z",
+  "last_successful_fetch": "2026-12-25T03:12:38Z",
   "status": "healthy",
   "sources_ok": 20,
   "sources_total": 20,
-  "new_items_this_run": 152,
+  "new_items_this_run": 136,
   "sources": [
     {
       "name": "UK agency account wins",
@@ -70,22 +70,22 @@
     {
       "name": "Hitlist watch 1/8",
       "state": "ok",
-      "items": 14
+      "items": 16
     },
     {
       "name": "Hitlist watch 2/8",
       "state": "ok",
-      "items": 19
+      "items": 29
     },
     {
       "name": "Hitlist watch 3/8",
       "state": "ok",
-      "items": 12
+      "items": 9
     },
     {
       "name": "Hitlist watch 4/8",
       "state": "ok",
-      "items": 15
+      "items": 42
     },
     {
       "name": "Hitlist watch 5/8",
@@ -95,17 +95,17 @@
     {
       "name": "Hitlist watch 6/8",
       "state": "ok",
-      "items": 46
+      "items": 14
     },
     {
       "name": "Hitlist watch 7/8",
       "state": "ok",
-      "items": 30
+      "items": 12
     },
     {
       "name": "Hitlist watch 8/8",
       "state": "ok",
-      "items": 20
+      "items": 17
     }
   ],
   "items": [
@@ -214,44 +214,6 @@
         "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQako4MVAzdE05cEJBeWtlcldEdHJ1OW9pX19fZUc1c1RzVFZGODJ6WkhvTUgxUkM3TTlYY3UyX1VHT3p0VktaSVBoeEYtaUxGTjJjbmJUMDRoTGpObXNIZnhmMjBvdHVSWXQzdXNoSjlrckJWaFJYQjVKck5CSVlvdkw1Vy1JckZvajdRLWN1RTJQdw?oc=5",
         "publisher_url": "https://lbbonline.com",
         "feed": "Hitlist watch 4/8"
-      },
-      "contacts": [],
-      "origin": "automated",
-      "review_status": "Headline collected — requires review",
-      "target_match": true,
-      "talent_signal": false,
-      "target_note": "Hitlist name match; verify this is the intended agency before outreach.",
-      "contact_note": "Contacts are not inferred from news headlines. Verify names, titles and public profiles separately before outreach."
-    },
-    {
-      "type": "Account win",
-      "priority": "High",
-      "sector": "Creative & production",
-      "signal_score": 85,
-      "signal_reasons": [
-        "A named hitlist agency appears alongside a client-account appointment or win. This is an early relationship-opening signal, not an awarded production brief.",
-        "Agency name matches the private target list; identity still needs verification."
-      ],
-      "priority_reason": "A named hitlist agency appears alongside a client-account appointment or win. This is an early relationship-opening signal, not an awarded production brief.",
-      "next_action": "Verify the agency and client appointment, identify the account lead or head of production, then ask about upcoming campaign planning and external suppliers.",
-      "angle": "A new client relationship can lead to future production. Confirm whether work is in planning and whether production suppliers are already selected.",
-      "ask": "I saw the recent client appointment and was curious how you approach external film and social production as that relationship develops?",
-      "region": "To verify",
-      "region_evidence": "Search-market context only",
-      "search_market": "UK/EMEA/US",
-      "caution": "Headline-level lead. Confirm agency/client identity and original source before reaching out. Neither an open production brief nor budget is confirmed by a news headline alone.",
-      "id": "rss-2224a37d96a4d5a4",
-      "date": "2026-12-03",
-      "title": "Stannah Appoints VCCP as Global Agency of Record Ahead of 160th Anniversary — LBB",
-      "summary": "Source-linked headline from LBB - Little Black Book. Check the report to confirm full details, campaign credits and territory.",
-      "agency": "VCCP",
-      "brand": "Brand to confirm",
-      "production": "Not established by headline",
-      "source": {
-        "label": "LBB - Little Black Book",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMkhqTjlKUmVjXzY1dUtqd0lidERSMmtOQUxrV3ExUzlTeUk3c0kwcTJpNzJQYmdYdHNaU0FCV0hMUGVidzVOU0ptT09IRG9ITk1FTkJjNTh0Q0NVR0JaTG1pYjRrdHFsR2FleVl0dEFFMm1iNHdvRDRHR2tSVDBRQXBFMTF2VGZvbWhEc2RUVEl4OFhlbGtKU3FpUHlRQWFSRUdKUw?oc=5",
-        "publisher_url": "https://lbbonline.com",
-        "feed": "Hitlist watch 6/8"
       },
       "contacts": [],
       "origin": "automated",
@@ -1155,43 +1117,6 @@
       "contact_note": "Contacts are not inferred from news headlines. Verify names, titles and public profiles separately before outreach."
     },
     {
-      "type": "Campaign",
-      "priority": "Low",
-      "sector": "Creative & production",
-      "signal_score": 32,
-      "signal_reasons": [
-        "A published campaign is a conversation starter, not evidence of an upcoming production brief."
-      ],
-      "priority_reason": "A published campaign is a conversation starter, not evidence of an upcoming production brief.",
-      "next_action": "Confirm creative and production credits, then ask about follow-on assets, adaptations, or upcoming work rather than the already-delivered campaign.",
-      "angle": "The campaign may already be finished. Explore next phases or related film/social work without implying an open brief.",
-      "ask": "I noticed the campaign. Do you usually handle follow-on film and social assets internally or work with additional production partners?",
-      "region": "To verify",
-      "region_evidence": "Search-market context only",
-      "search_market": "UK",
-      "caution": "Headline-level lead. Confirm agency/client identity and original source before reaching out. Neither an open production brief nor budget is confirmed by a news headline alone.",
-      "id": "rss-b4b295ecbd3b94d2",
-      "date": "2026-12-03",
-      "title": "Be careful. Some agencies are charging traditional TV commercial prices for AI ads",
-      "summary": "Source-linked headline from The Drum. Check the report to confirm full details, campaign credits and territory.",
-      "agency": "Agency to confirm",
-      "brand": "Brand to confirm",
-      "production": "Not established by headline",
-      "source": {
-        "label": "The Drum",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQY2t2TjBEZHZXbGNpbFplSWxCVjRhN3Zja01vdDUyNXVkc3hkM0hJRE1nUG41RHktR25COF9yT3l3a0k1Y1FrQ3I5aXdrUlJQYWV2MEJ3empnbFFmV0hhcnhHQks2cUkwcnhpUWZCbzJ4Rlc1TVZadjdpNzRtNGcxSlZUTE9lbkc0NkZBZ3RJUzFGUVA0eF9Vc3piMjYtZVhCUEE?oc=5",
-        "publisher_url": "https://www.thedrum.com",
-        "feed": "UK creative campaigns"
-      },
-      "contacts": [],
-      "origin": "automated",
-      "review_status": "Headline collected — requires review",
-      "target_match": false,
-      "talent_signal": false,
-      "target_note": "No agency hitlist match confirmed",
-      "contact_note": "Contacts are not inferred from news headlines. Verify names, titles and public profiles separately before outreach."
-    },
-    {
       "type": "Industry move",
       "priority": "Low",
       "sector": "Creative & production",
@@ -1802,82 +1727,6 @@
       "contact_note": "Contacts are not inferred from news headlines. Verify names, titles and public profiles separately before outreach."
     },
     {
-      "type": "Industry move",
-      "priority": "Low",
-      "sector": "Creative & production",
-      "signal_score": 22,
-      "signal_reasons": [
-        "Personnel change or industry appointment; useful for relationship-building, not evidence of available production work.",
-        "Agency name matches the private target list; identity still needs verification."
-      ],
-      "priority_reason": "Personnel change or industry appointment; useful for relationship-building, not evidence of available production work.",
-      "next_action": "Consider a friendly congratulations; learn their remit and production decision process before asking about opportunities.",
-      "angle": "A new contact or remit can justify a light-touch introduction but does not imply a production need.",
-      "ask": "Congratulations on the news. How does your team typically work with outside production partners?",
-      "region": "To verify",
-      "region_evidence": "Search-market context only",
-      "search_market": "UK",
-      "caution": "Headline-level lead. Confirm agency/client identity and original source before reaching out. Neither an open production brief nor budget is confirmed by a news headline alone.",
-      "id": "rss-06f9149c43610c4a",
-      "date": "2026-12-03",
-      "title": "Movers & Shakers: Mother, WPP Production, Radiocentre, Telegraph, Forsman & Bodenfors and more",
-      "summary": "Source-linked headline from Campaign UK. Check the report to confirm full details, campaign credits and territory.",
-      "agency": "MOTHER",
-      "brand": "Brand to confirm",
-      "production": "Not established by headline",
-      "source": {
-        "label": "Campaign UK",
-        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQYTg0X0JWU1Yzb1d2cmpfMkE0RU1HaXdpTGZqcjFrUk42T3VxQnNicl9XREZZUkdCY1c2cXZnWjY4dXc5MkhaRUNqbkFiOE1rR1FXUEprQ01QXzhoLXhnSDRNaS1aNmJkbllBN0QzcU1kNThmODFXQ3Fkbk5UYlRsVXAyUWQwT3JRSV84bzcwczRTM2tzSlRlSHpxbTlJLUxWSWpKNURmLWl1aXprbURVaVljeTFaMWUwVF9OMWJDOG9SMzctTTE3RnVpdGYxZnE0UFlWRDhjOE9OVHd2YUJRSENsbUxFQQ?oc=5",
-        "publisher_url": "https://www.campaignlive.co.uk",
-        "feed": "UK creative campaigns"
-      },
-      "contacts": [],
-      "origin": "automated",
-      "review_status": "Headline collected — requires review",
-      "target_match": true,
-      "talent_signal": false,
-      "target_note": "Hitlist name match; verify this is the intended agency before outreach.",
-      "contact_note": "Contacts are not inferred from news headlines. Verify names, titles and public profiles separately before outreach."
-    },
-    {
-      "type": "Industry move",
-      "priority": "Low",
-      "sector": "Creative & production",
-      "signal_score": 22,
-      "signal_reasons": [
-        "Personnel change or industry appointment; useful for relationship-building, not evidence of available production work.",
-        "Agency name matches the private target list; identity still needs verification."
-      ],
-      "priority_reason": "Personnel change or industry appointment; useful for relationship-building, not evidence of available production work.",
-      "next_action": "Consider a friendly congratulations; learn their remit and production decision process before asking about opportunities.",
-      "angle": "A new contact or remit can justify a light-touch introduction but does not imply a production need.",
-      "ask": "Congratulations on the news. How does your team typically work with outside production partners?",
-      "region": "To verify",
-      "region_evidence": "Search-market context only",
-      "search_market": "UK",
-      "caution": "Headline-level lead. Confirm agency/client identity and original source before reaching out. Neither an open production brief nor budget is confirmed by a news headline alone.",
-      "id": "rss-42f7a10d1ed636f2",
-      "date": "2026-12-03",
-      "title": "Stannah appoints VCCP to global creative account",
-      "summary": "Source-linked headline from Campaign UK. Check the report to confirm full details, campaign credits and territory.",
-      "agency": "VCCP",
-      "brand": "Brand to confirm",
-      "production": "Not established by headline",
-      "source": {
-        "label": "Campaign UK",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZTFoY29iRHhyZ0pzLXVQN2tUc2ZORHpfaGVVQm1FVFJOOEJFQmNCanZ6MGpFMm5JNFVVdUx2anlLU0JzQWlBZlVyaFV2WG96b2VLa1V3MWJTRzhZY1hFN3JrS1BzUmt3TWVjenpiWjQ4emJHWjVpOHh2NjNLRjZiVzVSOFhaMmtZTDctWGwxaE9COWdKZzlaUG1NUl91SkZyVlN1ZEFmZWhLZ0xfTDQxZktEbTU?oc=5",
-        "publisher_url": "https://www.campaignlive.co.uk",
-        "feed": "UK creative campaigns"
-      },
-      "contacts": [],
-      "origin": "automated",
-      "review_status": "Headline collected — requires review",
-      "target_match": true,
-      "talent_signal": false,
-      "target_note": "Hitlist name match; verify this is the intended agency before outreach.",
-      "contact_note": "Contacts are not inferred from news headlines. Verify names, titles and public profiles separately before outreach."
-    },
-    {
       "type": "Industry news",
       "priority": "Low",
       "sector": "Creative & production",
@@ -2394,7 +2243,7 @@
         "label": "LBB - Little Black Book",
         "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVnBaaHNYaGxQczU5ZEE3T2d6MTg2QUJXUXlELVl1c1ZUZnJfbkJIdmU1NUJOS2UydkVHNlhZdnBGR0NmTVNuYWVMb2FRWWJlbjdORTN2NU1QY1VsYzMzaVBfQ3VQSzladmpIWGc3Zkp4Mkp1Q2RoS0pNLVhXdmxrSDcwSlE2YmZsYmFaV2VkU01kV0Nu?oc=5",
         "publisher_url": "https://lbbonline.com",
-        "feed": "Hitlist watch 1/8"
+        "feed": "Hitlist watch 3/8"
       },
       "contacts": [],
       "origin": "automated",
