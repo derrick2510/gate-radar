@@ -1,11 +1,11 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-25T10:47:43Z",
-  "last_successful_fetch": "2026-12-25T10:47:43Z",
+  "generated_at": "2026-12-25T17:50:12Z",
+  "last_successful_fetch": "2026-12-25T17:50:12Z",
   "status": "healthy",
   "sources_ok": 20,
   "sources_total": 20,
-  "new_items_this_run": 143,
+  "new_items_this_run": 168,
   "sources": [
     {
       "name": "UK agency account wins",
@@ -15,7 +15,7 @@
     {
       "name": "EMEA agency account wins",
       "state": "ok",
-      "items": 2
+      "items": 1
     },
     {
       "name": "US agency account wins",
@@ -70,42 +70,42 @@
     {
       "name": "Hitlist watch 1/8",
       "state": "ok",
-      "items": 26
+      "items": 29
     },
     {
       "name": "Hitlist watch 2/8",
       "state": "ok",
-      "items": 15
+      "items": 20
     },
     {
       "name": "Hitlist watch 3/8",
       "state": "ok",
-      "items": 16
+      "items": 25
     },
     {
       "name": "Hitlist watch 4/8",
       "state": "ok",
-      "items": 32
+      "items": 17
     },
     {
       "name": "Hitlist watch 5/8",
       "state": "ok",
-      "items": 15
+      "items": 32
     },
     {
       "name": "Hitlist watch 6/8",
       "state": "ok",
-      "items": 18
+      "items": 9
     },
     {
       "name": "Hitlist watch 7/8",
       "state": "ok",
-      "items": 12
+      "items": 42
     },
     {
       "name": "Hitlist watch 8/8",
       "state": "ok",
-      "items": 15
+      "items": 0
     }
   ],
   "items": [
@@ -1208,7 +1208,7 @@
       "ask": "Congratulations on the news. How does your team typically work with outside production partners?",
       "region": "UK",
       "region_evidence": "Headline evidence",
-      "search_market": "UK",
+      "search_market": "UK/EMEA/US",
       "caution": "Headline-level lead. Confirm agency/client identity and original source before reaching out. Neither an open production brief nor budget is confirmed by a news headline alone.",
       "id": "rss-0564a1d327750e48",
       "date": "2026-12-18",
@@ -1221,7 +1221,7 @@
         "label": "Campaign UK",
         "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPbVFjaXp2bTFoa2dBU2lZVHRaX3BmbkZPVldEN1FuOGFraHFrTGlEaGlYY3lTWnVhR1dkVm85bkJpaDluc0xSN2V0T0xrYXBQM29wRE10M0d4OExnU0Ric2ktS3p6N0RkSjlRbkx3eHhBcjNYWFdWRTR5Tk9ZRHN3QnZPTmxLWjlqRjJ3UVlleXdVVjI4QmxROGVJeWs5N2d0NmZSMXBldlB1TF8wSklXLWh2eWRzb1ZfdThZcFhVdG5zTEkyQ0c1RklxemtFQzkwaTRqNzVvSi1Zeld6a3RSeDhGRQ?oc=5",
         "publisher_url": "https://www.campaignlive.co.uk",
-        "feed": "UK agency account wins"
+        "feed": "Hitlist watch 3/8"
       },
       "contacts": [],
       "origin": "automated",
@@ -1840,44 +1840,6 @@
     {
       "type": "Industry news",
       "priority": "Low",
-      "sector": "Talent & representation",
-      "signal_score": 16,
-      "signal_reasons": [
-        "General creative-industry context. There is no concrete commissioning or account-win signal in the headline.",
-        "Talent/representation angle; identify a partnerships or content owner."
-      ],
-      "priority_reason": "General creative-industry context. There is no concrete commissioning or account-win signal in the headline.",
-      "next_action": "Monitor the account or research further; no immediate cold outreach recommended from this story alone.",
-      "angle": "Useful context to research, not enough to justify a production-specific approach by itself.",
-      "ask": "How does your team typically plan film and content production?",
-      "region": "To verify",
-      "region_evidence": "Search-market context only",
-      "search_market": "EMEA",
-      "caution": "Headline-level lead. Confirm agency/client identity and original source before reaching out. Neither an open production brief nor budget is confirmed by a news headline alone.",
-      "id": "rss-bf702abb0ae28b0a",
-      "date": "2026-12-18",
-      "title": "Tom Silvagni’s loyal partner signs with major global talent agency",
-      "summary": "Source-linked headline from Herald Sun. Check the report to confirm full details, campaign credits and territory.",
-      "agency": "Agency to confirm",
-      "brand": "Brand to confirm",
-      "production": "Not established by headline",
-      "source": {
-        "label": "Herald Sun",
-        "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNZlRGRkVDd3pKbm44QjlFanMyNHBJVlFfalR3Q01vbUJxdFNNcUgwV2RJOElUQnktWTBjQkhuTWM2UFFISy15cFVJak12aWs0QVAzZFozQ0dKYmx0VnZRWk8yU2FIQUxJSjdKZHQ5MlFvZm5vZEJTc2lFRnM5OVM5bnExSzZnQ3V4ZzlLbmdUSUd0RHhoMlg5V1QzTkgxcGU0NE1fQWNTU1N3ZEplTDRiQnI2MmotcVU2bHU3YXpoSkMzS2ZER3JkNzlPY3pfeDlZb05uUVJpQjI5S3JGRFBINl9LejVDVW1Ka0dDQ0VLU1hZWU5LRzVEb01GSGl4a25SLXRRcFpWRzJOTExWUXc?oc=5",
-        "publisher_url": "https://www.heraldsun.com.au",
-        "feed": "EMEA talent agencies"
-      },
-      "contacts": [],
-      "origin": "automated",
-      "review_status": "Headline collected — requires review",
-      "target_match": false,
-      "talent_signal": true,
-      "target_note": "Talent agency signal; qualify roster, sector and relevance.",
-      "contact_note": "Contacts are not inferred from news headlines. Verify names, titles and public profiles separately before outreach."
-    },
-    {
-      "type": "Industry news",
-      "priority": "Low",
       "sector": "Creative & production",
       "signal_score": 16,
       "signal_reasons": [
@@ -1978,6 +1940,44 @@
         "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMUZjLVFfZ0ZXX1lhaDdlSlcxSHQ3a01UdGVoVDhWQ0YycHlUOHV0cXZsZDdpYlVSYlYybE82V0t4bmVuS2hjMGlpM2JtRW9pNW9IQlBGTXJNcGhQb3Iwdl9zWkpXMWNHRGVtWHBsaHFvTUY1cjhNazU2ekNUcVZuTFA2aDhJUQ?oc=5",
         "publisher_url": "https://www.newagebd.net",
         "feed": "US talent agencies"
+      },
+      "contacts": [],
+      "origin": "automated",
+      "review_status": "Headline collected — requires review",
+      "target_match": false,
+      "talent_signal": true,
+      "target_note": "Talent agency signal; qualify roster, sector and relevance.",
+      "contact_note": "Contacts are not inferred from news headlines. Verify names, titles and public profiles separately before outreach."
+    },
+    {
+      "type": "Industry news",
+      "priority": "Low",
+      "sector": "Talent & representation",
+      "signal_score": 16,
+      "signal_reasons": [
+        "General creative-industry context. There is no concrete commissioning or account-win signal in the headline.",
+        "Talent/representation angle; identify a partnerships or content owner."
+      ],
+      "priority_reason": "General creative-industry context. There is no concrete commissioning or account-win signal in the headline.",
+      "next_action": "Monitor the account or research further; no immediate cold outreach recommended from this story alone.",
+      "angle": "Useful context to research, not enough to justify a production-specific approach by itself.",
+      "ask": "How does your team typically plan film and content production?",
+      "region": "To verify",
+      "region_evidence": "Search-market context only",
+      "search_market": "EMEA",
+      "caution": "Headline-level lead. Confirm agency/client identity and original source before reaching out. Neither an open production brief nor budget is confirmed by a news headline alone.",
+      "id": "rss-bf702abb0ae28b0a",
+      "date": "2026-12-17",
+      "title": "Tom Silvagni’s loyal partner signs with major global talent agency",
+      "summary": "Source-linked headline from Herald Sun. Check the report to confirm full details, campaign credits and territory.",
+      "agency": "Agency to confirm",
+      "brand": "Brand to confirm",
+      "production": "Not established by headline",
+      "source": {
+        "label": "Herald Sun",
+        "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNZlRGRkVDd3pKbm44QjlFanMyNHBJVlFfalR3Q01vbUJxdFNNcUgwV2RJOElUQnktWTBjQkhuTWM2UFFISy15cFVJak12aWs0QVAzZFozQ0dKYmx0VnZRWk8yU2FIQUxJSjdKZHQ5MlFvZm5vZEJTc2lFRnM5OVM5bnExSzZnQ3V4ZzlLbmdUSUd0RHhoMlg5V1QzTkgxcGU0NE1fQWNTU1N3ZEplTDRiQnI2MmotcVU2bHU3YXpoSkMzS2ZER3JkNzlPY3pfeDlZb05uUVJpQjI5S3JGRFBINl9LejVDVW1Ka0dDQ0VLU1hZWU5LRzVEb01GSGl4a25SLXRRcFpWRzJOTExWUXc?oc=5",
+        "publisher_url": "https://www.heraldsun.com.au",
+        "feed": "EMEA talent agencies"
       },
       "contacts": [],
       "origin": "automated",
@@ -2243,7 +2243,7 @@
         "label": "LBB - Little Black Book",
         "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVnBaaHNYaGxQczU5ZEE3T2d6MTg2QUJXUXlELVl1c1ZUZnJfbkJIdmU1NUJOS2UydkVHNlhZdnBGR0NmTVNuYWVMb2FRWWJlbjdORTN2NU1QY1VsYzMzaVBfQ3VQSzladmpIWGc3Zkp4Mkp1Q2RoS0pNLVhXdmxrSDcwSlE2YmZsYmFaV2VkU01kV0Nu?oc=5",
         "publisher_url": "https://lbbonline.com",
-        "feed": "Hitlist watch 3/8"
+        "feed": "Hitlist watch 6/8"
       },
       "contacts": [],
       "origin": "automated",
