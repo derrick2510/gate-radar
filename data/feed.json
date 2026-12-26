@@ -1,11 +1,11 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-26T03:07:27Z",
-  "last_successful_fetch": "2026-12-26T03:07:27Z",
-  "status": "healthy",
-  "sources_ok": 20,
+  "generated_at": "2026-12-26T10:16:52Z",
+  "last_successful_fetch": "2026-12-26T10:16:52Z",
+  "status": "partial",
+  "sources_ok": 18,
   "sources_total": 20,
-  "new_items_this_run": 132,
+  "new_items_this_run": 136,
   "sources": [
     {
       "name": "UK agency account wins",
@@ -70,42 +70,44 @@
     {
       "name": "Hitlist watch 1/8",
       "state": "ok",
-      "items": 13
+      "items": 1
     },
     {
       "name": "Hitlist watch 2/8",
       "state": "ok",
-      "items": 3
+      "items": 50
     },
     {
       "name": "Hitlist watch 3/8",
       "state": "ok",
-      "items": 25
+      "items": 30
     },
     {
       "name": "Hitlist watch 4/8",
       "state": "ok",
-      "items": 15
+      "items": 20
     },
     {
       "name": "Hitlist watch 5/8",
-      "state": "ok",
-      "items": 15
+      "state": "error",
+      "items": 0,
+      "reason": "HTTP Error 429: Too Many Requests"
     },
     {
       "name": "Hitlist watch 6/8",
-      "state": "ok",
-      "items": 32
+      "state": "error",
+      "items": 0,
+      "reason": "HTTP Error 429: Too Many Requests"
     },
     {
       "name": "Hitlist watch 7/8",
       "state": "ok",
-      "items": 15
+      "items": 30
     },
     {
       "name": "Hitlist watch 8/8",
       "state": "ok",
-      "items": 18
+      "items": 9
     }
   ],
   "items": [
@@ -2022,7 +2024,7 @@
         "label": "LBB - Little Black Book",
         "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVnBaaHNYaGxQczU5ZEE3T2d6MTg2QUJXUXlELVl1c1ZUZnJfbkJIdmU1NUJOS2UydkVHNlhZdnBGR0NmTVNuYWVMb2FRWWJlbjdORTN2NU1QY1VsYzMzaVBfQ3VQSzladmpIWGc3Zkp4Mkp1Q2RoS0pNLVhXdmxrSDcwSlE2YmZsYmFaV2VkU01kV0Nu?oc=5",
         "publisher_url": "https://lbbonline.com",
-        "feed": "Hitlist watch 4/8"
+        "feed": "Hitlist watch 8/8"
       },
       "contacts": [],
       "origin": "automated",
