@@ -1,11 +1,11 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-27T20:45:28Z",
-  "last_successful_fetch": "2026-12-27T20:45:28Z",
+  "generated_at": "2026-12-28T01:20:16Z",
+  "last_successful_fetch": "2026-12-28T01:20:16Z",
   "status": "healthy",
   "sources_ok": 20,
   "sources_total": 20,
-  "new_items_this_run": 154,
+  "new_items_this_run": 131,
   "sources": [
     {
       "name": "UK agency account wins",
@@ -70,42 +70,42 @@
     {
       "name": "Hitlist watch 1/8",
       "state": "ok",
-      "items": 16
+      "items": 14
     },
     {
       "name": "Hitlist watch 2/8",
       "state": "ok",
-      "items": 17
+      "items": 4
     },
     {
       "name": "Hitlist watch 3/8",
       "state": "ok",
-      "items": 12
+      "items": 27
     },
     {
       "name": "Hitlist watch 4/8",
       "state": "ok",
-      "items": 15
+      "items": 14
     },
     {
       "name": "Hitlist watch 5/8",
       "state": "ok",
-      "items": 1
+      "items": 15
     },
     {
       "name": "Hitlist watch 6/8",
       "state": "ok",
-      "items": 49
+      "items": 29
     },
     {
       "name": "Hitlist watch 7/8",
       "state": "ok",
-      "items": 30
+      "items": 16
     },
     {
       "name": "Hitlist watch 8/8",
       "state": "ok",
-      "items": 19
+      "items": 17
     }
   ],
   "items": [
@@ -1469,43 +1469,6 @@
       "contact_note": "Contacts are not inferred from news headlines. Verify names, titles and public profiles separately before outreach."
     },
     {
-      "type": "Industry move",
-      "priority": "Low",
-      "sector": "Creative & production",
-      "signal_score": 22,
-      "signal_reasons": [
-        "Personnel change or industry appointment; useful for relationship-building, not evidence of available production work."
-      ],
-      "priority_reason": "Personnel change or industry appointment; useful for relationship-building, not evidence of available production work.",
-      "next_action": "Consider a friendly congratulations; learn their remit and production decision process before asking about opportunities.",
-      "angle": "A new contact or remit can justify a light-touch introduction but does not imply a production need.",
-      "ask": "Congratulations on the news. How does your team typically work with outside production partners?",
-      "region": "To verify",
-      "region_evidence": "Search-market context only",
-      "search_market": "EMEA",
-      "caution": "Headline-level lead. Confirm agency/client identity and original source before reaching out. Neither an open production brief nor budget is confirmed by a news headline alone.",
-      "id": "rss-b9fe4e088454876d",
-      "date": "2026-12-06",
-      "title": "BMW moves global creative account to McCann",
-      "summary": "Source-linked headline from MarkHub24. Check the report to confirm full details, campaign credits and territory.",
-      "agency": "Agency to confirm",
-      "brand": "Brand to confirm",
-      "production": "Not established by headline",
-      "source": {
-        "label": "MarkHub24",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBvXzdZRVl6ZVFVS19KcmVta1FKQ2dLVHQ1ZkxZY213cEpfYTc1czNoZ0RCQzBjMFZIclVUWDBSTkw0YUMyUXBBTDhDNks3dkQ2Q080WGdTNHEyR05nV2lqYnRDWUZSZ0pnU2pPMTQwOEp3UGNpdUJSX1B3RkNpUmM?oc=5",
-        "publisher_url": "https://www.markhub24.com",
-        "feed": "EMEA agency account wins"
-      },
-      "contacts": [],
-      "origin": "automated",
-      "review_status": "Headline collected — requires review",
-      "target_match": false,
-      "talent_signal": false,
-      "target_note": "No agency hitlist match confirmed",
-      "contact_note": "Contacts are not inferred from news headlines. Verify names, titles and public profiles separately before outreach."
-    },
-    {
       "type": "Industry news",
       "priority": "Low",
       "sector": "Creative & production",
@@ -1871,7 +1834,7 @@
         "label": "LBB - Little Black Book",
         "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5SYnRaNjM4LUlWWnotOUxoQUpDNWF5Y285Z04wNXRESFBoWDJGdDN3NUU5NFoyMVVKRno3QjhDa0k2Q19tdjNpZFhTbTg4RVhGd1dNUjJBalY4dWlvX1JUVXgyVTg?oc=5",
         "publisher_url": "https://lbbonline.com",
-        "feed": "Hitlist watch 7/8"
+        "feed": "Hitlist watch 5/8"
       },
       "contacts": [],
       "origin": "automated",
@@ -2060,7 +2023,7 @@
         "label": "Creative Review",
         "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUV9RTEwzaC1ybUp5bmFMQi1PckE3U0ZlUkw1aTNoVEV2MUZjQjRZcFFOazk4X2I2MjByTlFqeWFNZzNRelQzSXgyUTRLZFFpNVdvQlNpUkhMUklMczRtYnNOZmMtUEh6TzczSUg5Mk1XVG5wd0loRmpOVVVramJTckN1eFFPbXprR1dnbTFCLW5TMUZfeTlCVjd6VkdMbk1xR3dpenVYdUZvNHc?oc=5",
         "publisher_url": "https://www.creativereview.co.uk",
-        "feed": "Hitlist watch 8/8"
+        "feed": "Hitlist watch 6/8"
       },
       "contacts": [],
       "origin": "automated",
