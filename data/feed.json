@@ -1,11 +1,11 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-29T12:46:21Z",
-  "last_successful_fetch": "2026-12-29T12:46:21Z",
+  "generated_at": "2026-12-29T20:51:07Z",
+  "last_successful_fetch": "2026-12-29T20:51:07Z",
   "status": "partial",
-  "sources_ok": 19,
+  "sources_ok": 18,
   "sources_total": 20,
-  "new_items_this_run": 124,
+  "new_items_this_run": 126,
   "sources": [
     {
       "name": "UK agency account wins",
@@ -39,8 +39,9 @@
     },
     {
       "name": "UK talent agencies",
-      "state": "ok",
-      "items": 0
+      "state": "error",
+      "items": 0,
+      "reason": "HTTP Error 429: Too Many Requests"
     },
     {
       "name": "EMEA talent agencies",
@@ -70,23 +71,23 @@
     {
       "name": "Hitlist watch 1/8",
       "state": "ok",
-      "items": 14
+      "items": 17
     },
     {
       "name": "Hitlist watch 2/8",
+      "state": "ok",
+      "items": 15
+    },
+    {
+      "name": "Hitlist watch 3/8",
       "state": "error",
       "items": 0,
       "reason": "HTTP Error 429: Too Many Requests"
     },
     {
-      "name": "Hitlist watch 3/8",
-      "state": "ok",
-      "items": 16
-    },
-    {
       "name": "Hitlist watch 4/8",
       "state": "ok",
-      "items": 18
+      "items": 27
     },
     {
       "name": "Hitlist watch 5/8",
@@ -96,17 +97,17 @@
     {
       "name": "Hitlist watch 6/8",
       "state": "ok",
-      "items": 17
+      "items": 13
     },
     {
       "name": "Hitlist watch 7/8",
       "state": "ok",
-      "items": 1
+      "items": 30
     },
     {
       "name": "Hitlist watch 8/8",
       "state": "ok",
-      "items": 47
+      "items": 16
     }
   ],
   "items": [
@@ -1836,7 +1837,7 @@
         "label": "LBB - Little Black Book",
         "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5SYnRaNjM4LUlWWnotOUxoQUpDNWF5Y285Z04wNXRESFBoWDJGdDN3NUU5NFoyMVVKRno3QjhDa0k2Q19tdjNpZFhTbTg4RVhGd1dNUjJBalY4dWlvX1JUVXgyVTg?oc=5",
         "publisher_url": "https://lbbonline.com",
-        "feed": "Hitlist watch 1/8"
+        "feed": "Hitlist watch 6/8"
       },
       "contacts": [],
       "origin": "automated",
@@ -2025,7 +2026,7 @@
         "label": "Creative Review",
         "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUV9RTEwzaC1ybUp5bmFMQi1PckE3U0ZlUkw1aTNoVEV2MUZjQjRZcFFOazk4X2I2MjByTlFqeWFNZzNRelQzSXgyUTRLZFFpNVdvQlNpUkhMUklMczRtYnNOZmMtUEh6TzczSUg5Mk1XVG5wd0loRmpOVVVramJTckN1eFFPbXprR1dnbTFCLW5TMUZfeTlCVjd6VkdMbk1xR3dpenVYdUZvNHc?oc=5",
         "publisher_url": "https://www.creativereview.co.uk",
-        "feed": "Hitlist watch 5/8"
+        "feed": "Hitlist watch 7/8"
       },
       "contacts": [],
       "origin": "automated",
