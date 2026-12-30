@@ -1,11 +1,11 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-30T09:31:29Z",
-  "last_successful_fetch": "2026-12-30T09:31:29Z",
+  "generated_at": "2026-12-30T22:20:04Z",
+  "last_successful_fetch": "2026-12-30T22:20:04Z",
   "status": "partial",
-  "sources_ok": 16,
+  "sources_ok": 19,
   "sources_total": 20,
-  "new_items_this_run": 127,
+  "new_items_this_run": 122,
   "sources": [
     {
       "name": "UK agency account wins",
@@ -14,9 +14,8 @@
     },
     {
       "name": "EMEA agency account wins",
-      "state": "error",
-      "items": 0,
-      "reason": "HTTP Error 429: Too Many Requests"
+      "state": "ok",
+      "items": 0
     },
     {
       "name": "US agency account wins",
@@ -31,7 +30,7 @@
     {
       "name": "EMEA creative campaigns",
       "state": "ok",
-      "items": 0
+      "items": 1
     },
     {
       "name": "US creative campaigns",
@@ -65,51 +64,49 @@
     },
     {
       "name": "US production procurement",
-      "state": "error",
-      "items": 0,
-      "reason": "HTTP Error 429: Too Many Requests"
+      "state": "ok",
+      "items": 0
     },
     {
       "name": "Hitlist watch 1/8",
-      "state": "error",
-      "items": 0,
-      "reason": "HTTP Error 429: Too Many Requests"
+      "state": "ok",
+      "items": 14
     },
     {
       "name": "Hitlist watch 2/8",
       "state": "ok",
-      "items": 29
+      "items": 4
     },
     {
       "name": "Hitlist watch 3/8",
       "state": "ok",
-      "items": 20
+      "items": 26
     },
     {
       "name": "Hitlist watch 4/8",
       "state": "ok",
-      "items": 25
+      "items": 14
     },
     {
       "name": "Hitlist watch 5/8",
       "state": "ok",
-      "items": 17
+      "items": 15
     },
     {
       "name": "Hitlist watch 6/8",
       "state": "ok",
-      "items": 28
+      "items": 32
     },
     {
       "name": "Hitlist watch 7/8",
-      "state": "ok",
-      "items": 12
-    },
-    {
-      "name": "Hitlist watch 8/8",
       "state": "error",
       "items": 0,
       "reason": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "name": "Hitlist watch 8/8",
+      "state": "ok",
+      "items": 19
     }
   ],
   "items": [
@@ -527,6 +524,43 @@
       "target_match": true,
       "talent_signal": false,
       "target_note": "Hitlist name match; verify this is the intended agency before outreach.",
+      "contact_note": "Contacts are not inferred from news headlines. Verify names, titles and public profiles separately before outreach."
+    },
+    {
+      "type": "Campaign",
+      "priority": "Low",
+      "sector": "Creative & production",
+      "signal_score": 32,
+      "signal_reasons": [
+        "A published campaign is a conversation starter, not evidence of an upcoming production brief."
+      ],
+      "priority_reason": "A published campaign is a conversation starter, not evidence of an upcoming production brief.",
+      "next_action": "Confirm creative and production credits, then ask about follow-on assets, adaptations, or upcoming work rather than the already-delivered campaign.",
+      "angle": "The campaign may already be finished. Explore next phases or related film/social work without implying an open brief.",
+      "ask": "I noticed the campaign. Do you usually handle follow-on film and social assets internally or work with additional production partners?",
+      "region": "To verify",
+      "region_evidence": "Search-market context only",
+      "search_market": "EMEA",
+      "caution": "Headline-level lead. Confirm agency/client identity and original source before reaching out. Neither an open production brief nor budget is confirmed by a news headline alone.",
+      "id": "rss-62561b7a8c701906",
+      "date": "2026-12-30",
+      "title": "Kakao Games reveals brand film for new title Odin Q: Valkyrie's Call",
+      "summary": "Source-linked headline from 게임메카. Check the report to confirm full details, campaign credits and territory.",
+      "agency": "Agency to confirm",
+      "brand": "Brand to confirm",
+      "production": "Not established by headline",
+      "source": {
+        "label": "게임메카",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBad0syNkh4eXI4WHFCeHpuS3drUjFuMHVkWlJjNlNUVWxzdW5uSHRDbVVvVzE3cnp0MU50VnJmX0dva1FNc185OGNBSzNBMllEOVhJMU9RTnpVTjVK?oc=5",
+        "publisher_url": "https://www.gamemeca.com",
+        "feed": "EMEA creative campaigns"
+      },
+      "contacts": [],
+      "origin": "automated",
+      "review_status": "Headline collected — requires review",
+      "target_match": false,
+      "talent_signal": false,
+      "target_note": "No agency hitlist match confirmed",
       "contact_note": "Contacts are not inferred from news headlines. Verify names, titles and public profiles separately before outreach."
     },
     {
@@ -1576,7 +1610,7 @@
         "label": "LBB - Little Black Book",
         "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5SYnRaNjM4LUlWWnotOUxoQUpDNWF5Y285Z04wNXRESFBoWDJGdDN3NUU5NFoyMVVKRno3QjhDa0k2Q19tdjNpZFhTbTg4RVhGd1dNUjJBalY4dWlvX1JUVXgyVTg?oc=5",
         "publisher_url": "https://lbbonline.com",
-        "feed": "Hitlist watch 6/8"
+        "feed": "Hitlist watch 5/8"
       },
       "contacts": [],
       "origin": "automated",
