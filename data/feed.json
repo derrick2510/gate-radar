@@ -1,23 +1,21 @@
 {
   "schema_version": 2,
-  "generated_at": "2027-01-01T20:01:10Z",
-  "last_successful_fetch": "2027-01-01T20:01:10Z",
-  "status": "partial",
-  "sources_ok": 15,
+  "generated_at": "2027-01-02T01:16:56Z",
+  "last_successful_fetch": "2027-01-02T01:16:56Z",
+  "status": "healthy",
+  "sources_ok": 20,
   "sources_total": 20,
-  "new_items_this_run": 89,
+  "new_items_this_run": 120,
   "sources": [
     {
       "name": "UK agency account wins",
-      "state": "error",
-      "items": 0,
-      "reason": "HTTP Error 429: Too Many Requests"
+      "state": "ok",
+      "items": 0
     },
     {
       "name": "EMEA agency account wins",
-      "state": "error",
-      "items": 0,
-      "reason": "HTTP Error 429: Too Many Requests"
+      "state": "ok",
+      "items": 0
     },
     {
       "name": "US agency account wins",
@@ -51,9 +49,8 @@
     },
     {
       "name": "US talent agencies",
-      "state": "error",
-      "items": 0,
-      "reason": "HTTP Error 429: Too Many Requests"
+      "state": "ok",
+      "items": 0
     },
     {
       "name": "UK production procurement",
@@ -73,33 +70,32 @@
     {
       "name": "Hitlist watch 1/8",
       "state": "ok",
-      "items": 14
+      "items": 13
     },
     {
       "name": "Hitlist watch 2/8",
       "state": "ok",
-      "items": 3
+      "items": 44
     },
     {
       "name": "Hitlist watch 3/8",
-      "state": "error",
-      "items": 0,
-      "reason": "HTTP Error 429: Too Many Requests"
+      "state": "ok",
+      "items": 0
     },
     {
       "name": "Hitlist watch 4/8",
       "state": "ok",
-      "items": 13
+      "items": 17
     },
     {
       "name": "Hitlist watch 5/8",
       "state": "ok",
-      "items": 16
+      "items": 11
     },
     {
       "name": "Hitlist watch 6/8",
       "state": "ok",
-      "items": 30
+      "items": 18
     },
     {
       "name": "Hitlist watch 7/8",
@@ -108,9 +104,8 @@
     },
     {
       "name": "Hitlist watch 8/8",
-      "state": "error",
-      "items": 0,
-      "reason": "HTTP Error 429: Too Many Requests"
+      "state": "ok",
+      "items": 3
     }
   ],
   "items": [
@@ -630,43 +625,6 @@
         "label": "Prolific North",
         "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbHJ4TkV4X1ktY0hzcWFQMFRDUTVLNkkzSmE5QVBLODRTTUlJU3h1UlhDZ3ZLbXQ5V2hPTFcxUnJRYmVpa1ozMUxYVzBPc2U3UE1mcXJpWGcxMGEyaFJ6Mm5FYVd3OU9HclFxSGc5ZjVEUEJaU3ZZNWZLUjA0TmRURHV3ekNrcXh2WDAzLTVyMlc2eWthZVZaczRqMUVXaTRiMkFKLXJhUkg3NzR1OWNGVjA2SkNzdndCLUZGWEZiSEs?oc=5",
         "publisher_url": "https://www.prolificnorth.co.uk",
-        "feed": "UK creative campaigns"
-      },
-      "contacts": [],
-      "origin": "automated",
-      "review_status": "Headline collected — requires review",
-      "target_match": false,
-      "talent_signal": false,
-      "target_note": "No agency hitlist match confirmed",
-      "contact_note": "Contacts are not inferred from news headlines. Verify names, titles and public profiles separately before outreach."
-    },
-    {
-      "type": "Campaign",
-      "priority": "Low",
-      "sector": "Creative & production",
-      "signal_score": 32,
-      "signal_reasons": [
-        "A published campaign is a conversation starter, not evidence of an upcoming production brief."
-      ],
-      "priority_reason": "A published campaign is a conversation starter, not evidence of an upcoming production brief.",
-      "next_action": "Confirm creative and production credits, then ask about follow-on assets, adaptations, or upcoming work rather than the already-delivered campaign.",
-      "angle": "The campaign may already be finished. Explore next phases or related film/social work without implying an open brief.",
-      "ask": "I noticed the campaign. Do you usually handle follow-on film and social assets internally or work with additional production partners?",
-      "region": "To verify",
-      "region_evidence": "Search-market context only",
-      "search_market": "UK",
-      "caution": "Headline-level lead. Confirm agency/client identity and original source before reaching out. Neither an open production brief nor budget is confirmed by a news headline alone.",
-      "id": "rss-89c4e84fd426f7df",
-      "date": "2026-12-11",
-      "title": "Globacom spreads Festive Cheer with Feliz Navidad TV commercial",
-      "summary": "Source-linked headline from TheCable. Check the report to confirm full details, campaign credits and territory.",
-      "agency": "Agency to confirm",
-      "brand": "Brand to confirm",
-      "production": "Not established by headline",
-      "source": {
-        "label": "TheCable",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTm1hWWI2LWxBSFBQUHIxckJXOU1WaFR1YTFQOFZFZWdoU2U1SUd0Q3ZfNHZFbWJRUDFQZHFOT3Q4TGU2bzdYdXhlYk9kaWdBTFFzLVNBT0lKNmtHNjMyb2g0NW9BbFdYX1FGbnkzTnpQQzNIRTl6VU8xeUtmakphb1BiaXRlOEQxejNyVWFrV0F5Zw?oc=5",
-        "publisher_url": "https://www.thecable.ng",
         "feed": "UK creative campaigns"
       },
       "contacts": [],
